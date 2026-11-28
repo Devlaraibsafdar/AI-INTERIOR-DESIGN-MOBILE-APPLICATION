@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="Electron" modified="2026-11-27T19:00:00.000Z" agent="Mozilla/5.0" version="24.0.0" type="device">
+  <diagram id="page_1" name="Page-1">
+    <mxGraphModel dx="1600" dy="1000" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1650" pageHeight="1150" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+<mxCell id="title_box" value="&lt;b&gt;&lt;font style='font-size: 16px;'&gt;AI INTERIOR DESIGN – COMPREHENSIVE UML CLASS DIAGRAM (v1.1)&lt;/font&gt;&lt;/b&gt;&lt;br&gt;&lt;font style='font-size: 11px; color: #5f6368;'&gt;17 System Classes with Packages, Attributes, Method Signatures &amp; Object-Oriented Relationships | Reference: Approved SRS v1.2 &amp; SDS v1.0 | Shifa Tameer-e-Millat University (Sir Shaban)&lt;/font&gt;" style="html=1;rounded=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#bdc1c6;strokeWidth=1.5;align=left;spacingLeft=15;" vertex="1" parent="1">
+  <mxGeometry x="40" y="20" width="1570" height="50" as="geometry" />
+</mxCell>
+<mxCell id="c_pkg_ui" value="PACKAGE: com.example.aiinteriordesign.ui &amp; view" style="html=1;swimlane;startSize=28;rounded=1;arcSize=4;whiteSpace=wrap;fillColor=#E8F0FE;strokeColor=#1A73E8;fontColor=#174EA6;strokeWidth=1.5;fontStyle=1;fontSize=12;" vertex="1" parent="1">
+  <mxGeometry x="40" y="90" width="1570" height="370" as="geometry" />
+</mxCell>
+<mxCell id="c_pkg_logic" value="PACKAGE: com.example.aiinteriordesign.logic &amp; service" style="html=1;swimlane;startSize=28;rounded=1;arcSize=4;whiteSpace=wrap;fillColor=#E6F4EA;strokeColor=#1E8E3E;fontColor=#0D652D;strokeWidth=1.5;fontStyle=1;fontSize=12;" vertex="1" parent="1">
+  <mxGeometry x="40" y="480" width="1570" height="310" as="geometry" />
+</mxCell>
+<mxCell id="c_pkg_data" value="PACKAGE: com.example.aiinteriordesign.data &amp; storage" style="html=1;swimlane;startSize=28;rounded=1;arcSize=4;whiteSpace=wrap;fillColor=#F3E8FD;strokeColor=#9334E6;fontColor=#681DA8;strokeWidth=1.5;fontStyle=1;fontSize=12;" vertex="1" parent="1">
+  <mxGeometry x="40" y="810" width="1570" height="300" as="geometry" />
+</mxCell>
+<mxCell id="cls_splash" value="&lt;b&gt;SplashActivity&lt;/b&gt;&lt;br&gt;&lt;font style='font-size: 10px; color: #5f6368;'&gt;extends AppCompatActivity&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• - authManager: AuthManager&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• + onCreate(savedInstanceState): void&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• - checkAuthenticationState(): void&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• - navigateToHome(): void&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• - navigateToLogin(): void&lt;/font&gt;" style="html=1;rounded=1;arcSize=6;whiteSpace=wrap;fillColor=#E8F0FE;strokeColor=#1A73E8;fontColor=#174EA6;strokeWidth=1.5;fontSize=11;" vertex="1" parent="1">
+  <mxGeometry x="60" y="140" width="220" height="110" as="geometry" />
+</mxCell>
+<mxCell id="cls_auth_act" value="&lt;b&gt;LoginActivity / SignupActivity&lt;/b&gt;&lt;br&gt;&lt;font style='font-size: 10px; color: #5f6368;'&gt;extends AppCompatActivity&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• - authManager: AuthManager&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• - emailEditText, passwordEditText&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• + onCreate(savedInstanceState): void&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• - performLogin() / performSignup(): void&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• - validateInputs(): boolean&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• - handleAuthResult(success, error): void&lt;/font&gt;" style="html=1;rounded=1;arcSize=6;whiteSpace=wrap;fillColor=#E8F0FE;strokeColor=#1A73E8;fontColor=#174EA6;strokeWidth=1.5;fontSize=11;" vertex="1" parent="1">
+  <mxGeometry x="310" y="140" width="250" height="120" as="geometry" />
+</mxCell>
+<mxCell id="cls_home" value="&lt;b&gt;HomeActivity&lt;/b&gt;&lt;br&gt;&lt;font style='font-size: 10px; color: #5f6368;'&gt;extends AppCompatActivity&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• - bottomNav: BottomNavigationView&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• + onCreate(savedInstanceState): void&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• - setupBottomNavigation(): void&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• - loadFragment(Fragment): boolean&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• + onNavigationItemSelected(): boolean&lt;/font&gt;" style="html=1;rounded=1;arcSize=6;whiteSpace=wrap;fillColor=#E8F0FE;strokeColor=#1A73E8;fontColor=#174EA6;strokeWidth=1.5;fontSize=11;" vertex="1" parent="1">
+  <mxGeometry x="590" y="140" width="240" height="110" as="geometry" />
+</mxCell>
+<mxCell id="cls_new_design" value="&lt;b&gt;NewDesignActivity&lt;/b&gt;&lt;br&gt;&lt;font style='font-size: 10px; color: #5f6368;'&gt;extends AppCompatActivity&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• - imagePickerHelper: ImagePickerHelper&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• - promptBuilder: PromptBuilder&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• - aiClient: AiClient&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• - selectedOriginalPath: String&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• + onCreate(savedInstanceState): void&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• - onImageSelected(path: String): void&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• - onGenerateClicked(): void&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• - launchResultScreen(extras: Bundle): void&lt;/font&gt;" style="html=1;rounded=1;arcSize=6;whiteSpace=wrap;fillColor=#E8F0FE;strokeColor=#1A73E8;fontColor=#174EA6;strokeWidth=1.5;fontSize=11;" vertex="1" parent="1">
+  <mxGeometry x="860" y="140" width="260" height="140" as="geometry" />
+</mxCell>
+<mxCell id="cls_result" value="&lt;b&gt;ResultActivity&lt;/b&gt;&lt;br&gt;&lt;font style='font-size: 10px; color: #5f6368;'&gt;extends AppCompatActivity&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• - beforeAfterView: BeforeAfterView&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• - versionManager: DesignVersionManager&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• - designRepository: DesignRepository&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• - originalPath, currentGeneratedPath&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• + onCreate(savedInstanceState): void&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• + onCustomizationApplied(opts): void&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• + onUndoClicked() / onRedoClicked(): void&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• + onSaveClicked() / onShareClicked(): void&lt;/font&gt;" style="html=1;rounded=1;arcSize=6;whiteSpace=wrap;fillColor=#E8F0FE;strokeColor=#1A73E8;fontColor=#174EA6;strokeWidth=1.5;fontSize=11;" vertex="1" parent="1">
+  <mxGeometry x="1150" y="140" width="280" height="150" as="geometry" />
+</mxCell>
+<mxCell id="cls_detail" value="&lt;b&gt;DesignDetailActivity&lt;/b&gt;&lt;br&gt;&lt;font style='font-size: 10px; color: #5f6368;'&gt;extends AppCompatActivity&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• - design: Design&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• + onCreate(): void&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• - toggleFav(): void&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• - delete(): void&lt;/font&gt;" style="html=1;rounded=1;arcSize=6;whiteSpace=wrap;fillColor=#E8F0FE;strokeColor=#1A73E8;fontColor=#174EA6;strokeWidth=1.5;fontSize=11;" vertex="1" parent="1">
+  <mxGeometry x="1455" y="140" width="140" height="140" as="geometry" />
+</mxCell>
+<mxCell id="cls_fragments" value="&lt;b&gt;HistoryFragment / FavoritesFragment&lt;/b&gt;&lt;br&gt;&lt;font style='font-size: 10px; color: #5f6368;'&gt;extends Fragment&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• - recyclerView: RecyclerView&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• - adapter: DesignAdapter&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• - repository: DesignRepository&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• + onCreateView(inflater, container): View&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• + onViewCreated(view, savedState): void&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• - loadDesignsFromFirestore(): void&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• - onDesignClicked(design: Design): void&lt;/font&gt;" style="html=1;rounded=1;arcSize=6;whiteSpace=wrap;fillColor=#E8F0FE;strokeColor=#1A73E8;fontColor=#174EA6;strokeWidth=1.5;fontSize=11;" vertex="1" parent="1">
+  <mxGeometry x="60" y="280" width="280" height="150" as="geometry" />
+</mxCell>
+<mxCell id="cls_view_slider" value="&lt;b&gt;BeforeAfterView&lt;/b&gt;&lt;br&gt;&lt;font style='font-size: 10px; color: #5f6368;'&gt;extends FrameLayout (Custom View)&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• - originalImageView: ImageView&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• - generatedImageView: ImageView&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• - splitSliderHandle: View&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• - splitRatio: float (0.0f - 1.0f)&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• + setImages(original, generated): void [OI-25 TBD]&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• + onTouchEvent(event: MotionEvent): boolean&lt;/font&gt;" style="html=1;rounded=1;arcSize=6;whiteSpace=wrap;fillColor=#E8F0FE;strokeColor=#1A73E8;fontColor=#174EA6;strokeWidth=1.5;fontSize=11;" vertex="1" parent="1">
+  <mxGeometry x="370" y="280" width="260" height="150" as="geometry" />
+</mxCell>
+<mxCell id="cls_bottom_sheet" value="&lt;b&gt;CustomizeBottomSheet&lt;/b&gt;&lt;br&gt;&lt;font style='font-size: 10px; color: #5f6368;'&gt;extends BottomSheetDialogFragment&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• - listener: OnCustomizationListener&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• - wallChips, furnitureChips, curtainsChips&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• - lightingChips, carpetChips, decorChips&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• + onCreateDialog(savedInstanceState): Dialog&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• - collectSelectedOptions(): CustomOptions&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• - onApplyClicked(): void&lt;/font&gt;" style="html=1;rounded=1;arcSize=6;whiteSpace=wrap;fillColor=#E8F0FE;strokeColor=#1A73E8;fontColor=#174EA6;strokeWidth=1.5;fontSize=11;" vertex="1" parent="1">
+  <mxGeometry x="660" y="280" width="270" height="150" as="geometry" />
+</mxCell>
+<mxCell id="cls_adapter" value="&lt;b&gt;DesignAdapter&lt;/b&gt;&lt;br&gt;&lt;font style='font-size: 10px; color: #5f6368;'&gt;extends RecyclerView.Adapter&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• - designsList: List&lt;Design&gt;&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• - itemClickListener: OnItemClickListener&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• + onCreateViewHolder(parent, viewType)&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• + onBindViewHolder(holder, position)&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• + getItemCount(): int&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• + updateData(newList: List&lt;Design&gt;): void&lt;/font&gt;" style="html=1;rounded=1;arcSize=6;whiteSpace=wrap;fillColor=#E8F0FE;strokeColor=#1A73E8;fontColor=#174EA6;strokeWidth=1.5;fontSize=11;" vertex="1" parent="1">
+  <mxGeometry x="960" y="280" width="250" height="150" as="geometry" />
+</mxCell>
+<mxCell id="cls_auth_mgr" value="&lt;b&gt;AuthManager&lt;/b&gt;&lt;br&gt;&lt;font style='font-size: 10px; color: #5f6368;'&gt;Singleton Auth Controller&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• - firebaseAuth: FirebaseAuth&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• + getInstance(): AuthManager&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• + loginUser(email, pass, cb): void&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• + registerUser(email, pass, cb): void&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• + getCurrentUser(): FirebaseUser&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• + logout(): void&lt;/font&gt;" style="html=1;rounded=1;arcSize=6;whiteSpace=wrap;fillColor=#E6F4EA;strokeColor=#1E8E3E;fontColor=#0D652D;strokeWidth=1.5;fontSize=11;" vertex="1" parent="1">
+  <mxGeometry x="60" y="530" width="260" height="130" as="geometry" />
+</mxCell>
+<mxCell id="cls_picker_helper" value="&lt;b&gt;ImagePickerHelper&lt;/b&gt;&lt;br&gt;&lt;font style='font-size: 10px; color: #5f6368;'&gt;Image Ingestion Engine&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• - activity: ComponentActivity&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• + registerLaunchers(): void&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• + openGallery(): void&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• + openCamera(): void&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• + downscaleImage(uri, maxDim=1024): File&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• + correctExifOrientation(file): File&lt;/font&gt;" style="html=1;rounded=1;arcSize=6;whiteSpace=wrap;fillColor=#E6F4EA;strokeColor=#1E8E3E;fontColor=#0D652D;strokeWidth=1.5;fontSize=11;" vertex="1" parent="1">
+  <mxGeometry x="350" y="530" width="260" height="130" as="geometry" />
+</mxCell>
+<mxCell id="cls_prompt_bld" value="&lt;b&gt;PromptBuilder&lt;/b&gt;&lt;br&gt;&lt;font style='font-size: 10px; color: #5f6368;'&gt;Generative Prompt Engine&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• + build(roomType, style, colors, customOptions): String&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• - sanitizeInput(input: String): String&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• - compileStyleModifiers(style: String): String&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• - appendColorPalette(colors: String): String&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• - appendCustomizations(opts: CustomOptions): String&lt;/font&gt;" style="html=1;rounded=1;arcSize=6;whiteSpace=wrap;fillColor=#E6F4EA;strokeColor=#1E8E3E;fontColor=#0D652D;strokeWidth=1.5;fontSize=11;" vertex="1" parent="1">
+  <mxGeometry x="640" y="530" width="270" height="130" as="geometry" />
+</mxCell>
+<mxCell id="cls_ai_client" value="&lt;b&gt;AiClient&lt;/b&gt;&lt;br&gt;&lt;font style='font-size: 10px; color: #5f6368;'&gt;Network Generative Worker&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• - apiService: AiApiService&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• - okHttpClient: OkHttpClient (60s timeout)&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• + generateDesign(origPath, prompt, cb): void&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• - createMultipartPayload(file, prompt): Parts&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• - handleHttpError(code, errorBody): void&lt;/font&gt;" style="html=1;rounded=1;arcSize=6;whiteSpace=wrap;fillColor=#E6F4EA;strokeColor=#1E8E3E;fontColor=#0D652D;strokeWidth=1.5;fontSize=11;" vertex="1" parent="1">
+  <mxGeometry x="940" y="530" width="280" height="130" as="geometry" />
+</mxCell>
+<mxCell id="cls_version_mgr" value="&lt;b&gt;DesignVersionManager&lt;/b&gt;&lt;br&gt;&lt;font style='font-size: 10px; color: #5f6368;'&gt;In-Memory Session Version Stack&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• - versionStack: ArrayList&lt;DesignVersion&gt;&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• - currentIndex: int&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• + addVersion(imagePath, prompt): void&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• + undo(): DesignVersion&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• + redo(): DesignVersion&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• + canUndo(): boolean / canRedo(): boolean&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• + getCurrentVersion(): DesignVersion&lt;/font&gt;" style="html=1;rounded=1;arcSize=6;whiteSpace=wrap;fillColor=#E6F4EA;strokeColor=#1E8E3E;fontColor=#0D652D;strokeWidth=1.5;fontSize=11;" vertex="1" parent="1">
+  <mxGeometry x="1250" y="530" width="340" height="130" as="geometry" />
+</mxCell>
+<mxCell id="cls_custom_opts" value="&lt;b&gt;CustomOptions&lt;/b&gt;&lt;br&gt;&lt;font style='font-size: 10px; color: #5f6368;'&gt;Value Object Entity&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• + wallColor, furnitureStyle, curtains: String&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• + lighting, carpetFlooring, decorations: String&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• + toPromptString(): String&lt;/font&gt;" style="html=1;rounded=1;arcSize=6;whiteSpace=wrap;fillColor=#E6F4EA;strokeColor=#1E8E3E;fontColor=#0D652D;strokeWidth=1.5;fontSize=11;" vertex="1" parent="1">
+  <mxGeometry x="640" y="680" width="270" height="95" as="geometry" />
+</mxCell>
+<mxCell id="cls_design_version" value="&lt;b&gt;DesignVersion&lt;/b&gt;&lt;br&gt;&lt;font style='font-size: 10px; color: #5f6368;'&gt;Inner Entity of VersionManager&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• + imagePath: String&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• + prompt: String&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• + timestamp: long&lt;/font&gt;" style="html=1;rounded=1;arcSize=6;whiteSpace=wrap;fillColor=#E6F4EA;strokeColor=#1E8E3E;fontColor=#0D652D;strokeWidth=1.5;fontSize=11;" vertex="1" parent="1">
+  <mxGeometry x="1250" y="680" width="340" height="95" as="geometry" />
+</mxCell>
+<mxCell id="cls_design_model" value="&lt;b&gt;Design&lt;/b&gt;&lt;br&gt;&lt;font style='font-size: 10px; color: #5f6368;'&gt;Firestore POJO Domain Entity&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• - id: String (UUID v4)&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• - userId: String (Document Owner UID)&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• - originalImagePath: String&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• - generatedImagePath: String&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• - roomType, style, colors, prompt: String&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• - isFavorite: boolean&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• - createdAt: long [Timestamp in Unix epoch ms]&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• + Design() [No-arg constructor]&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• + Design(builder: Builder)&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• + getters &amp; setters for all 10 fields&lt;/font&gt;" style="html=1;rounded=1;arcSize=6;whiteSpace=wrap;fillColor=#F3E8FD;strokeColor=#9334E6;fontColor=#681DA8;strokeWidth=1.5;fontSize=11;" vertex="1" parent="1">
+  <mxGeometry x="60" y="860" width="330" height="220" as="geometry" />
+</mxCell>
+<mxCell id="cls_design_repo" value="&lt;b&gt;DesignRepository&lt;/b&gt;&lt;br&gt;&lt;font style='font-size: 10px; color: #5f6368;'&gt;Cloud Firestore DAO&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• - firestore: FirebaseFirestore&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• - currentUserId: String&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• + saveDesign(design: Design, callback): void&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• + getDesigns(callback: OnDesignsLoaded): void&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• + getFavorites(callback: OnDesignsLoaded): void&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• + toggleFavorite(designId, status, cb): void&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• + deleteDesign(designId, callback): void&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• - getDesignsCollection(): CollectionReference&lt;/font&gt;" style="html=1;rounded=1;arcSize=6;whiteSpace=wrap;fillColor=#F3E8FD;strokeColor=#9334E6;fontColor=#681DA8;strokeWidth=1.5;fontSize=11;" vertex="1" parent="1">
+  <mxGeometry x="420" y="860" width="340" height="220" as="geometry" />
+</mxCell>
+<mxCell id="cls_store" value="&lt;b&gt;LocalImageStore&lt;/b&gt;&lt;br&gt;&lt;font style='font-size: 10px; color: #5f6368;'&gt;PLANNED BASELINE (OI-03)&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• - context: Context&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• - designsDir: File (/files/designs/)&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• + saveOriginalImage(srcUri: Uri): String&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• + saveTempGeneratedImage(bitmap): String&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• + persistGeneratedImage(tempPath): String&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• + deleteDesignImages(origPath, genPath): boolean&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• + exportToGallery(genPath, name): Uri (MediaStore)&lt;/font&gt;" style="html=1;rounded=1;arcSize=6;whiteSpace=wrap;fillColor=#F3E8FD;strokeColor=#9334E6;fontColor=#681DA8;strokeWidth=1.5;fontSize=11;" vertex="1" parent="1">
+  <mxGeometry x="790" y="860" width="360" height="220" as="geometry" />
+</mxCell>
+<mxCell id="cls_share" value="&lt;b&gt;ShareHelper&lt;/b&gt;&lt;br&gt;&lt;font style='font-size: 10px; color: #5f6368;'&gt;FileProvider Sharing Utility&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• + shareDesignImage(context, imagePath): void&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• - getFileProviderUri(context, file): Uri&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• - createSendIntent(contentUri: Uri): Intent&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• - grantReadPermissions(intent, uri): void&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• + launchChooser(context, intent): void&lt;/font&gt;" style="html=1;rounded=1;arcSize=6;whiteSpace=wrap;fillColor=#F3E8FD;strokeColor=#9334E6;fontColor=#681DA8;strokeWidth=1.5;fontSize=11;" vertex="1" parent="1">
+  <mxGeometry x="1180" y="860" width="410" height="220" as="geometry" />
+</mxCell>
+<mxCell id="rel_vm_ver" value="contains 1..*" style="html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;strokeColor=#1E8E3E;strokeWidth=1.5;endArrow=diamond;endFill=1;" edge="1" parent="1" source="cls_version_mgr" target="cls_design_version">
+  <mxGeometry relative="1" as="geometry">
+      </mxGeometry>
+</mxCell>
+<mxCell id="rel_res_vm" value="manages 1" style="html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;strokeColor=#1E8E3E;strokeWidth=1.5;endArrow=classic;" edge="1" parent="1" source="cls_result" target="cls_version_mgr">
+  <mxGeometry relative="1" as="geometry">
+      </mxGeometry>
+</mxCell>
+<mxCell id="rel_res_view" value="embeds 1" style="html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;strokeColor=#1A73E8;strokeWidth=1.5;endArrow=diamond;endFill=1;" edge="1" parent="1" source="cls_result" target="cls_view_slider">
+  <mxGeometry relative="1" as="geometry">
+      </mxGeometry>
+</mxCell>
+<mxCell id="rel_res_sheet" value="opens" style="html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;strokeColor=#5f6368;strokeWidth=1.5;endArrow=classic;" edge="1" parent="1" source="cls_result" target="cls_bottom_sheet">
+  <mxGeometry relative="1" as="geometry">
+      </mxGeometry>
+</mxCell>
+<mxCell id="rel_sheet_opt" value="creates" style="html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;strokeColor=#1E8E3E;strokeWidth=1.5;endArrow=classic;" edge="1" parent="1" source="cls_bottom_sheet" target="cls_custom_opts">
+  <mxGeometry relative="1" as="geometry">
+      </mxGeometry>
+</mxCell>
+<mxCell id="rel_res_repo" value="calls" style="html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;strokeColor=#9334E6;strokeWidth=1.5;endArrow=classic;" edge="1" parent="1" source="cls_result" target="cls_design_repo">
+  <mxGeometry relative="1" as="geometry">
+      </mxGeometry>
+</mxCell>
+<mxCell id="rel_repo_model" value="persists" style="html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;strokeColor=#9334E6;strokeWidth=1.5;endArrow=classic;" edge="1" parent="1" source="cls_design_repo" target="cls_design_model">
+  <mxGeometry relative="1" as="geometry">
+      </mxGeometry>
+</mxCell>
+<mxCell id="rel_res_store" value="calls" style="html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;strokeColor=#9334E6;strokeWidth=1.5;endArrow=classic;" edge="1" parent="1" source="cls_result" target="cls_store">
+  <mxGeometry relative="1" as="geometry">
+      </mxGeometry>
+</mxCell>
+<mxCell id="rel_res_share" value="calls" style="html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;strokeColor=#9334E6;strokeWidth=1.5;endArrow=classic;" edge="1" parent="1" source="cls_result" target="cls_share">
+  <mxGeometry relative="1" as="geometry">
+      </mxGeometry>
+</mxCell>
+<mxCell id="rel_new_picker" value="uses" style="html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;strokeColor=#1E8E3E;strokeWidth=1.5;endArrow=classic;" edge="1" parent="1" source="cls_new_design" target="cls_picker_helper">
+  <mxGeometry relative="1" as="geometry">
+      </mxGeometry>
+</mxCell>
+<mxCell id="rel_new_prompt" value="uses" style="html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;strokeColor=#1E8E3E;strokeWidth=1.5;endArrow=classic;" edge="1" parent="1" source="cls_new_design" target="cls_prompt_bld">
+  <mxGeometry relative="1" as="geometry">
+      </mxGeometry>
+</mxCell>
+<mxCell id="rel_new_client" value="uses" style="html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;strokeColor=#1E8E3E;strokeWidth=1.5;endArrow=classic;" edge="1" parent="1" source="cls_new_design" target="cls_ai_client">
+  <mxGeometry relative="1" as="geometry">
+      </mxGeometry>
+</mxCell>
+<mxCell id="legend_box" value="&lt;b&gt;DIAGRAM LEGEND (v1.1)&lt;/b&gt;" style="html=1;swimlane;startSize=20;rounded=1;arcSize=4;fillColor=#ffffff;strokeColor=#9aa0a6;fontColor=#3c4043;fontSize=10;fontStyle=1;" vertex="1" parent="1">
+  <mxGeometry x="1330" y="1005" width="280" height="80" as="geometry" />
+</mxCell>
+<mxCell id="leg_item_0" value="&lt;font style='font-size: 9px;'&gt;Presentation Layer Class (Activity, Fragment, View)&lt;/font&gt;" style="html=1;rounded=1;arcSize=2;fillColor=#E8F0FE;strokeColor=#1A73E8;strokeWidth=1.2;fontColor=#174EA6;" vertex="1" parent="1">
+  <mxGeometry x="1340" y="1030" width="260" height="16" as="geometry" />
+</mxCell>
+<mxCell id="leg_item_1" value="&lt;font style='font-size: 9px;'&gt;Business Logic, Controller or Value Object&lt;/font&gt;" style="html=1;rounded=1;arcSize=2;fillColor=#E6F4EA;strokeColor=#1E8E3E;strokeWidth=1.2;fontColor=#0D652D;" vertex="1" parent="1">
+  <mxGeometry x="1340" y="1050" width="260" height="16" as="geometry" />
+</mxCell>
+<mxCell id="leg_item_2" value="&lt;font style='font-size: 9px;'&gt;Data Access, Model Entity or Storage Manager&lt;/font&gt;" style="html=1;rounded=1;arcSize=2;fillColor=#F3E8FD;strokeColor=#9334E6;strokeWidth=1.2;fontColor=#681DA8;" vertex="1" parent="1">
+  <mxGeometry x="1340" y="1070" width="260" height="16" as="geometry" />
+</mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

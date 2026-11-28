@@ -1,0 +1,51 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // Default policy: Deny all access to unspecified collections
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+    // User-isolated designs collection: users/{userId}/designs/{designId}
+    match /users/{userId}/designs/{designId} {
+
+      // 1. Read: User can only read documents under their own authenticated UID
+      allow read: if request.auth != null 
+                  && request.auth.uid == userId;
+
+      // 2. Create: Enforce authentication, UID match, schema completeness and types
+      allow create: if request.auth != null
+                    && request.auth.uid == userId
+                    && request.resource.data.userId == userId
+                    && request.resource.data.id == designId
+                    && request.resource.data.keys().hasAll([
+                         'id', 'userId', 'originalImagePath', 'generatedImagePath',
+                         'roomType', 'style', 'colors', 'prompt',
+                         'isFavorite', 'createdAt'
+                       ])
+                    && request.resource.data.id is string
+                    && request.resource.data.userId is string
+                    && request.resource.data.originalImagePath is string
+                    && request.resource.data.generatedImagePath is string
+                    && request.resource.data.roomType is string
+                    && request.resource.data.style is string
+                    && request.resource.data.colors is string
+                    && request.resource.data.prompt is string
+                    && request.resource.data.isFavorite is bool
+                    && request.resource.data.createdAt is int;
+
+      // 3. Update: Enforce ownership preservation and restrict mutations
+      // exclusively to the 'isFavorite' field
+      allow update: if request.auth != null
+                    && request.auth.uid == userId
+                    && request.resource.data.userId == resource.data.userId
+                    && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['isFavorite'])
+                    && request.resource.data.isFavorite is bool;
+
+      // 4. Delete: Only the authenticated document owner can delete their design
+      allow delete: if request.auth != null 
+                    && request.auth.uid == userId;
+    }
+  }
+}

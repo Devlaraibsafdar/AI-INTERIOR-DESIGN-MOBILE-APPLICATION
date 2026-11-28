@@ -1,0 +1,254 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1650" height="1150" viewBox="0 0 1650 1150">
+<defs>
+
+  <filter id="shadow" x="-3%" y="-3%" width="106%" height="106%" filterUnits="userSpaceOnUse">
+    <feGaussianBlur in="SourceAlpha" stdDeviation="2"/>
+    <feOffset dx="1" dy="2" result="offsetblur"/>
+    <feComponentTransfer><feFuncA type="linear" slope="0.12"/></feComponentTransfer>
+    <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <marker id="arrow-classic" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#5f6368"/>
+  </marker>
+  <marker id="arrow-dashed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#F57F17"/>
+  </marker>
+  <marker id="arrow-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#1A73E8"/>
+  </marker>
+  <marker id="arrow-green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#1E8E3E"/>
+  </marker>
+
+</defs>
+<style>
+
+  text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+  .title { font-size: 16px; font-weight: bold; fill: #202124; }
+  .subtitle { font-size: 11px; fill: #5F6368; }
+  .container-title { font-size: 12px; font-weight: bold; }
+  .node-title { font-size: 11px; font-weight: bold; }
+  .node-sub { font-size: 9.5px; fill: #5F6368; }
+  .node-detail { font-size: 8.5px; fill: #3C4043; }
+  .edge-label { font-size: 9.5px; fill: #3C4043; background: #FFF; font-weight: 500; }
+  .note-text { font-size: 9px; fill: #8A4B00; }
+  .legend-title { font-size: 10px; font-weight: bold; fill: #3C4043; }
+  .legend-text { font-size: 9px; }
+
+</style>
+<rect width="1650" height="1150" fill="#FAFBFC"/>
+<rect x="40" y="20" width="1570" height="52" rx="6" fill="#FFFFFF" stroke="#DADCE0" stroke-width="1.5" filter="url(#shadow)"/>
+<text x="58" y="43" class="title">AI INTERIOR DESIGN – APPLICATION NAVIGATION &amp; SCREEN STATE FLOW (v1.1)</text>
+<text x="58" y="60" class="subtitle">13 Application Screens (SCR-01 to SCR-13), Modal Dialogs, Intent Contracts &amp; Back-Stack Behavior | Reference: Approved SRS v1.2 &amp; SDS v1.0 | Shifa Tameer-e-Millat University (Sir Shaban)</text>
+<g id="c_onboarding">
+  <rect x="40" y="90" width="480" height="480" rx="6" fill="#E8F0FE" stroke="#1A73E8" stroke-width="1.5" />
+  <path d="M 40 116 L 520 116" stroke="#1A73E8" stroke-width="1.2"/>
+  <text x="52" y="108" class="container-title" fill="#174EA6">PHASE 1: ONBOARDING &amp; AUTHENTICATION (SCR-01 to SCR-03)</text>
+</g>
+<g id="c_main">
+  <rect x="40" y="600" width="480" height="500" rx="6" fill="#E8F0FE" stroke="#1A73E8" stroke-width="1.5" />
+  <path d="M 40 626 L 520 626" stroke="#1A73E8" stroke-width="1.2"/>
+  <text x="52" y="618" class="container-title" fill="#174EA6">PHASE 2: MAIN NAVIGATION HUB (HomeActivity &amp; BottomNav)</text>
+</g>
+<g id="c_gen">
+  <rect x="560" y="90" width="520" height="1010" rx="6" fill="#E6F4EA" stroke="#1E8E3E" stroke-width="1.5" />
+  <path d="M 560 116 L 1080 116" stroke="#1E8E3E" stroke-width="1.2"/>
+  <text x="572" y="108" class="container-title" fill="#0D652D">PHASE 3: CREATION &amp; AI GENERATION PIPELINE</text>
+</g>
+<g id="c_res">
+  <rect x="1120" y="90" width="490" height="1010" rx="6" fill="#E6F4EA" stroke="#1E8E3E" stroke-width="1.5" />
+  <path d="M 1120 116 L 1610 116" stroke="#1E8E3E" stroke-width="1.2"/>
+  <text x="1132" y="108" class="container-title" fill="#0D652D">PHASE 4: RESULT, CUSTOMIZATION &amp; DETAIL</text>
+</g>
+<path d="M 160 210 L 160 650 " fill="none" stroke="#5F6368" stroke-width="1.5"  marker-end="url(#arrow-classic)"/>
+<rect x="80.0" y="414.0" width="168.0" height="15" fill="#FFFFFF" rx="3" stroke="#DADCE0" stroke-width="0.8"/>
+<text x="160.0" y="425.0" class="edge-label" text-anchor="middle">Auth Check: Valid Session</text>
+<path d="M 160 210 L 160 260 " fill="none" stroke="#5F6368" stroke-width="1.5"  marker-end="url(#arrow-classic)"/>
+<rect x="89.6" y="219.0" width="148.8" height="15" fill="#FFFFFF" rx="3" stroke="#DADCE0" stroke-width="0.8"/>
+<text x="160.0" y="230.0" class="edge-label" text-anchor="middle">Auth Check: No Session</text>
+<path d="M 260 300 L 300 300 " fill="none" stroke="#5F6368" stroke-width="1.5"  marker-end="url(#arrow-classic)"/>
+<rect x="216.0" y="284.0" width="136.0" height="15" fill="#FFFFFF" rx="3" stroke="#DADCE0" stroke-width="0.8"/>
+<text x="280.0" y="295.0" class="edge-label" text-anchor="middle">Tap 'Create Account'</text>
+<path d="M 300 320 L 260 320 " fill="none" stroke="#5F6368" stroke-width="1.5"  marker-end="url(#arrow-classic)"/>
+<rect x="196.8" y="304.0" width="174.4" height="15" fill="#FFFFFF" rx="3" stroke="#DADCE0" stroke-width="0.8"/>
+<text x="280.0" y="315.0" class="edge-label" text-anchor="middle">Tap 'Already have account'</text>
+<path d="M 160 340 L 160 650 " fill="none" stroke="#5F6368" stroke-width="1.5"  marker-end="url(#arrow-classic)"/>
+<rect x="118.4" y="479.0" width="91.2" height="15" fill="#FFFFFF" rx="3" stroke="#DADCE0" stroke-width="0.8"/>
+<text x="160.0" y="490.0" class="edge-label" text-anchor="middle">Login Success</text>
+<path d="M 400 340 L 400 650 " fill="none" stroke="#5F6368" stroke-width="1.5"  marker-end="url(#arrow-classic)"/>
+<rect x="355.2" y="479.0" width="97.60000000000001" height="15" fill="#FFFFFF" rx="3" stroke="#DADCE0" stroke-width="0.8"/>
+<text x="400.0" y="490.0" class="edge-label" text-anchor="middle">Signup Success</text>
+<path d="M 280 880 L 160 340 " fill="none" stroke="#5F6368" stroke-width="1.5"  marker-end="url(#arrow-classic)"/>
+<rect x="200.8" y="594.0" width="46.400000000000006" height="15" fill="#FFFFFF" rx="3" stroke="#DADCE0" stroke-width="0.8"/>
+<text x="220.0" y="605.0" class="edge-label" text-anchor="middle">Logout</text>
+<path d="M 500 680 L 590 185 " fill="none" stroke="#5F6368" stroke-width="1.5"  marker-end="url(#arrow-classic)"/>
+<rect x="487.4" y="416.5" width="123.2" height="15" fill="#FFFFFF" rx="3" stroke="#DADCE0" stroke-width="0.8"/>
+<text x="545.0" y="427.5" class="edge-label" text-anchor="middle">Tab 1 (New Design)</text>
+<path d="M 160 725 L 160 760 " fill="none" stroke="#5F6368" stroke-width="1.5"  marker-end="url(#arrow-classic)"/>
+<rect x="112.0" y="726.5" width="104.0" height="15" fill="#FFFFFF" rx="3" stroke="#DADCE0" stroke-width="0.8"/>
+<text x="160.0" y="737.5" class="edge-label" text-anchor="middle">Tab 2 (History)</text>
+<path d="M 380 725 L 380 760 " fill="none" stroke="#5F6368" stroke-width="1.5"  marker-end="url(#arrow-classic)"/>
+<rect x="325.6" y="726.5" width="116.80000000000001" height="15" fill="#FFFFFF" rx="3" stroke="#DADCE0" stroke-width="0.8"/>
+<text x="380.0" y="737.5" class="edge-label" text-anchor="middle">Tab 3 (Favorites)</text>
+<path d="M 280 725 L 280 880 " fill="none" stroke="#5F6368" stroke-width="1.5"  marker-end="url(#arrow-classic)"/>
+<rect x="232.0" y="786.5" width="104.0" height="15" fill="#FFFFFF" rx="3" stroke="#DADCE0" stroke-width="0.8"/>
+<text x="280.0" y="797.5" class="edge-label" text-anchor="middle">Tab 4 (Profile)</text>
+<path d="M 820 230 L 820 270 " fill="none" stroke="#5F6368" stroke-width="1.5"  marker-end="url(#arrow-classic)"/>
+<rect x="762.4" y="234.0" width="123.2" height="15" fill="#FFFFFF" rx="3" stroke="#DADCE0" stroke-width="0.8"/>
+<text x="820.0" y="245.0" class="edge-label" text-anchor="middle">Tap 'Select Photo'</text>
+<path d="M 850 270 L 850 230 " fill="none" stroke="#5F6368" stroke-width="1.5"  marker-end="url(#arrow-classic)"/>
+<rect x="805.2" y="234.0" width="97.60000000000001" height="15" fill="#FFFFFF" rx="3" stroke="#DADCE0" stroke-width="0.8"/>
+<text x="850.0" y="245.0" class="edge-label" text-anchor="middle">Photo Selected</text>
+<path d="M 820 230 L 820 390 " fill="none" stroke="#5F6368" stroke-width="1.5"  marker-end="url(#arrow-classic)"/>
+<rect x="775.2" y="294.0" width="97.60000000000001" height="15" fill="#FFFFFF" rx="3" stroke="#DADCE0" stroke-width="0.8"/>
+<text x="820.0" y="305.0" class="edge-label" text-anchor="middle">Tap 'Generate'</text>
+<path d="M 820 465 L 820 505 " fill="none" stroke="#5F6368" stroke-width="1.5"  marker-end="url(#arrow-classic)"/>
+<rect x="791.2" y="469.0" width="65.6" height="15" fill="#FFFFFF" rx="3" stroke="#DADCE0" stroke-width="0.8"/>
+<text x="820.0" y="480.0" class="edge-label" text-anchor="middle">API Error</text>
+<path d="M 850 505 L 850 465 " fill="none" stroke="#5F6368" stroke-width="1.5"  marker-end="url(#arrow-classic)"/>
+<rect x="814.8" y="469.0" width="78.4" height="15" fill="#FFFFFF" rx="3" stroke="#DADCE0" stroke-width="0.8"/>
+<text x="850.0" y="480.0" class="edge-label" text-anchor="middle">Tap 'Retry'</text>
+<path d="M 590 540 L 590 230 " fill="none" stroke="#5F6368" stroke-width="1.5"  marker-end="url(#arrow-classic)"/>
+<rect x="551.6" y="369.0" width="84.80000000000001" height="15" fill="#FFFFFF" rx="3" stroke="#DADCE0" stroke-width="0.8"/>
+<text x="590.0" y="380.0" class="edge-label" text-anchor="middle">Tap 'Cancel'</text>
+<path d="M 1050 425 L 1150 195 " fill="none" stroke="#1E8E3E" stroke-width="1.5"  marker-end="url(#arrow-green)"/>
+<rect x="1029.6" y="294.0" width="148.8" height="15" fill="#FFFFFF" rx="3" stroke="#DADCE0" stroke-width="0.8"/>
+<text x="1100.0" y="305.0" class="edge-label" text-anchor="middle">API Success (6 Extras)</text>
+<path d="M 1365 250 L 1365 300 " fill="none" stroke="#5F6368" stroke-width="1.5"  marker-end="url(#arrow-classic)"/>
+<rect x="1317.0" y="259.0" width="104.0" height="15" fill="#FFFFFF" rx="3" stroke="#DADCE0" stroke-width="0.8"/>
+<text x="1365.0" y="270.0" class="edge-label" text-anchor="middle">Tap 'Customize'</text>
+<path d="M 1150 355 L 1050 425 " fill="none" stroke="#D93025" stroke-width="1.5"  marker-end="url(#arrow-classic)"/>
+<rect x="1016.8" y="374.0" width="174.4" height="15" fill="#FFFFFF" rx="3" stroke="#DADCE0" stroke-width="0.8"/>
+<text x="1100.0" y="385.0" class="edge-label" text-anchor="middle">Apply: re-prompt(ORIGINAL)</text>
+<path d="M 260 800 L 1150 735 " fill="none" stroke="#5F6368" stroke-width="1.5"  marker-end="url(#arrow-classic)"/>
+<rect x="679.4" y="751.5" width="59.2" height="15" fill="#FFFFFF" rx="3" stroke="#DADCE0" stroke-width="0.8"/>
+<text x="705.0" y="762.5" class="edge-label" text-anchor="middle">Tap Card</text>
+<path d="M 500 800 L 1150 735 " fill="none" stroke="#5F6368" stroke-width="1.5"  marker-end="url(#arrow-classic)"/>
+<rect x="799.4" y="751.5" width="59.2" height="15" fill="#FFFFFF" rx="3" stroke="#DADCE0" stroke-width="0.8"/>
+<text x="825.0" y="762.5" class="edge-label" text-anchor="middle">Tap Card</text>
+<path d="M 1365 790 L 1365 830 " fill="none" stroke="#5F6368" stroke-width="1.5"  marker-end="url(#arrow-classic)"/>
+<rect x="1326.6" y="794.0" width="84.80000000000001" height="15" fill="#FFFFFF" rx="3" stroke="#DADCE0" stroke-width="0.8"/>
+<text x="1365.0" y="805.0" class="edge-label" text-anchor="middle">Tap 'Delete'</text>
+<g id="scr_splash" filter="url(#shadow)">
+<rect x="60" y="140" width="200" height="70" rx="5" fill="#E8F0FE" stroke="#1A73E8" stroke-width="1.5" />
+<text x="160.0" y="158" class="node-title" text-anchor="middle" fill="#174EA6">SCR-01: Splash Screen</text>
+<text x="160.0" y="171" class="node-sub" text-anchor="middle">SplashActivity</text>
+<text x="70" y="183" class="node-detail">Auth check delay: 1500ms</text>
+<text x="70" y="194" class="node-detail">FLAG_ACTIVITY_NEW_TASK</text>
+</g>
+<g id="scr_login" filter="url(#shadow)">
+<rect x="60" y="260" width="200" height="80" rx="5" fill="#E8F0FE" stroke="#1A73E8" stroke-width="1.5" />
+<text x="160.0" y="278" class="node-title" text-anchor="middle" fill="#174EA6">SCR-02: Login Screen</text>
+<text x="160.0" y="291" class="node-sub" text-anchor="middle">LoginActivity</text>
+<text x="70" y="303" class="node-detail">Email &amp; Password form</text>
+<text x="70" y="314" class="node-detail">Navigates to Signup or Home</text>
+</g>
+<g id="scr_signup" filter="url(#shadow)">
+<rect x="300" y="260" width="200" height="80" rx="5" fill="#E8F0FE" stroke="#1A73E8" stroke-width="1.5" />
+<text x="400.0" y="278" class="node-title" text-anchor="middle" fill="#174EA6">SCR-03: Signup Screen</text>
+<text x="400.0" y="291" class="node-sub" text-anchor="middle">SignupActivity</text>
+<text x="310" y="303" class="node-detail">Registration validation</text>
+<text x="310" y="314" class="node-detail">Creates Firebase user</text>
+</g>
+<g id="scr_home" filter="url(#shadow)">
+<rect x="60" y="650" width="440" height="75" rx="5" fill="#E8F0FE" stroke="#1A73E8" stroke-width="1.5" />
+<text x="280.0" y="668" class="node-title" text-anchor="middle" fill="#174EA6">SCR-04: Home / Dashboard</text>
+<text x="280.0" y="681" class="node-sub" text-anchor="middle">HomeActivity (Nav Host)</text>
+<text x="70" y="693" class="node-detail">BottomNavigationView with 4 tabs</text>
+<text x="70" y="704" class="node-detail">Coordinates active Fragment replacement</text>
+</g>
+<g id="scr_history" filter="url(#shadow)">
+<rect x="60" y="760" width="200" height="80" rx="5" fill="#F3E8FD" stroke="#9334E6" stroke-width="1.5" />
+<text x="160.0" y="778" class="node-title" text-anchor="middle" fill="#681DA8">SCR-11: History Screen</text>
+<text x="160.0" y="791" class="node-sub" text-anchor="middle">HistoryFragment</text>
+<text x="70" y="803" class="node-detail">Tab 2: Saved designs grid</text>
+<text x="70" y="814" class="node-detail">Queries users/{uid}/designs</text>
+</g>
+<g id="scr_favorites" filter="url(#shadow)">
+<rect x="300" y="760" width="200" height="80" rx="5" fill="#F3E8FD" stroke="#9334E6" stroke-width="1.5" />
+<text x="400.0" y="778" class="node-title" text-anchor="middle" fill="#681DA8">SCR-12: Favorites Screen</text>
+<text x="400.0" y="791" class="node-sub" text-anchor="middle">FavoritesFragment</text>
+<text x="310" y="803" class="node-detail">Tab 3: isFavorite == true</text>
+<text x="310" y="814" class="node-detail">Filter query on Firestore</text>
+</g>
+<g id="scr_profile" filter="url(#shadow)">
+<rect x="180" y="880" width="200" height="80" rx="5" fill="#E8F0FE" stroke="#1A73E8" stroke-width="1.5" />
+<text x="280.0" y="898" class="node-title" text-anchor="middle" fill="#174EA6">SCR-13: Profile Screen</text>
+<text x="280.0" y="911" class="node-sub" text-anchor="middle">ProfileFragment</text>
+<text x="190" y="923" class="node-detail">Tab 4: User info &amp; stats</text>
+<text x="190" y="934" class="node-detail">Logout -&gt; clears session</text>
+</g>
+<g id="scr_new" filter="url(#shadow)">
+<rect x="590" y="140" width="460" height="90" rx="5" fill="#E6F4EA" stroke="#1E8E3E" stroke-width="1.5" />
+<text x="820.0" y="158" class="node-title" text-anchor="middle" fill="#0D652D">SCR-05: New Design Screen</text>
+<text x="820.0" y="171" class="node-sub" text-anchor="middle">NewDesignActivity (Tab 1)</text>
+<text x="600" y="183" class="node-detail">Displays room photo preview</text>
+<text x="600" y="194" class="node-detail">Selectors: Room Type, Style, Colors</text>
+<text x="600" y="205" class="node-detail">Action: 'Generate Design' button</text>
+</g>
+<g id="scr_picker" filter="url(#shadow)">
+<rect x="590" y="270" width="460" height="80" rx="5" fill="#E6F4EA" stroke="#1E8E3E" stroke-width="1.5" />
+<text x="820.0" y="288" class="node-title" text-anchor="middle" fill="#0D652D">SCR-06: Photo Picker Modal</text>
+<text x="820.0" y="301" class="node-sub" text-anchor="middle">Camera / Gallery Dispatcher</text>
+<text x="600" y="313" class="node-detail">ActivityResultContracts.TakePicture() / GetContent()</text>
+<text x="600" y="324" class="node-detail">Downscales to ~1024px longest side</text>
+</g>
+<g id="scr_loading" filter="url(#shadow)">
+<rect x="590" y="390" width="460" height="75" rx="5" fill="#FCE8E6" stroke="#D93025" stroke-width="1.5" />
+<text x="820.0" y="408" class="node-title" text-anchor="middle" fill="#A50E0E">SCR-07: Generation Overlay</text>
+<text x="820.0" y="421" class="node-sub" text-anchor="middle">ProgressBar Modal Dialog</text>
+<text x="600" y="433" class="node-detail">Prevents duplicate touches</text>
+<text x="600" y="444" class="node-detail">Status: 'Generating interior transformation...'</text>
+</g>
+<g id="scr_error" filter="url(#shadow)">
+<rect x="590" y="505" width="460" height="75" rx="5" fill="#FCE8E6" stroke="#D93025" stroke-width="1.5" />
+<text x="820.0" y="523" class="node-title" text-anchor="middle" fill="#A50E0E">SCR-08: Error Dialog</text>
+<text x="820.0" y="536" class="node-sub" text-anchor="middle">AlertDialog (Retry / Cancel)</text>
+<text x="600" y="548" class="node-detail">Handles HTTP 429/500/Timeouts</text>
+<text x="600" y="559" class="node-detail">Provides retry or return options</text>
+</g>
+<g id="scr_result" filter="url(#shadow)">
+<rect x="1150" y="140" width="430" height="110" rx="5" fill="#E6F4EA" stroke="#1E8E3E" stroke-width="1.5" />
+<text x="1365.0" y="158" class="node-title" text-anchor="middle" fill="#0D652D">SCR-09: Result Screen</text>
+<text x="1365.0" y="171" class="node-sub" text-anchor="middle">ResultActivity</text>
+<text x="1160" y="183" class="node-detail">Hosts interactive BeforeAfterView</text>
+<text x="1160" y="194" class="node-detail">Controls: Customize, Undo, Redo</text>
+<text x="1160" y="205" class="node-detail">Actions: Save, Download, Share</text>
+<text x="1160" y="216" class="node-detail">Receives 6 Intent Extras contract</text>
+</g>
+<g id="scr_custom" filter="url(#shadow)">
+<rect x="1150" y="300" width="430" height="110" rx="5" fill="#E6F4EA" stroke="#1E8E3E" stroke-width="1.5" />
+<text x="1365.0" y="318" class="node-title" text-anchor="middle" fill="#0D652D">SCR-10: Customization Sheet</text>
+<text x="1365.0" y="331" class="node-sub" text-anchor="middle">CustomizeBottomSheet (Modal)</text>
+<text x="1160" y="343" class="node-detail">6 Categories: Wall, Furniture, Curtains,</text>
+<text x="1160" y="354" class="node-detail">Lighting, Carpet, Decorations (Plants/Paint)</text>
+<text x="1160" y="365" class="node-detail">INVARIANT: Re-submits ORIGINAL photo (FR-CUS-006, 007)</text>
+</g>
+<g id="scr_detail" filter="url(#shadow)">
+<rect x="1150" y="680" width="430" height="110" rx="5" fill="#F3E8FD" stroke="#9334E6" stroke-width="1.5" />
+<text x="1365.0" y="698" class="node-title" text-anchor="middle" fill="#681DA8">SCR-14: Design Detail Screen</text>
+<text x="1365.0" y="711" class="node-sub" text-anchor="middle">DesignDetailActivity</text>
+<text x="1160" y="723" class="node-detail">Opened from History or Favorites</text>
+<text x="1160" y="734" class="node-detail">Shows original &amp; generated photos</text>
+<text x="1160" y="745" class="node-detail">Actions: Toggle Favorite, Delete, Share</text>
+</g>
+<g id="scr_del_dialog" filter="url(#shadow)">
+<rect x="1150" y="830" width="430" height="70" rx="5" fill="#F3E8FD" stroke="#9334E6" stroke-width="1.5" />
+<text x="1365.0" y="848" class="node-title" text-anchor="middle" fill="#681DA8">Delete Confirmation Dialog</text>
+<text x="1365.0" y="861" class="node-sub" text-anchor="middle">AlertDialog</text>
+<text x="1160" y="873" class="node-detail">Confirms deletion -&gt; Deletes Firestore record</text>
+<text x="1160" y="884" class="node-detail">Triggers LocalImageStore file cleanup</text>
+</g>
+<g filter="url(#shadow)">
+  <rect x="1330" y="1005" width="280" height="100" rx="4" fill="#FFFFFF" stroke="#DADCE0" stroke-width="1.2"/>
+  <text x="1340" y="1020" class="legend-title">DIAGRAM LEGEND (v1.1)</text>
+  <rect x="1340" y="1030" width="260" height="16" rx="3" fill="#E8F0FE" stroke="#1A73E8" stroke-width="1.2" />
+  <text x="1470.0" y="1041" class="legend-text" text-anchor="middle" fill="#174EA6">Onboarding &amp; Navigation Screen</text>
+  <rect x="1340" y="1050" width="260" height="16" rx="3" fill="#E6F4EA" stroke="#1E8E3E" stroke-width="1.2" />
+  <text x="1470.0" y="1061" class="legend-text" text-anchor="middle" fill="#0D652D">Core Creation &amp; Customization Screen</text>
+  <rect x="1340" y="1070" width="260" height="16" rx="3" fill="#FCE8E6" stroke="#D93025" stroke-width="1.2" />
+  <text x="1470.0" y="1081" class="legend-text" text-anchor="middle" fill="#A50E0E">AI Generation &amp; Error Modal</text>
+  <rect x="1340" y="1090" width="260" height="16" rx="3" fill="#F3E8FD" stroke="#9334E6" stroke-width="1.2" />
+  <text x="1470.0" y="1101" class="legend-text" text-anchor="middle" fill="#681DA8">History, Favorites &amp; Persistence Screen</text>
+</g>
+</svg>

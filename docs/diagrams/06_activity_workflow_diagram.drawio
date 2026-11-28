@@ -1,0 +1,234 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="Electron" modified="2026-11-27T19:00:00.000Z" agent="Mozilla/5.0" version="24.0.0" type="device">
+  <diagram id="page_1" name="Page-1">
+    <mxGraphModel dx="1600" dy="1000" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1650" pageHeight="1150" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+<mxCell id="title_box" value="&lt;b&gt;&lt;font style='font-size: 16px;'&gt;AI INTERIOR DESIGN – APPLICATION ACTIVITY WORKFLOW DIAGRAM (v1.1)&lt;/font&gt;&lt;/b&gt;&lt;br&gt;&lt;font style='font-size: 11px; color: #5f6368;'&gt;End-to-End Activity Workflow with Decision Logic, Customization Loop &amp; Persistence Branches | Reference: Approved SRS v1.2 &amp; SDS v1.0 | Shifa Tameer-e-Millat University (Sir Shaban)&lt;/font&gt;" style="html=1;rounded=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#bdc1c6;strokeWidth=1.5;align=left;spacingLeft=15;" vertex="1" parent="1">
+  <mxGeometry x="40" y="20" width="1570" height="50" as="geometry" />
+</mxCell>
+<mxCell id="c_user" value="SWIMLANE 1: USER INTERACTIONS" style="html=1;swimlane;startSize=28;rounded=1;arcSize=4;whiteSpace=wrap;fillColor=#E8EAED;strokeColor=#5F6368;fontColor=#202124;strokeWidth=1.5;fontStyle=1;fontSize=12;" vertex="1" parent="1">
+  <mxGeometry x="40" y="90" width="360" height="1010" as="geometry" />
+</mxCell>
+<mxCell id="c_ui" value="SWIMLANE 2: ANDROID PRESENTATION LAYER" style="html=1;swimlane;startSize=28;rounded=1;arcSize=4;whiteSpace=wrap;fillColor=#E8F0FE;strokeColor=#1A73E8;fontColor=#174EA6;strokeWidth=1.5;fontStyle=1;fontSize=12;" vertex="1" parent="1">
+  <mxGeometry x="420" y="90" width="420" height="1010" as="geometry" />
+</mxCell>
+<mxCell id="c_logic" value="SWIMLANE 3: BUSINESS LOGIC &amp; STORAGE" style="html=1;swimlane;startSize=28;rounded=1;arcSize=4;whiteSpace=wrap;fillColor=#E6F4EA;strokeColor=#1E8E3E;fontColor=#0D652D;strokeWidth=1.5;fontStyle=1;fontSize=12;" vertex="1" parent="1">
+  <mxGeometry x="860" y="90" width="390" height="1010" as="geometry" />
+</mxCell>
+<mxCell id="c_ext" value="SWIMLANE 4: EXTERNAL CLOUD &amp; AI SERVICES" style="html=1;swimlane;startSize=28;rounded=1;arcSize=4;whiteSpace=wrap;fillColor=#FEF7E0;strokeColor=#F9AB00;fontColor=#B06000;strokeWidth=1.5;fontStyle=1;fontSize=12;" vertex="1" parent="1">
+  <mxGeometry x="1270" y="90" width="340" height="1010" as="geometry" />
+</mxCell>
+<mxCell id="act_start" value="&lt;b&gt;Start&lt;/b&gt;" style="html=1;ellipse;whiteSpace=wrap;fillColor=#E8EAED;strokeColor=#5F6368;fontColor=#202124;strokeWidth=1.5;fontSize=11;" vertex="1" parent="1">
+  <mxGeometry x="180" y="130" width="80" height="40" as="geometry" />
+</mxCell>
+<mxCell id="act_launch" value="&lt;b&gt;Launch Application&lt;/b&gt;&lt;br&gt;&lt;font style='font-size: 10px; color: #5f6368;'&gt;SplashActivity opens&lt;/font&gt;" style="html=1;rounded=1;arcSize=6;whiteSpace=wrap;fillColor=#E8F0FE;strokeColor=#1A73E8;fontColor=#174EA6;strokeWidth=1.5;fontSize=11;" vertex="1" parent="1">
+  <mxGeometry x="540" y="130" width="180" height="50" as="geometry" />
+</mxCell>
+<mxCell id="dec_auth" value="&lt;b&gt;User Authenticated?&lt;/b&gt;" style="html=1;rhombus;whiteSpace=wrap;fillColor=#E6F4EA;strokeColor=#1E8E3E;fontColor=#0D652D;strokeWidth=1.5;fontSize=11;" vertex="1" parent="1">
+  <mxGeometry x="980" y="130" width="150" height="60" as="geometry" />
+</mxCell>
+<mxCell id="act_login" value="&lt;b&gt;Enter Credentials&lt;/b&gt;&lt;br&gt;&lt;font style='font-size: 10px; color: #5f6368;'&gt;LoginActivity / SignupActivity&lt;/font&gt;" style="html=1;rounded=1;arcSize=6;whiteSpace=wrap;fillColor=#E8F0FE;strokeColor=#1A73E8;fontColor=#174EA6;strokeWidth=1.5;fontSize=11;" vertex="1" parent="1">
+  <mxGeometry x="140" y="210" width="180" height="50" as="geometry" />
+</mxCell>
+<mxCell id="act_firebase_auth" value="&lt;b&gt;Verify Credentials&lt;/b&gt;&lt;br&gt;&lt;font style='font-size: 10px; color: #5f6368;'&gt;Firebase Authentication&lt;/font&gt;" style="html=1;rounded=1;arcSize=6;whiteSpace=wrap;fillColor=#FEF7E0;strokeColor=#F9AB00;fontColor=#B06000;strokeWidth=1.5;fontSize=11;" vertex="1" parent="1">
+  <mxGeometry x="1320" y="210" width="240" height="50" as="geometry" />
+</mxCell>
+<mxCell id="act_home" value="&lt;b&gt;Display Home Screen&lt;/b&gt;&lt;br&gt;&lt;font style='font-size: 10px; color: #5f6368;'&gt;HomeActivity Bottom Nav&lt;/font&gt;" style="html=1;rounded=1;arcSize=6;whiteSpace=wrap;fillColor=#E8F0FE;strokeColor=#1A73E8;fontColor=#174EA6;strokeWidth=1.5;fontSize=11;" vertex="1" parent="1">
+  <mxGeometry x="540" y="210" width="180" height="50" as="geometry" />
+</mxCell>
+<mxCell id="act_tap_new" value="&lt;b&gt;Select 'New Design'&lt;/b&gt;&lt;br&gt;&lt;font style='font-size: 10px; color: #5f6368;'&gt;Open Ingestion Screen&lt;/font&gt;" style="html=1;rounded=1;arcSize=6;whiteSpace=wrap;fillColor=#E8F0FE;strokeColor=#1A73E8;fontColor=#174EA6;strokeWidth=1.5;fontSize=11;" vertex="1" parent="1">
+  <mxGeometry x="140" y="300" width="180" height="50" as="geometry" />
+</mxCell>
+<mxCell id="act_pick_img" value="&lt;b&gt;Capture / Select Room Photo&lt;/b&gt;&lt;br&gt;&lt;font style='font-size: 10px; color: #5f6368;'&gt;Gallery or Device Camera&lt;/font&gt;" style="html=1;rounded=1;arcSize=6;whiteSpace=wrap;fillColor=#E6F4EA;strokeColor=#1E8E3E;fontColor=#0D652D;strokeWidth=1.5;fontSize=11;" vertex="1" parent="1">
+  <mxGeometry x="140" y="380" width="180" height="50" as="geometry" />
+</mxCell>
+<mxCell id="act_downscale" value="&lt;b&gt;Downscale Image (~1024px)&lt;/b&gt;&lt;br&gt;&lt;font style='font-size: 10px; color: #5f6368;'&gt;ImagePickerHelper &amp; EXIF fix&lt;/font&gt;" style="html=1;rounded=1;arcSize=6;whiteSpace=wrap;fillColor=#E6F4EA;strokeColor=#1E8E3E;fontColor=#0D652D;strokeWidth=1.5;fontSize=11;" vertex="1" parent="1">
+  <mxGeometry x="950" y="380" width="210" height="50" as="geometry" />
+</mxCell>
+<mxCell id="act_pref" value="&lt;b&gt;Configure Room, Style &amp; Colors&lt;/b&gt;&lt;br&gt;&lt;font style='font-size: 10px; color: #5f6368;'&gt;Select chips &amp; palettes&lt;/font&gt;" style="html=1;rounded=1;arcSize=6;whiteSpace=wrap;fillColor=#E6F4EA;strokeColor=#1E8E3E;fontColor=#0D652D;strokeWidth=1.5;fontSize=11;" vertex="1" parent="1">
+  <mxGeometry x="140" y="460" width="180" height="50" as="geometry" />
+</mxCell>
+<mxCell id="act_tap_gen" value="&lt;b&gt;Tap 'Generate Design'&lt;/b&gt;" style="html=1;rounded=1;arcSize=6;whiteSpace=wrap;fillColor=#E6F4EA;strokeColor=#1E8E3E;fontColor=#0D652D;strokeWidth=1.5;fontSize=11;" vertex="1" parent="1">
+  <mxGeometry x="140" y="540" width="180" height="45" as="geometry" />
+</mxCell>
+<mxCell id="dec_valid" value="&lt;b&gt;Input Valid?&lt;/b&gt;&lt;br&gt;&lt;font style='font-size: 10px; color: #5f6368;'&gt;Photo &amp; Options checked&lt;/font&gt;" style="html=1;rhombus;whiteSpace=wrap;fillColor=#E8F0FE;strokeColor=#1A73E8;fontColor=#174EA6;strokeWidth=1.5;fontSize=11;" vertex="1" parent="1">
+  <mxGeometry x="555" y="535" width="150" height="55" as="geometry" />
+</mxCell>
+<mxCell id="act_prompt" value="&lt;b&gt;Synthesize Prompt String&lt;/b&gt;&lt;br&gt;&lt;font style='font-size: 10px; color: #5f6368;'&gt;PromptBuilder.build()&lt;/font&gt;" style="html=1;rounded=1;arcSize=6;whiteSpace=wrap;fillColor=#E6F4EA;strokeColor=#1E8E3E;fontColor=#0D652D;strokeWidth=1.5;fontSize=11;" vertex="1" parent="1">
+  <mxGeometry x="950" y="535" width="210" height="50" as="geometry" />
+</mxCell>
+<mxCell id="act_call_ai" value="&lt;b&gt;Dispatch Multipart POST&lt;/b&gt;&lt;br&gt;&lt;font style='font-size: 10px; color: #5f6368;'&gt;AiClient via TLS 1.3&lt;/font&gt;" style="html=1;rounded=1;arcSize=6;whiteSpace=wrap;fillColor=#E6F4EA;strokeColor=#1E8E3E;fontColor=#0D652D;strokeWidth=1.5;fontSize=11;" vertex="1" parent="1">
+  <mxGeometry x="950" y="620" width="210" height="50" as="geometry" />
+</mxCell>
+<mxCell id="act_ai_service" value="&lt;b&gt;Generate Room Redesign&lt;/b&gt;&lt;br&gt;&lt;font style='font-size: 10px; color: #5f6368;'&gt;External AI Service (TBD)&lt;/font&gt;" style="html=1;rounded=1;arcSize=6;whiteSpace=wrap;fillColor=#FCE8E6;strokeColor=#D93025;fontColor=#A50E0E;strokeWidth=1.5;fontSize=11;" vertex="1" parent="1">
+  <mxGeometry x="1320" y="620" width="240" height="50" as="geometry" />
+</mxCell>
+<mxCell id="dec_ai_res" value="&lt;b&gt;Generation Success?&lt;/b&gt;&lt;br&gt;&lt;font style='font-size: 10px; color: #5f6368;'&gt;HTTP 200 vs 4xx/5xx&lt;/font&gt;" style="html=1;rhombus;whiteSpace=wrap;fillColor=#E6F4EA;strokeColor=#1E8E3E;fontColor=#0D652D;strokeWidth=1.5;fontSize=11;" vertex="1" parent="1">
+  <mxGeometry x="980" y="700" width="150" height="55" as="geometry" />
+</mxCell>
+<mxCell id="act_err_dialog" value="&lt;b&gt;Display Error Dialog&lt;/b&gt;&lt;br&gt;&lt;font style='font-size: 10px; color: #5f6368;'&gt;Retry or Cancel options&lt;/font&gt;" style="html=1;rounded=1;arcSize=6;whiteSpace=wrap;fillColor=#E8F0FE;strokeColor=#1A73E8;fontColor=#174EA6;strokeWidth=1.5;fontSize=11;" vertex="1" parent="1">
+  <mxGeometry x="540" y="705" width="180" height="50" as="geometry" />
+</mxCell>
+<mxCell id="act_cache_img" value="&lt;b&gt;Cache Generated Bitmap&lt;/b&gt;&lt;br&gt;&lt;font style='font-size: 10px; color: #5f6368;'&gt;LocalImageStore (Option A)&lt;/font&gt;" style="html=1;rounded=1;arcSize=6;whiteSpace=wrap;fillColor=#F3E8FD;strokeColor=#9334E6;fontColor=#681DA8;strokeWidth=1.5;fontSize=11;" vertex="1" parent="1">
+  <mxGeometry x="950" y="785" width="210" height="50" as="geometry" />
+</mxCell>
+<mxCell id="act_open_res" value="&lt;b&gt;Open ResultActivity&lt;/b&gt;&lt;br&gt;&lt;font style='font-size: 10px; color: #5f6368;'&gt;6 Intent Extras passed&lt;/font&gt;" style="html=1;rounded=1;arcSize=6;whiteSpace=wrap;fillColor=#E8F0FE;strokeColor=#1A73E8;fontColor=#174EA6;strokeWidth=1.5;fontSize=11;" vertex="1" parent="1">
+  <mxGeometry x="540" y="785" width="180" height="50" as="geometry" />
+</mxCell>
+<mxCell id="act_compare" value="&lt;b&gt;Inspect Before/After Slider&lt;/b&gt;&lt;br&gt;&lt;font style='font-size: 10px; color: #5f6368;'&gt;Drag split divider touch view&lt;/font&gt;" style="html=1;rounded=1;arcSize=6;whiteSpace=wrap;fillColor=#E8F0FE;strokeColor=#1A73E8;fontColor=#174EA6;strokeWidth=1.5;fontSize=11;" vertex="1" parent="1">
+  <mxGeometry x="140" y="785" width="180" height="50" as="geometry" />
+</mxCell>
+<mxCell id="dec_action" value="&lt;b&gt;User Next Action?&lt;/b&gt;&lt;br&gt;&lt;font style='font-size: 10px; color: #5f6368;'&gt;Branching Decision&lt;/font&gt;" style="html=1;rhombus;whiteSpace=wrap;fillColor=#E8F0FE;strokeColor=#1A73E8;fontColor=#174EA6;strokeWidth=1.5;fontSize=11;" vertex="1" parent="1">
+  <mxGeometry x="555" y="875" width="150" height="60" as="geometry" />
+</mxCell>
+<mxCell id="act_custom" value="&lt;b&gt;Customize (6 Categories)&lt;/b&gt;&lt;br&gt;&lt;font style='font-size: 10px; color: #5f6368;'&gt;FR-CUS-006, FR-CUS-007 Invariant&lt;/font&gt;" style="html=1;rounded=1;arcSize=6;whiteSpace=wrap;fillColor=#E6F4EA;strokeColor=#1E8E3E;fontColor=#0D652D;strokeWidth=1.5;fontSize=11;" vertex="1" parent="1">
+  <mxGeometry x="950" y="880" width="210" height="50" as="geometry" />
+</mxCell>
+<mxCell id="act_undoredo" value="&lt;b&gt;Undo / Redo Version&lt;/b&gt;&lt;br&gt;&lt;font style='font-size: 10px; color: #5f6368;'&gt;Navigate session stack&lt;/font&gt;" style="html=1;rounded=1;arcSize=6;whiteSpace=wrap;fillColor=#E6F4EA;strokeColor=#1E8E3E;fontColor=#0D652D;strokeWidth=1.5;fontSize=11;" vertex="1" parent="1">
+  <mxGeometry x="140" y="880" width="180" height="50" as="geometry" />
+</mxCell>
+<mxCell id="act_save" value="&lt;b&gt;Save Design to Firestore&lt;/b&gt;&lt;br&gt;&lt;font style='font-size: 10px; color: #5f6368;'&gt;Metadata + Internal storage&lt;/font&gt;" style="html=1;rounded=1;arcSize=6;whiteSpace=wrap;fillColor=#F3E8FD;strokeColor=#9334E6;fontColor=#681DA8;strokeWidth=1.5;fontSize=11;" vertex="1" parent="1">
+  <mxGeometry x="950" y="960" width="210" height="50" as="geometry" />
+</mxCell>
+<mxCell id="act_firestore_save" value="&lt;b&gt;Write Document&lt;/b&gt;&lt;br&gt;&lt;font style='font-size: 10px; color: #5f6368;'&gt;users/{uid}/designs/{id}&lt;/font&gt;" style="html=1;rounded=1;arcSize=6;whiteSpace=wrap;fillColor=#FEF7E0;strokeColor=#F9AB00;fontColor=#B06000;strokeWidth=1.5;fontSize=11;" vertex="1" parent="1">
+  <mxGeometry x="1320" y="960" width="240" height="50" as="geometry" />
+</mxCell>
+<mxCell id="act_export" value="&lt;b&gt;Download / Share&lt;/b&gt;&lt;br&gt;&lt;font style='font-size: 10px; color: #5f6368;'&gt;MediaStore / FileProvider&lt;/font&gt;" style="html=1;rounded=1;arcSize=6;whiteSpace=wrap;fillColor=#F3E8FD;strokeColor=#9334E6;fontColor=#681DA8;strokeWidth=1.5;fontSize=11;" vertex="1" parent="1">
+  <mxGeometry x="140" y="960" width="180" height="50" as="geometry" />
+</mxCell>
+<mxCell id="act_end" value="&lt;b&gt;End / Exit&lt;/b&gt;" style="html=1;ellipse;whiteSpace=wrap;fillColor=#E8EAED;strokeColor=#5F6368;fontColor=#202124;strokeWidth=1.5;fontSize=11;" vertex="1" parent="1">
+  <mxGeometry x="590" y="1040" width="80" height="40" as="geometry" />
+</mxCell>
+<mxCell id="w1" value="" style="html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;strokeColor=#5f6368;strokeWidth=1.5;endArrow=classic;" edge="1" parent="1" source="act_start" target="act_launch">
+  <mxGeometry relative="1" as="geometry">
+      </mxGeometry>
+</mxCell>
+<mxCell id="w2" value="" style="html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;strokeColor=#5f6368;strokeWidth=1.5;endArrow=classic;" edge="1" parent="1" source="act_launch" target="dec_auth">
+  <mxGeometry relative="1" as="geometry">
+      </mxGeometry>
+</mxCell>
+<mxCell id="w3" value="[No]" style="html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;strokeColor=#5f6368;strokeWidth=1.5;endArrow=classic;" edge="1" parent="1" source="dec_auth" target="act_login">
+  <mxGeometry relative="1" as="geometry">
+      </mxGeometry>
+</mxCell>
+<mxCell id="w4" value="submit" style="html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;strokeColor=#5f6368;strokeWidth=1.5;endArrow=classic;" edge="1" parent="1" source="act_login" target="act_firebase_auth">
+  <mxGeometry relative="1" as="geometry">
+      </mxGeometry>
+</mxCell>
+<mxCell id="w5" value="[Success]" style="html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;strokeColor=#5f6368;strokeWidth=1.5;endArrow=classic;" edge="1" parent="1" source="act_firebase_auth" target="act_home">
+  <mxGeometry relative="1" as="geometry">
+      </mxGeometry>
+</mxCell>
+<mxCell id="w6" value="[Yes]" style="html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;strokeColor=#5f6368;strokeWidth=1.5;endArrow=classic;" edge="1" parent="1" source="dec_auth" target="act_home">
+  <mxGeometry relative="1" as="geometry">
+      </mxGeometry>
+</mxCell>
+<mxCell id="w7" value="" style="html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;strokeColor=#5f6368;strokeWidth=1.5;endArrow=classic;" edge="1" parent="1" source="act_home" target="act_tap_new">
+  <mxGeometry relative="1" as="geometry">
+      </mxGeometry>
+</mxCell>
+<mxCell id="w8" value="" style="html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;strokeColor=#5f6368;strokeWidth=1.5;endArrow=classic;" edge="1" parent="1" source="act_tap_new" target="act_pick_img">
+  <mxGeometry relative="1" as="geometry">
+      </mxGeometry>
+</mxCell>
+<mxCell id="w9" value="" style="html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;strokeColor=#5f6368;strokeWidth=1.5;endArrow=classic;" edge="1" parent="1" source="act_pick_img" target="act_downscale">
+  <mxGeometry relative="1" as="geometry">
+      </mxGeometry>
+</mxCell>
+<mxCell id="w10" value="scaled URI" style="html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;strokeColor=#5f6368;strokeWidth=1.5;endArrow=classic;" edge="1" parent="1" source="act_downscale" target="act_pref">
+  <mxGeometry relative="1" as="geometry">
+      </mxGeometry>
+</mxCell>
+<mxCell id="w11" value="" style="html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;strokeColor=#5f6368;strokeWidth=1.5;endArrow=classic;" edge="1" parent="1" source="act_pref" target="act_tap_gen">
+  <mxGeometry relative="1" as="geometry">
+      </mxGeometry>
+</mxCell>
+<mxCell id="w12" value="" style="html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;strokeColor=#5f6368;strokeWidth=1.5;endArrow=classic;" edge="1" parent="1" source="act_tap_gen" target="dec_valid">
+  <mxGeometry relative="1" as="geometry">
+      </mxGeometry>
+</mxCell>
+<mxCell id="w13" value="[Valid]" style="html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;strokeColor=#5f6368;strokeWidth=1.5;endArrow=classic;" edge="1" parent="1" source="dec_valid" target="act_prompt">
+  <mxGeometry relative="1" as="geometry">
+      </mxGeometry>
+</mxCell>
+<mxCell id="w14" value="[Invalid]" style="html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;strokeColor=#5f6368;strokeWidth=1.5;endArrow=classic;" edge="1" parent="1" source="dec_valid" target="act_pref">
+  <mxGeometry relative="1" as="geometry">
+      </mxGeometry>
+</mxCell>
+<mxCell id="w15" value="" style="html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;strokeColor=#5f6368;strokeWidth=1.5;endArrow=classic;" edge="1" parent="1" source="act_prompt" target="act_call_ai">
+  <mxGeometry relative="1" as="geometry">
+      </mxGeometry>
+</mxCell>
+<mxCell id="w16" value="" style="html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;strokeColor=#5f6368;strokeWidth=1.5;endArrow=classic;" edge="1" parent="1" source="act_call_ai" target="act_ai_service">
+  <mxGeometry relative="1" as="geometry">
+      </mxGeometry>
+</mxCell>
+<mxCell id="w17" value="" style="html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;strokeColor=#5f6368;strokeWidth=1.5;endArrow=classic;" edge="1" parent="1" source="act_ai_service" target="dec_ai_res">
+  <mxGeometry relative="1" as="geometry">
+      </mxGeometry>
+</mxCell>
+<mxCell id="w18" value="[Success]" style="html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;strokeColor=#5f6368;strokeWidth=1.5;endArrow=classic;" edge="1" parent="1" source="dec_ai_res" target="act_cache_img">
+  <mxGeometry relative="1" as="geometry">
+      </mxGeometry>
+</mxCell>
+<mxCell id="w19" value="[Failure]" style="html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;strokeColor=#5f6368;strokeWidth=1.5;endArrow=classic;" edge="1" parent="1" source="dec_ai_res" target="act_err_dialog">
+  <mxGeometry relative="1" as="geometry">
+      </mxGeometry>
+</mxCell>
+<mxCell id="w20" value="retry" style="html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;strokeColor=#5f6368;strokeWidth=1.5;endArrow=classic;" edge="1" parent="1" source="act_err_dialog" target="act_call_ai">
+  <mxGeometry relative="1" as="geometry">
+      </mxGeometry>
+</mxCell>
+<mxCell id="w21" value="" style="html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;strokeColor=#5f6368;strokeWidth=1.5;endArrow=classic;" edge="1" parent="1" source="act_cache_img" target="act_open_res">
+  <mxGeometry relative="1" as="geometry">
+      </mxGeometry>
+</mxCell>
+<mxCell id="w22" value="" style="html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;strokeColor=#5f6368;strokeWidth=1.5;endArrow=classic;" edge="1" parent="1" source="act_open_res" target="act_compare">
+  <mxGeometry relative="1" as="geometry">
+      </mxGeometry>
+</mxCell>
+<mxCell id="w23" value="" style="html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;strokeColor=#5f6368;strokeWidth=1.5;endArrow=classic;" edge="1" parent="1" source="act_compare" target="dec_action">
+  <mxGeometry relative="1" as="geometry">
+      </mxGeometry>
+</mxCell>
+<mxCell id="w_custom" value="[Customize]" style="html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;strokeColor=#5f6368;strokeWidth=1.5;endArrow=classic;" edge="1" parent="1" source="dec_action" target="act_custom">
+  <mxGeometry relative="1" as="geometry">
+      </mxGeometry>
+</mxCell>
+<mxCell id="w_custom_loop" value="re-prompt(ORIGINAL)" style="html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;strokeColor=#D93025;strokeWidth=1.5;endArrow=classic;" edge="1" parent="1" source="act_custom" target="act_call_ai">
+  <mxGeometry relative="1" as="geometry">
+      </mxGeometry>
+</mxCell>
+<mxCell id="w_undo" value="[Undo/Redo]" style="html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;strokeColor=#5f6368;strokeWidth=1.5;endArrow=classic;" edge="1" parent="1" source="dec_action" target="act_undoredo">
+  <mxGeometry relative="1" as="geometry">
+      </mxGeometry>
+</mxCell>
+<mxCell id="w_undo_loop" value="swap bitmap" style="html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;strokeColor=#5f6368;strokeWidth=1.5;endArrow=classic;" edge="1" parent="1" source="act_undoredo" target="act_compare">
+  <mxGeometry relative="1" as="geometry">
+      </mxGeometry>
+</mxCell>
+<mxCell id="w_save" value="[Save]" style="html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;strokeColor=#5f6368;strokeWidth=1.5;endArrow=classic;" edge="1" parent="1" source="dec_action" target="act_save">
+  <mxGeometry relative="1" as="geometry">
+      </mxGeometry>
+</mxCell>
+<mxCell id="w_save_cloud" value="persist" style="html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;strokeColor=#5f6368;strokeWidth=1.5;endArrow=classic;" edge="1" parent="1" source="act_save" target="act_firestore_save">
+  <mxGeometry relative="1" as="geometry">
+      </mxGeometry>
+</mxCell>
+<mxCell id="w_export" value="[Export/Share]" style="html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;strokeColor=#5f6368;strokeWidth=1.5;endArrow=classic;" edge="1" parent="1" source="dec_action" target="act_export">
+  <mxGeometry relative="1" as="geometry">
+      </mxGeometry>
+</mxCell>
+<mxCell id="w_finish" value="[Exit Session]" style="html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;strokeColor=#5f6368;strokeWidth=1.5;endArrow=classic;" edge="1" parent="1" source="dec_action" target="act_end">
+  <mxGeometry relative="1" as="geometry">
+      </mxGeometry>
+</mxCell>
+<mxCell id="note_0" value="&lt;font style='font-size: 10px; color: #b06000;'&gt;&lt;b&gt;ORIGINAL PHOTO INVARIANT:&lt;/b&gt; CRITICAL RE-PROMPTING INVARIANT (FR-CUS-006, FR-CUS-007): In the Customization loop, PromptBuilder re-synthesizes the prompt using PromptBuilder.build() and re-dispatches the downscaled ORIGINAL room photo (EXTRA_ORIGINAL_PATH) to the AI service.&lt;/font&gt;" style="html=1;shape=note;whiteSpace=wrap;size=14;verticalAlign=top;align=left;spacingLeft=8;spacingTop=6;fillColor=#fff9c4;strokeColor=#fbc02d;strokeWidth=1;" vertex="1" parent="1">
+  <mxGeometry x="860" y="1030" width="390" height="75" as="geometry" />
+</mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

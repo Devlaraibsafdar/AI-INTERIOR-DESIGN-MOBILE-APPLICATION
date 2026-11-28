@@ -1,0 +1,203 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1650" height="1150" viewBox="0 0 1650 1150">
+<defs>
+
+  <filter id="shadow" x="-3%" y="-3%" width="106%" height="106%" filterUnits="userSpaceOnUse">
+    <feGaussianBlur in="SourceAlpha" stdDeviation="2"/>
+    <feOffset dx="1" dy="2" result="offsetblur"/>
+    <feComponentTransfer><feFuncA type="linear" slope="0.12"/></feComponentTransfer>
+    <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <marker id="arrow-classic" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#5f6368"/>
+  </marker>
+  <marker id="arrow-dashed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#F57F17"/>
+  </marker>
+  <marker id="arrow-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#1A73E8"/>
+  </marker>
+  <marker id="arrow-green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#1E8E3E"/>
+  </marker>
+
+</defs>
+<style>
+
+  text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+  .title { font-size: 16px; font-weight: bold; fill: #202124; }
+  .subtitle { font-size: 11px; fill: #5F6368; }
+  .container-title { font-size: 12px; font-weight: bold; }
+  .node-title { font-size: 11px; font-weight: bold; }
+  .node-sub { font-size: 9.5px; fill: #5F6368; }
+  .node-detail { font-size: 8.5px; fill: #3C4043; }
+  .edge-label { font-size: 9.5px; fill: #3C4043; background: #FFF; font-weight: 500; }
+  .note-text { font-size: 9px; fill: #8A4B00; }
+  .legend-title { font-size: 10px; font-weight: bold; fill: #3C4043; }
+  .legend-text { font-size: 9px; }
+
+</style>
+<rect width="1650" height="1150" fill="#FAFBFC"/>
+<rect x="40" y="20" width="1570" height="52" rx="6" fill="#FFFFFF" stroke="#DADCE0" stroke-width="1.5" filter="url(#shadow)"/>
+<text x="58" y="43" class="title">AI INTERIOR DESIGN – CLOUD FIRESTORE NoSQL DATA MODEL &amp; STORAGE ARCHITECTURE (v1.1)</text>
+<text x="58" y="60" class="subtitle">Document Hierarchy, Entity Attribute Schema, Granular Security Rules &amp; Storage Analysis | Reference: Approved SRS v1.2 &amp; SDS v1.0 | Shifa Tameer-e-Millat University (Sir Shaban)</text>
+<g id="c_firestore">
+  <rect x="40" y="90" width="1020" height="560" rx="6" fill="#FEF7E0" stroke="#F9AB00" stroke-width="1.5" />
+  <path d="M 40 116 L 1060 116" stroke="#F9AB00" stroke-width="1.2"/>
+  <text x="52" y="108" class="container-title" fill="#B06000">CLOUD FIRESTORE NoSQL HIERARCHY: users/{uid}/designs/{designId}</text>
+</g>
+<g id="c_storage">
+  <rect x="1090" y="90" width="520" height="560" rx="6" fill="#F3E8FD" stroke="#9334E6" stroke-width="1.5" />
+  <path d="M 1090 116 L 1610 116" stroke="#9334E6" stroke-width="1.2"/>
+  <text x="1102" y="108" class="container-title" fill="#681DA8">STORAGE ARCHITECTURE (OI-03: OPTION A BASELINE vs. OPTION B)</text>
+</g>
+<g id="c_rules">
+  <rect x="40" y="680" width="1570" height="420" rx="6" fill="#FAFAFA" stroke="#BDC1C6" stroke-width="1.5" />
+  <path d="M 40 706 L 1610 706" stroke="#BDC1C6" stroke-width="1.2"/>
+  <text x="52" y="698" class="container-title" fill="#3C4043">SECURITY RULES &amp; RUNTIME SESSION DATA STRUCTURES</text>
+</g>
+<path d="M 390 250 L 470 250 " fill="none" stroke="#F9AB00" stroke-width="1.5"  marker-end="url(#arrow-classic)"/>
+<rect x="263.6" y="234.0" width="340.8" height="15" fill="#FFFFFF" rx="3" stroke="#DADCE0" stroke-width="0.8"/>
+<text x="430.0" y="245.0" class="edge-label" text-anchor="middle">Document Ownership Association (1 : N Subcollection)</text>
+<path d="M 1030 250 L 1120 250 " fill="none" stroke="#9334E6" stroke-width="1.5"  marker-end="url(#arrow-classic)"/>
+<rect x="979.0" y="234.0" width="200.0" height="15" fill="#FFFFFF" rx="3" stroke="#DADCE0" stroke-width="0.8"/>
+<text x="1075.0" y="245.0" class="edge-label" text-anchor="middle">points to local filesystem URI</text>
+<path d="M 1030 450 L 1120 450 " fill="none" stroke="#F57F17" stroke-width="1.5" stroke-dasharray="4,4" marker-end="url(#arrow-dashed)"/>
+<rect x="988.6" y="434.0" width="180.8" height="15" fill="#FFFFFF" rx="3" stroke="#DADCE0" stroke-width="0.8"/>
+<text x="1075.0" y="445.0" class="edge-label" text-anchor="middle">proposed remote downloadURL</text>
+<g id="ent_user" filter="url(#shadow)">
+<rect x="70" y="140" width="320" height="220" rx="5" fill="#FEF7E0" stroke="#F9AB00" stroke-width="1.5" />
+<text x="230.0" y="158" class="node-title" text-anchor="middle" fill="#B06000">User Document</text>
+<text x="230.0" y="171" class="node-sub" text-anchor="middle">users/{uid}</text>
+<text x="80" y="183" class="node-detail">uid : String [Firebase Auth UID, Document ID]</text>
+<text x="80" y="194" class="node-detail">email : String [User login email]</text>
+<text x="80" y="205" class="node-detail">displayName : String [Optional profile name]</text>
+<text x="80" y="216" class="node-detail">createdAt : Timestamp [Account registration time]</text>
+<text x="80" y="227" class="node-detail">------------------------------------</text>
+<text x="80" y="238" class="node-detail">Contains Subcollection: 'designs'</text>
+</g>
+<g id="ent_design" filter="url(#shadow)">
+<rect x="470" y="140" width="560" height="480" rx="5" fill="#FEF7E0" stroke="#F9AB00" stroke-width="1.5" />
+<text x="750.0" y="158" class="node-title" text-anchor="middle" fill="#B06000">Design Document</text>
+<text x="750.0" y="171" class="node-sub" text-anchor="middle">users/{uid}/designs/{designId}</text>
+<text x="480" y="183" class="node-detail">id : String [UUID v4, Document ID, Confirmed]</text>
+<text x="480" y="194" class="node-detail">userId : String [Document Owner UID, matches path, Confirmed]</text>
+<text x="480" y="205" class="node-detail">originalImagePath : String [Absolute local file URI, Confirmed]</text>
+<text x="480" y="216" class="node-detail">generatedImagePath : String [Absolute local file URI, Confirmed]</text>
+<text x="480" y="227" class="node-detail">roomType : String ['Bedroom'|'Living Room'|'Kitchen'|'Office']</text>
+<text x="480" y="238" class="node-detail">style : String ['Modern'|'Minimalist'|'Luxury'|'Traditional']</text>
+<text x="480" y="249" class="node-detail">colors : String [Selected color scheme descriptor, Confirmed]</text>
+<text x="480" y="260" class="node-detail">prompt : String [Complete synthesized English prompt, Confirmed]</text>
+<text x="480" y="271" class="node-detail">isFavorite : Boolean [Favorite flag, default false, Confirmed]</text>
+<text x="480" y="282" class="node-detail">createdAt : Long [Timestamp in Unix epoch ms, Confirmed in SDS]</text>
+<text x="480" y="293" class="node-detail">----------------------------------------------------------------</text>
+<text x="480" y="304" class="node-detail">INDEXES (Justified by actual queries in DesignRepository):</text>
+<text x="480" y="315" class="node-detail">• Composite Index: userId ASC, createdAt DESC (getDesigns)</text>
+<text x="480" y="326" class="node-detail">• Composite Index: userId ASC, isFavorite ASC, createdAt DESC (getFavorites)</text>
+</g>
+<g id="opt_a" filter="url(#shadow)">
+<rect x="1120" y="140" width="460" height="220" rx="5" fill="#F3E8FD" stroke="#9334E6" stroke-width="1.5" />
+<text x="1350.0" y="158" class="node-title" text-anchor="middle" fill="#681DA8">Option A: Local App Storage</text>
+<text x="1350.0" y="171" class="node-sub" text-anchor="middle">PLANNED BASELINE — PENDING APPROVAL (OI-03)</text>
+<text x="1130" y="183" class="node-detail">Root Directory: context.getFilesDir() / 'designs/'</text>
+<text x="1130" y="194" class="node-detail">original_&lt;id&gt;.jpg [Downscaled room photo ~1024px]</text>
+<text x="1130" y="205" class="node-detail">generated_&lt;id&gt;.jpg [Saved redesigned room bitmap]</text>
+<text x="1130" y="216" class="node-detail">temp_&lt;timestamp&gt;.jpg [Active session cache bitmaps]</text>
+<text x="1130" y="227" class="node-detail">---------------------------------------------</text>
+<text x="1130" y="238" class="node-detail">STATUS: Planned Implementation Baseline (Pending Approval).</text>
+<text x="1130" y="249" class="node-detail">LIMITATION (OI-26): Local paths in Firestore CANNOT</text>
+<text x="1130" y="260" class="node-detail">retrieve image files from another physical device.</text>
+<text x="1130" y="271" class="node-detail">No cross-device synchronization under Option A.</text>
+</g>
+<g id="opt_b" filter="url(#shadow)">
+<rect x="1120" y="390" width="460" height="220" rx="5" fill="#FFF9C4" stroke="#F57F17" stroke-width="1.5" stroke-dasharray="4,4"/>
+<text x="1350.0" y="408" class="node-title" text-anchor="middle" fill="#E65100">Option B: Firebase Storage</text>
+<text x="1350.0" y="421" class="node-sub" text-anchor="middle">PROPOSED ALTERNATIVE (OI-03)</text>
+<text x="1130" y="433" class="node-detail">Bucket URI: gs://&lt;app-id&gt;.appspot.com/users/{uid}/designs/{id}/</text>
+<text x="1130" y="444" class="node-detail">original.jpg [Full-resolution original room photo]</text>
+<text x="1130" y="455" class="node-detail">generated.jpg [Full-resolution redesigned image]</text>
+<text x="1130" y="466" class="node-detail">---------------------------------------------</text>
+<text x="1130" y="477" class="node-detail">STATUS: Proposed Alternative (Unresolved Decision OI-03).</text>
+<text x="1130" y="488" class="node-detail">ADVANTAGE: Enables cross-device multi-phone syncing.</text>
+<text x="1130" y="499" class="node-detail">Subject to student billing limits and instructor confirmation.</text>
+</g>
+<g id="box_rules" filter="url(#shadow)">
+<rect x="70" y="730" width="520" height="340" rx="5" fill="#E8F0FE" stroke="#1A73E8" stroke-width="1.5" />
+<text x="330.0" y="748" class="node-title" text-anchor="middle" fill="#174EA6">Granular Cloud Firestore Security Rules</text>
+<text x="330.0" y="761" class="node-sub" text-anchor="middle">Corrected Defense-in-Depth Authorization Policy</text>
+<text x="80" y="773" class="node-detail">rules_version = '2';</text>
+<text x="80" y="784" class="node-detail">service cloud.firestore {</text>
+<text x="80" y="795" class="node-detail">  match /databases/{database}/documents {</text>
+<text x="80" y="806" class="node-detail">    match /users/{userId}/designs/{designId} {</text>
+<text x="80" y="817" class="node-detail">      // Separate granular CRUD authorization policies:</text>
+<text x="80" y="828" class="node-detail">      allow read: if request.auth != null</text>
+<text x="80" y="839" class="node-detail">                  &amp;&amp; request.auth.uid == userId;</text>
+<text x="80" y="850" class="node-detail">      allow create: if request.auth != null</text>
+<text x="80" y="861" class="node-detail">                    &amp;&amp; request.auth.uid == userId</text>
+<text x="80" y="872" class="node-detail">                    &amp;&amp; request.resource.data.userId == userId;</text>
+<text x="80" y="883" class="node-detail">      allow update: if request.auth != null</text>
+<text x="80" y="894" class="node-detail">                    &amp;&amp; request.auth.uid == userId</text>
+<text x="80" y="905" class="node-detail">                    &amp;&amp; request.resource.data.userId == resource.data.userId;</text>
+<text x="80" y="916" class="node-detail">      allow delete: if request.auth != null</text>
+<text x="80" y="927" class="node-detail">                    &amp;&amp; request.auth.uid == userId;</text>
+<text x="80" y="938" class="node-detail">    }</text>
+<text x="80" y="949" class="node-detail">  }</text>
+<text x="80" y="960" class="node-detail">}</text>
+</g>
+<g id="ent_custom_opts" filter="url(#shadow)">
+<rect x="630" y="730" width="440" height="340" rx="5" fill="#E6F4EA" stroke="#1E8E3E" stroke-width="1.5" />
+<text x="850.0" y="748" class="node-title" text-anchor="middle" fill="#0D652D">In-Memory Value Object: CustomOptions</text>
+<text x="850.0" y="761" class="node-sub" text-anchor="middle">com.example.aiinteriordesign.result.CustomOptions</text>
+<text x="640" y="773" class="node-detail">Package: com.example.aiinteriordesign.result</text>
+<text x="640" y="784" class="node-detail">Fields (6 Confirmed Categories):</text>
+<text x="640" y="795" class="node-detail">• wallColor : String [Selected paint / finish]</text>
+<text x="640" y="806" class="node-detail">• furnitureStyle : String [Selected furniture style]</text>
+<text x="640" y="817" class="node-detail">• curtains : String [Selected window treatment]</text>
+<text x="640" y="828" class="node-detail">• lighting : String [Selected lighting warmth / type]</text>
+<text x="640" y="839" class="node-detail">• carpetFlooring : String [Selected rug / flooring]</text>
+<text x="640" y="850" class="node-detail">• decorations : String [Accent décor, plants, paintings]</text>
+<text x="640" y="861" class="node-detail">---------------------------------------------</text>
+<text x="640" y="872" class="node-detail">Scope: Active result session dialog only.</text>
+<text x="640" y="883" class="node-detail">Enclosed in prompt string when re-generated.</text>
+</g>
+<g id="ent_version" filter="url(#shadow)">
+<rect x="1110" y="730" width="470" height="340" rx="5" fill="#E6F4EA" stroke="#1E8E3E" stroke-width="1.5" />
+<text x="1345.0" y="748" class="node-title" text-anchor="middle" fill="#0D652D">Session Version Entity: DesignVersion</text>
+<text x="1345.0" y="761" class="node-sub" text-anchor="middle">DesignVersionManager.DesignVersion</text>
+<text x="1120" y="773" class="node-detail">Package: com.example.aiinteriordesign.result.DesignVersionManager</text>
+<text x="1120" y="784" class="node-detail">Fields:</text>
+<text x="1120" y="795" class="node-detail">• imagePath : String [Local disk path to redesign bitmap]</text>
+<text x="1120" y="806" class="node-detail">• prompt : String [Prompt string used for this version]</text>
+<text x="1120" y="817" class="node-detail">---------------------------------------------</text>
+<text x="1120" y="828" class="node-detail">Stack Architecture: ArrayList&lt;DesignVersion&gt;</text>
+<text x="1120" y="839" class="node-detail">Active Index Pointer: currentVersionIndex (int)</text>
+<text x="1120" y="850" class="node-detail">Scope: In-memory current session only.</text>
+<text x="1120" y="861" class="node-detail">UNRESOLVED DECISION (OI-32): Persistent multi-version</text>
+<text x="1120" y="872" class="node-detail">collections in Firestore are not confirmed in baseline.</text>
+</g>
+<g filter="url(#shadow)">
+  <path d="M 40 1110 L 1598 1110 L 1610 1122 L 1610 1140 L 40 1140 Z" fill="#FFF9C4" stroke="#FBC02D" stroke-width="1"/>
+  <path d="M 1598 1110 L 1598 1122 L 1610 1122 Z" fill="#FFF176" stroke="#FBC02D" stroke-width="1"/>
+  <text x="48" y="1126" class="note-text" font-weight="bold">AUDIT NOTE:</text>
+  <text x="48" y="1138" class="note-text">SECURITY &amp; STORAGE AUDIT: (1) SDS §6.3 </text>
+  <text x="48" y="1149" class="note-text">broad 'allow read, write' is superseded </text>
+  <text x="48" y="1160" class="note-text">here by granular CRUD rules to ensure </text>
+  <text x="48" y="1171" class="note-text">request.resource.data.userId cannot be </text>
+  <text x="48" y="1182" class="note-text">bypassed. (2) Option A is the planned </text>
+  <text x="48" y="1193" class="note-text">baseline, not an approved final decision. </text>
+  <text x="48" y="1204" class="note-text">Local file paths stored in Firestore do </text>
+  <text x="48" y="1215" class="note-text">not make images available on another </text>
+  <text x="48" y="1226" class="note-text">device. </text>
+</g>
+<g filter="url(#shadow)">
+  <rect x="1330" y="1005" width="280" height="100" rx="4" fill="#FFFFFF" stroke="#DADCE0" stroke-width="1.2"/>
+  <text x="1340" y="1020" class="legend-title">DIAGRAM LEGEND (v1.1)</text>
+  <rect x="1340" y="1030" width="260" height="16" rx="3" fill="#FEF7E0" stroke="#F9AB00" stroke-width="1.2" />
+  <text x="1470.0" y="1041" class="legend-text" text-anchor="middle" fill="#B06000">Cloud Firestore Document / Collection</text>
+  <rect x="1340" y="1050" width="260" height="16" rx="3" fill="#F3E8FD" stroke="#9334E6" stroke-width="1.2" />
+  <text x="1470.0" y="1061" class="legend-text" text-anchor="middle" fill="#681DA8">Planned Baseline Storage (Option A - OI-03)</text>
+  <rect x="1340" y="1070" width="260" height="16" rx="3" fill="#FFF9C4" stroke="#F57F17" stroke-width="1.2" stroke-dasharray="3,3"/>
+  <text x="1470.0" y="1081" class="legend-text" text-anchor="middle" fill="#E65100">Proposed Alternative (Firebase Storage - OI-03)</text>
+  <rect x="1340" y="1090" width="260" height="16" rx="3" fill="#E6F4EA" stroke="#1E8E3E" stroke-width="1.2" />
+  <text x="1470.0" y="1101" class="legend-text" text-anchor="middle" fill="#0D652D">Runtime In-Memory Value Object / Entity</text>
+</g>
+</svg>

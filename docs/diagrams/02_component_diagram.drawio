@@ -1,0 +1,216 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="Electron" modified="2026-11-27T19:00:00.000Z" agent="Mozilla/5.0" version="24.0.0" type="device">
+  <diagram id="page_1" name="Page-1">
+    <mxGraphModel dx="1600" dy="1000" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1650" pageHeight="1150" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+<mxCell id="title_box" value="&lt;b&gt;&lt;font style='font-size: 16px;'&gt;AI INTERIOR DESIGN – UML COMPONENT DIAGRAM (v1.1)&lt;/font&gt;&lt;/b&gt;&lt;br&gt;&lt;font style='font-size: 11px; color: #5f6368;'&gt;Subsystem Decomposition &amp; Inter-Component Contracts across 4 Team Work Divisions | Reference: Approved SRS v1.2 &amp; SDS v1.0 | Shifa Tameer-e-Millat University (Sir Shaban)&lt;/font&gt;" style="html=1;rounded=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#bdc1c6;strokeWidth=1.5;align=left;spacingLeft=15;" vertex="1" parent="1">
+  <mxGeometry x="40" y="20" width="1570" height="50" as="geometry" />
+</mxCell>
+<mxCell id="c_part1" value="PART 1: AUTHENTICATION, NAVIGATION &amp; COMPARISON VIEW (Laraib Safdar)" style="html=1;swimlane;startSize=28;rounded=1;arcSize=4;whiteSpace=wrap;fillColor=#E8F0FE;strokeColor=#1A73E8;fontColor=#174EA6;strokeWidth=1.5;fontStyle=1;fontSize=12;" vertex="1" parent="1">
+  <mxGeometry x="40" y="90" width="760" height="360" as="geometry" />
+</mxCell>
+<mxCell id="c_part2" value="PART 2: INGESTION, PROMPT &amp; AI NETWORK GENERATION (Muhammad Usman Siddique)" style="html=1;swimlane;startSize=28;rounded=1;arcSize=4;whiteSpace=wrap;fillColor=#E6F4EA;strokeColor=#1E8E3E;fontColor=#0D652D;strokeWidth=1.5;fontStyle=1;fontSize=12;" vertex="1" parent="1">
+  <mxGeometry x="830" y="90" width="780" height="360" as="geometry" />
+</mxCell>
+<mxCell id="c_part3" value="PART 3: RESULT PRESENTATION, CUSTOMIZATION &amp; VERSION MANAGER (Haris Faisal)" style="html=1;swimlane;startSize=28;rounded=1;arcSize=4;whiteSpace=wrap;fillColor=#E6F4EA;strokeColor=#1E8E3E;fontColor=#0D652D;strokeWidth=1.5;fontStyle=1;fontSize=12;" vertex="1" parent="1">
+  <mxGeometry x="40" y="480" width="760" height="380" as="geometry" />
+</mxCell>
+<mxCell id="c_part4" value="PART 4: FIRESTORE DATA, LOCAL STORAGE, EXPORT &amp; HISTORY (Dildar Ali)" style="html=1;swimlane;startSize=28;rounded=1;arcSize=4;whiteSpace=wrap;fillColor=#F3E8FD;strokeColor=#9334E6;fontColor=#681DA8;strokeWidth=1.5;fontStyle=1;fontSize=12;" vertex="1" parent="1">
+  <mxGeometry x="830" y="480" width="780" height="380" as="geometry" />
+</mxCell>
+<mxCell id="c_ext" value="EXTERNAL INTEGRATION SUBSYSTEMS" style="html=1;swimlane;startSize=28;rounded=1;arcSize=4;whiteSpace=wrap;fillColor=#FEF7E0;strokeColor=#F9AB00;fontColor=#B06000;strokeWidth=1.5;fontStyle=1;fontSize=12;" vertex="1" parent="1">
+  <mxGeometry x="40" y="890" width="1570" height="180" as="geometry" />
+</mxCell>
+<mxCell id="cmp_auth_mgr" value="&lt;b&gt;AuthManager&lt;/b&gt;&lt;br&gt;&lt;font style='font-size: 10px; color: #5f6368;'&gt;&lt;&lt;component&gt;&gt;
+Authentication Controller&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• Provides: IAuthService&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• FirebaseAuth instance wrapper&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• loginUser(), registerUser()&lt;/font&gt;" style="html=1;shape=component;align=left;spacingLeft=36;whiteSpace=wrap;fillColor=#E8F0FE;strokeColor=#1A73E8;fontColor=#174EA6;strokeWidth=1.5;fontSize=11;" vertex="1" parent="1">
+  <mxGeometry x="60" y="140" width="220" height="80" as="geometry" />
+</mxCell>
+<mxCell id="cmp_auth_ui" value="&lt;b&gt;Auth UI Package&lt;/b&gt;&lt;br&gt;&lt;font style='font-size: 10px; color: #5f6368;'&gt;&lt;&lt;component&gt;&gt;
+Splash/Login/Signup&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• SplashActivity, LoginActivity&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• SignupActivity, form validation&lt;/font&gt;" style="html=1;shape=component;align=left;spacingLeft=36;whiteSpace=wrap;fillColor=#E8F0FE;strokeColor=#1A73E8;fontColor=#174EA6;strokeWidth=1.5;fontSize=11;" vertex="1" parent="1">
+  <mxGeometry x="60" y="250" width="220" height="80" as="geometry" />
+</mxCell>
+<mxCell id="cmp_nav" value="&lt;b&gt;HomeNavigationComponent&lt;/b&gt;&lt;br&gt;&lt;font style='font-size: 10px; color: #5f6368;'&gt;&lt;&lt;component&gt;&gt;
+Bottom Navigation Shell&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• HomeActivity, ProfileFragment&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• BottomNavigationView listener&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• Fragment back-stack switcher&lt;/font&gt;" style="html=1;shape=component;align=left;spacingLeft=36;whiteSpace=wrap;fillColor=#E8F0FE;strokeColor=#1A73E8;fontColor=#174EA6;strokeWidth=1.5;fontSize=11;" vertex="1" parent="1">
+  <mxGeometry x="310" y="140" width="230" height="80" as="geometry" />
+</mxCell>
+<mxCell id="cmp_compare" value="&lt;b&gt;BeforeAfterView&lt;/b&gt;&lt;br&gt;&lt;font style='font-size: 10px; color: #5f6368;'&gt;&lt;&lt;component&gt;&gt;
+Custom View Widget&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• setImages(orig, gen) (OI-25 TBD)&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• Dual bitmap rendering canvas&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• Touch drag listener &amp; clipRect&lt;/font&gt;" style="html=1;shape=component;align=left;spacingLeft=36;whiteSpace=wrap;fillColor=#E8F0FE;strokeColor=#1A73E8;fontColor=#174EA6;strokeWidth=1.5;fontSize=11;" vertex="1" parent="1">
+  <mxGeometry x="570" y="140" width="210" height="80" as="geometry" />
+</mxCell>
+<mxCell id="cmp_picker" value="&lt;b&gt;ImagePickerHelper&lt;/b&gt;&lt;br&gt;&lt;font style='font-size: 10px; color: #5f6368;'&gt;&lt;&lt;component&gt;&gt;
+Image Ingestion Engine&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• Gallery &amp; Camera dispatchers&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• Downscale to ~1024px longest side&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• Temporary file cache writer&lt;/font&gt;" style="html=1;shape=component;align=left;spacingLeft=36;whiteSpace=wrap;fillColor=#E6F4EA;strokeColor=#1E8E3E;fontColor=#0D652D;strokeWidth=1.5;fontSize=11;" vertex="1" parent="1">
+  <mxGeometry x="850" y="140" width="230" height="80" as="geometry" />
+</mxCell>
+<mxCell id="cmp_prompt" value="&lt;b&gt;PromptBuilder&lt;/b&gt;&lt;br&gt;&lt;font style='font-size: 10px; color: #5f6368;'&gt;&lt;&lt;component&gt;&gt;
+Prompt Synthesis Engine&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• build(room, style, colors, opts)&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• FR-CUS-005 prompt synthesis&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• Original photo prompt contract&lt;/font&gt;" style="html=1;shape=component;align=left;spacingLeft=36;whiteSpace=wrap;fillColor=#E6F4EA;strokeColor=#1E8E3E;fontColor=#0D652D;strokeWidth=1.5;fontSize=11;" vertex="1" parent="1">
+  <mxGeometry x="1110" y="140" width="230" height="80" as="geometry" />
+</mxCell>
+<mxCell id="cmp_aiclient" value="&lt;b&gt;AiClient&lt;/b&gt;&lt;br&gt;&lt;font style='font-size: 10px; color: #5f6368;'&gt;&lt;&lt;component&gt;&gt;
+Network Worker Engine&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• Retrofit/OkHttp async dispatch&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• 60s timeouts &amp; single retry&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• Multipart/form-data upload&lt;/font&gt;" style="html=1;shape=component;align=left;spacingLeft=36;whiteSpace=wrap;fillColor=#E6F4EA;strokeColor=#1E8E3E;fontColor=#0D652D;strokeWidth=1.5;fontSize=11;" vertex="1" parent="1">
+  <mxGeometry x="850" y="250" width="230" height="80" as="geometry" />
+</mxCell>
+<mxCell id="cmp_apiservice" value="&lt;b&gt;AiApiService&lt;/b&gt;&lt;br&gt;&lt;font style='font-size: 10px; color: #5f6368;'&gt;&lt;&lt;component&gt;&gt;
+REST Interface Contract&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• @POST multipart endpoint&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• RequestBody / Part wrappers&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• Response parsing model&lt;/font&gt;" style="html=1;shape=component;align=left;spacingLeft=36;whiteSpace=wrap;fillColor=#E6F4EA;strokeColor=#1E8E3E;fontColor=#0D652D;strokeWidth=1.5;fontSize=11;" vertex="1" parent="1">
+  <mxGeometry x="1110" y="250" width="230" height="80" as="geometry" />
+</mxCell>
+<mxCell id="cmp_config" value="&lt;b&gt;ApiConfig&lt;/b&gt;&lt;br&gt;&lt;font style='font-size: 10px; color: #5f6368;'&gt;&lt;&lt;component&gt;&gt;
+Secret Hygiene Configuration&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• local.properties reader&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• BuildConfig API key injector&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• Key protection TBD (OI-33)&lt;/font&gt;" style="html=1;shape=component;align=left;spacingLeft=36;whiteSpace=wrap;fillColor=#E6F4EA;strokeColor=#1E8E3E;fontColor=#0D652D;strokeWidth=1.5;fontSize=11;" vertex="1" parent="1">
+  <mxGeometry x="1370" y="250" width="220" height="80" as="geometry" />
+</mxCell>
+<mxCell id="cmp_result" value="&lt;b&gt;ResultActivity&lt;/b&gt;&lt;br&gt;&lt;font style='font-size: 10px; color: #5f6368;'&gt;&lt;&lt;component&gt;&gt;
+Result Screen Controller&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• Hosts BeforeAfterView&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• Receives 6 Intent extras&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• Coordinates Save/Share/Download&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• Coordinates Undo/Redo/Customize&lt;/font&gt;" style="html=1;shape=component;align=left;spacingLeft=36;whiteSpace=wrap;fillColor=#E6F4EA;strokeColor=#1E8E3E;fontColor=#0D652D;strokeWidth=1.5;fontSize=11;" vertex="1" parent="1">
+  <mxGeometry x="60" y="530" width="230" height="90" as="geometry" />
+</mxCell>
+<mxCell id="cmp_custom_sheet" value="&lt;b&gt;CustomizeBottomSheet&lt;/b&gt;&lt;br&gt;&lt;font style='font-size: 10px; color: #5f6368;'&gt;&lt;&lt;component&gt;&gt;
+Styling Modal Dialog&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• 6 Customization Categories&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• ChipGroup selection listeners&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• Passes CustomOptions to Result&lt;/font&gt;" style="html=1;shape=component;align=left;spacingLeft=36;whiteSpace=wrap;fillColor=#E6F4EA;strokeColor=#1E8E3E;fontColor=#0D652D;strokeWidth=1.5;fontSize=11;" vertex="1" parent="1">
+  <mxGeometry x="320" y="530" width="230" height="90" as="geometry" />
+</mxCell>
+<mxCell id="cmp_custom_opts" value="&lt;b&gt;CustomOptions&lt;/b&gt;&lt;br&gt;&lt;font style='font-size: 10px; color: #5f6368;'&gt;&lt;&lt;component&gt;&gt;
+Value Object Entity&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• Wall, furniture, curtains&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• Lighting, carpet, decorations&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• Plants &amp; paintings sub-options&lt;/font&gt;" style="html=1;shape=component;align=left;spacingLeft=36;whiteSpace=wrap;fillColor=#E6F4EA;strokeColor=#1E8E3E;fontColor=#0D652D;strokeWidth=1.5;fontSize=11;" vertex="1" parent="1">
+  <mxGeometry x="570" y="530" width="210" height="90" as="geometry" />
+</mxCell>
+<mxCell id="cmp_version_mgr" value="&lt;b&gt;DesignVersionManager&lt;/b&gt;&lt;br&gt;&lt;font style='font-size: 10px; color: #5f6368;'&gt;&lt;&lt;component&gt;&gt;
+Session Version Stack&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• In-memory version pointer&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• undo(), redo(), addVersion()&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• Session scope only (OI-32)&lt;/font&gt;" style="html=1;shape=component;align=left;spacingLeft=36;whiteSpace=wrap;fillColor=#E6F4EA;strokeColor=#1E8E3E;fontColor=#0D652D;strokeWidth=1.5;fontSize=11;" vertex="1" parent="1">
+  <mxGeometry x="320" y="650" width="230" height="90" as="geometry" />
+</mxCell>
+<mxCell id="cmp_model" value="&lt;b&gt;Design Entity&lt;/b&gt;&lt;br&gt;&lt;font style='font-size: 10px; color: #5f6368;'&gt;&lt;&lt;component&gt;&gt;
+Firestore Data Model&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• POJO entity class&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• 10 confirmed fields&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• users/{uid}/designs document&lt;/font&gt;" style="html=1;shape=component;align=left;spacingLeft=36;whiteSpace=wrap;fillColor=#F3E8FD;strokeColor=#9334E6;fontColor=#681DA8;strokeWidth=1.5;fontSize=11;" vertex="1" parent="1">
+  <mxGeometry x="850" y="530" width="230" height="90" as="geometry" />
+</mxCell>
+<mxCell id="cmp_repo" value="&lt;b&gt;DesignRepository&lt;/b&gt;&lt;br&gt;&lt;font style='font-size: 10px; color: #5f6368;'&gt;&lt;&lt;component&gt;&gt;
+Cloud Firestore DAO&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• saveDesign(), getDesigns()&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• toggleFavorite(), deleteDesign()&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• users/{uid}/designs collection&lt;/font&gt;" style="html=1;shape=component;align=left;spacingLeft=36;whiteSpace=wrap;fillColor=#F3E8FD;strokeColor=#9334E6;fontColor=#681DA8;strokeWidth=1.5;fontSize=11;" vertex="1" parent="1">
+  <mxGeometry x="1110" y="530" width="230" height="90" as="geometry" />
+</mxCell>
+<mxCell id="cmp_store" value="&lt;b&gt;LocalImageStore&lt;/b&gt;&lt;br&gt;&lt;font style='font-size: 10px; color: #5f6368;'&gt;PLANNED BASELINE (OI-03)&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• Internal app disk I/O (Option A)&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• exportToGallery() via MediaStore&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• No cross-device sync (OI-26)&lt;/font&gt;" style="html=1;shape=component;align=left;spacingLeft=36;whiteSpace=wrap;fillColor=#F3E8FD;strokeColor=#9334E6;fontColor=#681DA8;strokeWidth=1.5;fontSize=11;" vertex="1" parent="1">
+  <mxGeometry x="850" y="650" width="230" height="90" as="geometry" />
+</mxCell>
+<mxCell id="cmp_share" value="&lt;b&gt;ShareHelper&lt;/b&gt;&lt;br&gt;&lt;font style='font-size: 10px; color: #5f6368;'&gt;&lt;&lt;component&gt;&gt;
+FileProvider Sharing&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• FileProvider content URI&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• ACTION_SEND Intent builder&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• Temporary grantUriPermission&lt;/font&gt;" style="html=1;shape=component;align=left;spacingLeft=36;whiteSpace=wrap;fillColor=#F3E8FD;strokeColor=#9334E6;fontColor=#681DA8;strokeWidth=1.5;fontSize=11;" vertex="1" parent="1">
+  <mxGeometry x="1110" y="650" width="230" height="90" as="geometry" />
+</mxCell>
+<mxCell id="cmp_adapter" value="&lt;b&gt;DesignAdapter &amp; UI&lt;/b&gt;&lt;br&gt;&lt;font style='font-size: 10px; color: #5f6368;'&gt;&lt;&lt;component&gt;&gt;
+History &amp; Favorites Views&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• RecyclerView.Adapter&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• HistoryFragment, FavoritesFragment&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• DesignDetailActivity&lt;/font&gt;" style="html=1;shape=component;align=left;spacingLeft=36;whiteSpace=wrap;fillColor=#F3E8FD;strokeColor=#9334E6;fontColor=#681DA8;strokeWidth=1.5;fontSize=11;" vertex="1" parent="1">
+  <mxGeometry x="1370" y="650" width="220" height="90" as="geometry" />
+</mxCell>
+<mxCell id="cmp_ext_firebase" value="&lt;b&gt;Firebase Cloud Infrastructure&lt;/b&gt;&lt;br&gt;&lt;font style='font-size: 10px; color: #5f6368;'&gt;&lt;&lt;external system&gt;&gt;
+Google Cloud Platform&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• Firebase Authentication Service&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• Cloud Firestore NoSQL Database&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• Proposed Firebase Storage (OI-03)&lt;/font&gt;" style="html=1;shape=component;align=left;spacingLeft=36;whiteSpace=wrap;fillColor=#FEF7E0;strokeColor=#F9AB00;fontColor=#B06000;strokeWidth=1.5;fontSize=11;" vertex="1" parent="1">
+  <mxGeometry x="60" y="940" width="340" height="90" as="geometry" />
+</mxCell>
+<mxCell id="cmp_ext_ai" value="&lt;b&gt;AI Generative Service Cloud&lt;/b&gt;&lt;br&gt;&lt;font style='font-size: 10px; color: #5f6368;'&gt;&lt;&lt;external system&gt;&gt;
+Image-to-Image Provider (TBD - OI-01)&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• Provider TBD (Fal, Replicate, Stability)&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• REST Multipart/form-data endpoint&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• Takes downscaled original + prompt&lt;/font&gt;" style="html=1;shape=component;align=left;spacingLeft=36;whiteSpace=wrap;fillColor=#FCE8E6;strokeColor=#D93025;fontColor=#A50E0E;strokeWidth=1.5;fontSize=11;" vertex="1" parent="1">
+  <mxGeometry x="500" y="940" width="360" height="90" as="geometry" />
+</mxCell>
+<mxCell id="cmp_ext_android" value="&lt;b&gt;Android Operating System Services&lt;/b&gt;&lt;br&gt;&lt;font style='font-size: 10px; color: #5f6368;'&gt;&lt;&lt;external system&gt;&gt;
+Android Framework Platform&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• MediaStore Image Provider (DCIM)&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• FileProvider Content Infrastructure&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• Camera &amp; MediaPicker Intents&lt;/font&gt;" style="html=1;shape=component;align=left;spacingLeft=36;whiteSpace=wrap;fillColor=#E8EAED;strokeColor=#5F6368;fontColor=#202124;strokeWidth=1.5;fontSize=11;" vertex="1" parent="1">
+  <mxGeometry x="960" y="940" width="380" height="90" as="geometry" />
+</mxCell>
+<mxCell id="e_nav_picker" value="&lt;&lt;use&gt;&gt;" style="html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;strokeColor=#5f6368;strokeWidth=1.5;endArrow=classic;" edge="1" parent="1" source="cmp_nav" target="cmp_picker">
+  <mxGeometry relative="1" as="geometry">
+      </mxGeometry>
+</mxCell>
+<mxCell id="e_prompt_aiclient" value="&lt;&lt;use&gt;&gt;" style="html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;strokeColor=#5f6368;strokeWidth=1.5;endArrow=classic;" edge="1" parent="1" source="cmp_prompt" target="cmp_aiclient">
+  <mxGeometry relative="1" as="geometry">
+      </mxGeometry>
+</mxCell>
+<mxCell id="e_client_api" value="&lt;&lt;interface&gt;&gt;" style="html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;strokeColor=#5f6368;strokeWidth=1.5;endArrow=classic;" edge="1" parent="1" source="cmp_aiclient" target="cmp_apiservice">
+  <mxGeometry relative="1" as="geometry">
+      </mxGeometry>
+</mxCell>
+<mxCell id="e_client_cfg" value="&lt;&lt;read&gt;&gt;" style="html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;strokeColor=#5f6368;strokeWidth=1.5;endArrow=classic;" edge="1" parent="1" source="cmp_aiclient" target="cmp_config">
+  <mxGeometry relative="1" as="geometry">
+      </mxGeometry>
+</mxCell>
+<mxCell id="e_p2_p3" value="Intent Extras (6 keys)" style="html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;strokeColor=#5f6368;strokeWidth=1.5;endArrow=classic;" edge="1" parent="1" source="cmp_aiclient" target="cmp_result">
+  <mxGeometry relative="1" as="geometry">
+      </mxGeometry>
+</mxCell>
+<mxCell id="e_res_view" value="&lt;&lt;embeds&gt;&gt;" style="html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;strokeColor=#5f6368;strokeWidth=1.5;endArrow=classic;" edge="1" parent="1" source="cmp_result" target="cmp_compare">
+  <mxGeometry relative="1" as="geometry">
+      </mxGeometry>
+</mxCell>
+<mxCell id="e_res_sheet" value="&lt;&lt;displays&gt;&gt;" style="html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;strokeColor=#5f6368;strokeWidth=1.5;endArrow=classic;" edge="1" parent="1" source="cmp_result" target="cmp_custom_sheet">
+  <mxGeometry relative="1" as="geometry">
+      </mxGeometry>
+</mxCell>
+<mxCell id="e_sheet_opts" value="&lt;&lt;creates&gt;&gt;" style="html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;strokeColor=#5f6368;strokeWidth=1.5;endArrow=classic;" edge="1" parent="1" source="cmp_custom_sheet" target="cmp_custom_opts">
+  <mxGeometry relative="1" as="geometry">
+      </mxGeometry>
+</mxCell>
+<mxCell id="e_res_vm" value="&lt;&lt;manages&gt;&gt;" style="html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;strokeColor=#5f6368;strokeWidth=1.5;endArrow=classic;" edge="1" parent="1" source="cmp_result" target="cmp_version_mgr">
+  <mxGeometry relative="1" as="geometry">
+      </mxGeometry>
+</mxCell>
+<mxCell id="e_custom_reprompt" value="re-generate(ORIGINAL photo)" style="html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;strokeColor=#D93025;strokeWidth=1.5;endArrow=classic;" edge="1" parent="1" source="cmp_result" target="cmp_aiclient">
+  <mxGeometry relative="1" as="geometry">
+      </mxGeometry>
+</mxCell>
+<mxCell id="e_res_repo" value="saveDesign()" style="html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;strokeColor=#5f6368;strokeWidth=1.5;endArrow=classic;" edge="1" parent="1" source="cmp_result" target="cmp_repo">
+  <mxGeometry relative="1" as="geometry">
+      </mxGeometry>
+</mxCell>
+<mxCell id="e_res_store" value="cache/export" style="html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;strokeColor=#5f6368;strokeWidth=1.5;endArrow=classic;" edge="1" parent="1" source="cmp_result" target="cmp_store">
+  <mxGeometry relative="1" as="geometry">
+      </mxGeometry>
+</mxCell>
+<mxCell id="e_res_share" value="shareImage()" style="html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;strokeColor=#5f6368;strokeWidth=1.5;endArrow=classic;" edge="1" parent="1" source="cmp_result" target="cmp_share">
+  <mxGeometry relative="1" as="geometry">
+      </mxGeometry>
+</mxCell>
+<mxCell id="e_repo_model" value="&lt;&lt;persists&gt;&gt;" style="html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;strokeColor=#5f6368;strokeWidth=1.5;endArrow=classic;" edge="1" parent="1" source="cmp_repo" target="cmp_model">
+  <mxGeometry relative="1" as="geometry">
+      </mxGeometry>
+</mxCell>
+<mxCell id="e_adapter_repo" value="&lt;&lt;queries&gt;&gt;" style="html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;strokeColor=#5f6368;strokeWidth=1.5;endArrow=classic;" edge="1" parent="1" source="cmp_adapter" target="cmp_repo">
+  <mxGeometry relative="1" as="geometry">
+      </mxGeometry>
+</mxCell>
+<mxCell id="e_auth_ext" value="HTTPS" style="html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;strokeColor=#F9AB00;strokeWidth=1.5;endArrow=classic;" edge="1" parent="1" source="cmp_auth_mgr" target="cmp_ext_firebase">
+  <mxGeometry relative="1" as="geometry">
+      </mxGeometry>
+</mxCell>
+<mxCell id="e_repo_ext" value="Firestore SDK" style="html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;strokeColor=#F9AB00;strokeWidth=1.5;endArrow=classic;" edge="1" parent="1" source="cmp_repo" target="cmp_ext_firebase">
+  <mxGeometry relative="1" as="geometry">
+      </mxGeometry>
+</mxCell>
+<mxCell id="e_ai_ext" value="Multipart POST (TLS 1.3)" style="html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;strokeColor=#D93025;strokeWidth=1.5;endArrow=classic;" edge="1" parent="1" source="cmp_aiclient" target="cmp_ext_ai">
+  <mxGeometry relative="1" as="geometry">
+      </mxGeometry>
+</mxCell>
+<mxCell id="e_store_os" value="MediaStore API" style="html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;strokeColor=#5f6368;strokeWidth=1.5;endArrow=classic;" edge="1" parent="1" source="cmp_store" target="cmp_ext_android">
+  <mxGeometry relative="1" as="geometry">
+      </mxGeometry>
+</mxCell>
+<mxCell id="e_share_os" value="FileProvider URI" style="html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;strokeColor=#5f6368;strokeWidth=1.5;endArrow=classic;" edge="1" parent="1" source="cmp_share" target="cmp_ext_android">
+  <mxGeometry relative="1" as="geometry">
+      </mxGeometry>
+</mxCell>
+<mxCell id="note_0" value="&lt;font style='font-size: 10px; color: #b06000;'&gt;&lt;b&gt;NOTE:&lt;/b&gt; INTENT EXTRAS CONTRACT: Part 2 passes 6 shared keys to Part 3: EXTRA_ORIGINAL_PATH, EXTRA_GENERATED_PATH, EXTRA_ROOM_TYPE, EXTRA_STYLE, EXTRA_COLORS, EXTRA_PROMPT.&lt;/font&gt;" style="html=1;shape=note;whiteSpace=wrap;size=14;verticalAlign=top;align=left;spacingLeft=8;spacingTop=6;fillColor=#fff9c4;strokeColor=#fbc02d;strokeWidth=1;" vertex="1" parent="1">
+  <mxGeometry x="1350" y="480" width="260" height="85" as="geometry" />
+</mxCell>
+<mxCell id="legend_box" value="&lt;b&gt;DIAGRAM LEGEND (v1.1)&lt;/b&gt;" style="html=1;swimlane;startSize=20;rounded=1;arcSize=4;fillColor=#ffffff;strokeColor=#9aa0a6;fontColor=#3c4043;fontSize=10;fontStyle=1;" vertex="1" parent="1">
+  <mxGeometry x="1330" y="1005" width="280" height="140" as="geometry" />
+</mxCell>
+<mxCell id="leg_item_0" value="&lt;font style='font-size: 9px;'&gt;Part 1: Auth &amp; Navigation Components&lt;/font&gt;" style="html=1;rounded=1;arcSize=2;fillColor=#E8F0FE;strokeColor=#1A73E8;strokeWidth=1.2;fontColor=#174EA6;" vertex="1" parent="1">
+  <mxGeometry x="1340" y="1030" width="260" height="16" as="geometry" />
+</mxCell>
+<mxCell id="leg_item_1" value="&lt;font style='font-size: 9px;'&gt;Part 2: Ingestion &amp; AI Generation&lt;/font&gt;" style="html=1;rounded=1;arcSize=2;fillColor=#E6F4EA;strokeColor=#1E8E3E;strokeWidth=1.2;fontColor=#0D652D;" vertex="1" parent="1">
+  <mxGeometry x="1340" y="1050" width="260" height="16" as="geometry" />
+</mxCell>
+<mxCell id="leg_item_2" value="&lt;font style='font-size: 9px;'&gt;Part 3: Result &amp; Customization&lt;/font&gt;" style="html=1;rounded=1;arcSize=2;fillColor=#E6F4EA;strokeColor=#1E8E3E;strokeWidth=1.2;fontColor=#0D652D;" vertex="1" parent="1">
+  <mxGeometry x="1340" y="1070" width="260" height="16" as="geometry" />
+</mxCell>
+<mxCell id="leg_item_3" value="&lt;font style='font-size: 9px;'&gt;Part 4: Data, Storage &amp; Export&lt;/font&gt;" style="html=1;rounded=1;arcSize=2;fillColor=#F3E8FD;strokeColor=#9334E6;strokeWidth=1.2;fontColor=#681DA8;" vertex="1" parent="1">
+  <mxGeometry x="1340" y="1090" width="260" height="16" as="geometry" />
+</mxCell>
+<mxCell id="leg_item_4" value="&lt;font style='font-size: 9px;'&gt;External Cloud Infrastructure&lt;/font&gt;" style="html=1;rounded=1;arcSize=2;fillColor=#FEF7E0;strokeColor=#F9AB00;strokeWidth=1.2;fontColor=#B06000;" vertex="1" parent="1">
+  <mxGeometry x="1340" y="1110" width="260" height="16" as="geometry" />
+</mxCell>
+<mxCell id="leg_item_5" value="&lt;font style='font-size: 9px;'&gt;External AI Service (TBD)&lt;/font&gt;" style="html=1;rounded=1;arcSize=2;fillColor=#FCE8E6;strokeColor=#D93025;strokeWidth=1.2;fontColor=#A50E0E;" vertex="1" parent="1">
+  <mxGeometry x="1340" y="1130" width="260" height="16" as="geometry" />
+</mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

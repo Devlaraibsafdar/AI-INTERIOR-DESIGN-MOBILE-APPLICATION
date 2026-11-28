@@ -1,0 +1,210 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="Electron" modified="2026-11-27T19:00:00.000Z" agent="Mozilla/5.0" version="24.0.0" type="device">
+  <diagram id="page_1" name="Page-1">
+    <mxGraphModel dx="1600" dy="1000" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1650" pageHeight="1150" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+<mxCell id="title_box" value="&lt;b&gt;&lt;font style='font-size: 16px;'&gt;AI INTERIOR DESIGN – SYSTEM ARCHITECTURE DIAGRAM (v1.1)&lt;/font&gt;&lt;/b&gt;&lt;br&gt;&lt;font style='font-size: 11px; color: #5f6368;'&gt;Multi-Layered Android Architecture, Security Boundaries &amp; Remote Infrastructure | Reference: Approved SRS v1.2 &amp; SDS v1.0 | Shifa Tameer-e-Millat University (Sir Shaban)&lt;/font&gt;" style="html=1;rounded=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#bdc1c6;strokeWidth=1.5;align=left;spacingLeft=15;" vertex="1" parent="1">
+  <mxGeometry x="40" y="20" width="1570" height="50" as="geometry" />
+</mxCell>
+<mxCell id="c_device" value="CLIENT RUNTIME ENVIRONMENT: ANDROID DEVICE (API 24+ / 26+ TBD - OI-04)" style="html=1;swimlane;startSize=28;rounded=1;arcSize=4;whiteSpace=wrap;fillColor=#FAFAFA;strokeColor=#BDC1C6;fontColor=#3C4043;strokeWidth=1.5;fontStyle=1;fontSize=12;" vertex="1" parent="1">
+  <mxGeometry x="40" y="90" width="1080" height="1000" as="geometry" />
+</mxCell>
+<mxCell id="c_ui" value="Presentation Layer (Java / Android XML Layouts)" style="html=1;swimlane;startSize=28;rounded=1;arcSize=4;whiteSpace=wrap;fillColor=#E8F0FE;strokeColor=#1A73E8;fontColor=#174EA6;strokeWidth=1.5;fontStyle=1;fontSize=12;" vertex="1" parent="1">
+  <mxGeometry x="60" y="130" width="1040" height="240" as="geometry" />
+</mxCell>
+<mxCell id="c_logic" value="Business Logic &amp; Service Layer" style="html=1;swimlane;startSize=28;rounded=1;arcSize=4;whiteSpace=wrap;fillColor=#E6F4EA;strokeColor=#1E8E3E;fontColor=#0D652D;strokeWidth=1.5;fontStyle=1;fontSize=12;" vertex="1" parent="1">
+  <mxGeometry x="60" y="390" width="1040" height="250" as="geometry" />
+</mxCell>
+<mxCell id="c_data" value="Data Access &amp; Integration Layer" style="html=1;swimlane;startSize=28;rounded=1;arcSize=4;whiteSpace=wrap;fillColor=#F3E8FD;strokeColor=#9334E6;fontColor=#681DA8;strokeWidth=1.5;fontStyle=1;fontSize=12;" vertex="1" parent="1">
+  <mxGeometry x="60" y="660" width="1040" height="240" as="geometry" />
+</mxCell>
+<mxCell id="c_os" value="Android OS Platform Services" style="html=1;swimlane;startSize=28;rounded=1;arcSize=4;whiteSpace=wrap;fillColor=#FAFAFA;strokeColor=#BDC1C6;fontColor=#3C4043;strokeWidth=1.5;fontStyle=1;fontSize=12;" vertex="1" parent="1">
+  <mxGeometry x="60" y="920" width="1040" height="150" as="geometry" />
+</mxCell>
+<mxCell id="c_cloud" value="EXTERNAL INFRASTRUCTURE &amp; CLOUD SERVICES (TLS 1.3 / HTTPS)" style="html=1;swimlane;startSize=28;rounded=1;arcSize=4;whiteSpace=wrap;fillColor=#FEF7E0;strokeColor=#F9AB00;fontColor=#B06000;strokeWidth=1.5;fontStyle=1;fontSize=12;" vertex="1" parent="1">
+  <mxGeometry x="1160" y="90" width="450" height="1000" as="geometry" />
+</mxCell>
+<mxCell id="ui_auth" value="&lt;b&gt;Authentication UI&lt;/b&gt;&lt;br&gt;&lt;font style='font-size: 10px; color: #5f6368;'&gt;SplashActivity, LoginActivity,
+SignupActivity&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• Firebase Auth state listener&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• Session persistence check&lt;/font&gt;" style="html=1;rounded=1;arcSize=6;whiteSpace=wrap;fillColor=#E8F0FE;strokeColor=#1A73E8;fontColor=#174EA6;strokeWidth=1.5;fontSize=11;" vertex="1" parent="1">
+  <mxGeometry x="80" y="170" width="180" height="80" as="geometry" />
+</mxCell>
+<mxCell id="ui_home" value="&lt;b&gt;Navigation &amp; Home UI&lt;/b&gt;&lt;br&gt;&lt;font style='font-size: 10px; color: #5f6368;'&gt;HomeActivity, ProfileFragment,
+BottomNavigationView&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• 4 Bottom Nav tabs&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• Active tab fragment switcher&lt;/font&gt;" style="html=1;rounded=1;arcSize=6;whiteSpace=wrap;fillColor=#E8F0FE;strokeColor=#1A73E8;fontColor=#174EA6;strokeWidth=1.5;fontSize=11;" vertex="1" parent="1">
+  <mxGeometry x="280" y="170" width="180" height="80" as="geometry" />
+</mxCell>
+<mxCell id="ui_new" value="&lt;b&gt;Design Ingestion UI&lt;/b&gt;&lt;br&gt;&lt;font style='font-size: 10px; color: #5f6368;'&gt;NewDesignActivity&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• Photo capture &amp; picker&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• Room/Style/Color selectors&lt;/font&gt;" style="html=1;rounded=1;arcSize=6;whiteSpace=wrap;fillColor=#E8F0FE;strokeColor=#1A73E8;fontColor=#174EA6;strokeWidth=1.5;fontSize=11;" vertex="1" parent="1">
+  <mxGeometry x="480" y="170" width="180" height="80" as="geometry" />
+</mxCell>
+<mxCell id="ui_res" value="&lt;b&gt;Result &amp; Visualizer UI&lt;/b&gt;&lt;br&gt;&lt;font style='font-size: 10px; color: #5f6368;'&gt;ResultActivity,
+BeforeAfterView&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• Interactive split comparison&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• Session Undo/Redo controls&lt;/font&gt;" style="html=1;rounded=1;arcSize=6;whiteSpace=wrap;fillColor=#E8F0FE;strokeColor=#1A73E8;fontColor=#174EA6;strokeWidth=1.5;fontSize=11;" vertex="1" parent="1">
+  <mxGeometry x="680" y="170" width="180" height="80" as="geometry" />
+</mxCell>
+<mxCell id="ui_hist" value="&lt;b&gt;History &amp; Favorites UI&lt;/b&gt;&lt;br&gt;&lt;font style='font-size: 10px; color: #5f6368;'&gt;HistoryFragment, FavoritesFragment,
+DesignDetailActivity, DesignAdapter&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• RecyclerView card grids&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• Detail view &amp; deletion dialog&lt;/font&gt;" style="html=1;rounded=1;arcSize=6;whiteSpace=wrap;fillColor=#E8F0FE;strokeColor=#1A73E8;fontColor=#174EA6;strokeWidth=1.5;fontSize=11;" vertex="1" parent="1">
+  <mxGeometry x="880" y="170" width="200" height="80" as="geometry" />
+</mxCell>
+<mxCell id="ui_custom" value="&lt;b&gt;Customization Modal&lt;/b&gt;&lt;br&gt;&lt;font style='font-size: 10px; color: #5f6368;'&gt;CustomizeBottomSheet&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• 6 Customization categories&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• Plants &amp; paintings sub-options&lt;/font&gt;" style="html=1;rounded=1;arcSize=6;whiteSpace=wrap;fillColor=#E8F0FE;strokeColor=#1A73E8;fontColor=#174EA6;strokeWidth=1.5;fontSize=11;" vertex="1" parent="1">
+  <mxGeometry x="680" y="270" width="180" height="80" as="geometry" />
+</mxCell>
+<mxCell id="logic_auth" value="&lt;b&gt;AuthManager&lt;/b&gt;&lt;br&gt;&lt;font style='font-size: 10px; color: #5f6368;'&gt;Session Controller&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• loginUser(), registerUser()&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• getCurrentUser(), logout()&lt;/font&gt;" style="html=1;rounded=1;arcSize=6;whiteSpace=wrap;fillColor=#E6F4EA;strokeColor=#1E8E3E;fontColor=#0D652D;strokeWidth=1.5;fontSize=11;" vertex="1" parent="1">
+  <mxGeometry x="80" y="430" width="180" height="80" as="geometry" />
+</mxCell>
+<mxCell id="logic_img" value="&lt;b&gt;ImagePickerHelper&lt;/b&gt;&lt;br&gt;&lt;font style='font-size: 10px; color: #5f6368;'&gt;Image Ingestion Engine&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• Gallery &amp; Camera dispatchers&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• Downscale to ~1024px longest side&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• EXIF rotation normalizer&lt;/font&gt;" style="html=1;rounded=1;arcSize=6;whiteSpace=wrap;fillColor=#E6F4EA;strokeColor=#1E8E3E;fontColor=#0D652D;strokeWidth=1.5;fontSize=11;" vertex="1" parent="1">
+  <mxGeometry x="280" y="430" width="180" height="80" as="geometry" />
+</mxCell>
+<mxCell id="logic_prompt" value="&lt;b&gt;PromptBuilder&lt;/b&gt;&lt;br&gt;&lt;font style='font-size: 10px; color: #5f6368;'&gt;Generative Prompt Synthesizer&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• build(room, style, colors, opts)&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• FR-CUS-005 prompt synthesis&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• Original-photo prompt baseline&lt;/font&gt;" style="html=1;rounded=1;arcSize=6;whiteSpace=wrap;fillColor=#E6F4EA;strokeColor=#1E8E3E;fontColor=#0D652D;strokeWidth=1.5;fontSize=11;" vertex="1" parent="1">
+  <mxGeometry x="480" y="430" width="180" height="80" as="geometry" />
+</mxCell>
+<mxCell id="logic_ver" value="&lt;b&gt;DesignVersionManager&lt;/b&gt;&lt;br&gt;&lt;font style='font-size: 10px; color: #5f6368;'&gt;In-Memory Session Version Stack&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• ArrayList&lt;DesignVersion&gt; stack&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• undo(), redo(), addVersion()&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• Session scope only (OI-32)&lt;/font&gt;" style="html=1;rounded=1;arcSize=6;whiteSpace=wrap;fillColor=#E6F4EA;strokeColor=#1E8E3E;fontColor=#0D652D;strokeWidth=1.5;fontSize=11;" vertex="1" parent="1">
+  <mxGeometry x="680" y="430" width="180" height="80" as="geometry" />
+</mxCell>
+<mxCell id="logic_opt" value="&lt;b&gt;CustomOptions&lt;/b&gt;&lt;br&gt;&lt;font style='font-size: 10px; color: #5f6368;'&gt;Value Object Domain Model&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• Wall, furniture, curtains&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• Lighting, carpet, decorations&lt;/font&gt;" style="html=1;rounded=1;arcSize=6;whiteSpace=wrap;fillColor=#E6F4EA;strokeColor=#1E8E3E;fontColor=#0D652D;strokeWidth=1.5;fontSize=11;" vertex="1" parent="1">
+  <mxGeometry x="880" y="430" width="200" height="80" as="geometry" />
+</mxCell>
+<mxCell id="data_client" value="&lt;b&gt;AiClient &amp; AiApiService&lt;/b&gt;&lt;br&gt;&lt;font style='font-size: 10px; color: #5f6368;'&gt;Network Generative Client&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• Retrofit / OkHttp stack&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• 60s timeout &amp; retry handler&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• Multipart/form-data upload&lt;/font&gt;" style="html=1;rounded=1;arcSize=6;whiteSpace=wrap;fillColor=#F3E8FD;strokeColor=#9334E6;fontColor=#681DA8;strokeWidth=1.5;fontSize=11;" vertex="1" parent="1">
+  <mxGeometry x="80" y="700" width="220" height="85" as="geometry" />
+</mxCell>
+<mxCell id="data_config" value="&lt;b&gt;ApiConfig&lt;/b&gt;&lt;br&gt;&lt;font style='font-size: 10px; color: #5f6368;'&gt;Credential Manager&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• Reads from local.properties&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• Build-time Git secret hygiene&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• Client key security (OI-33)&lt;/font&gt;" style="html=1;rounded=1;arcSize=6;whiteSpace=wrap;fillColor=#F3E8FD;strokeColor=#9334E6;fontColor=#681DA8;strokeWidth=1.5;fontSize=11;" vertex="1" parent="1">
+  <mxGeometry x="80" y="805" width="220" height="75" as="geometry" />
+</mxCell>
+<mxCell id="data_repo" value="&lt;b&gt;DesignRepository&lt;/b&gt;&lt;br&gt;&lt;font style='font-size: 10px; color: #5f6368;'&gt;Firestore Metadata Repository&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• saveDesign(), getDesigns()&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• toggleFavorite(), deleteDesign()&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• users/{uid}/designs collection&lt;/font&gt;" style="html=1;rounded=1;arcSize=6;whiteSpace=wrap;fillColor=#F3E8FD;strokeColor=#9334E6;fontColor=#681DA8;strokeWidth=1.5;fontSize=11;" vertex="1" parent="1">
+  <mxGeometry x="330" y="700" width="220" height="85" as="geometry" />
+</mxCell>
+<mxCell id="data_model" value="&lt;b&gt;Design (Model Entity)&lt;/b&gt;&lt;br&gt;&lt;font style='font-size: 10px; color: #5f6368;'&gt;Firestore POJO Entity&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• 10 confirmed fields&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• Single generatedImagePath&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• Zero-argument constructor&lt;/font&gt;" style="html=1;rounded=1;arcSize=6;whiteSpace=wrap;fillColor=#F3E8FD;strokeColor=#9334E6;fontColor=#681DA8;strokeWidth=1.5;fontSize=11;" vertex="1" parent="1">
+  <mxGeometry x="330" y="805" width="220" height="75" as="geometry" />
+</mxCell>
+<mxCell id="data_store" value="&lt;b&gt;LocalImageStore&lt;/b&gt;&lt;br&gt;&lt;font style='font-size: 10px; color: #5f6368;'&gt;PLANNED BASELINE (OI-03)&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• context.getFilesDir()/'designs'&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• Pending team approval (OI-03)&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• No cross-device sync (OI-26)&lt;/font&gt;" style="html=1;rounded=1;arcSize=6;whiteSpace=wrap;fillColor=#F3E8FD;strokeColor=#9334E6;fontColor=#681DA8;strokeWidth=1.5;fontSize=11;" vertex="1" parent="1">
+  <mxGeometry x="580" y="700" width="230" height="85" as="geometry" />
+</mxCell>
+<mxCell id="data_share" value="&lt;b&gt;ShareHelper&lt;/b&gt;&lt;br&gt;&lt;font style='font-size: 10px; color: #5f6368;'&gt;External Sharing Manager&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• Android FileProvider&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• ACTION_SEND Intent dispatcher&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• Temporary URI read permissions&lt;/font&gt;" style="html=1;rounded=1;arcSize=6;whiteSpace=wrap;fillColor=#F3E8FD;strokeColor=#9334E6;fontColor=#681DA8;strokeWidth=1.5;fontSize=11;" vertex="1" parent="1">
+  <mxGeometry x="840" y="700" width="240" height="85" as="geometry" />
+</mxCell>
+<mxCell id="os_camera" value="&lt;b&gt;Camera &amp; Gallery Subsystems&lt;/b&gt;&lt;br&gt;&lt;font style='font-size: 10px; color: #5f6368;'&gt;Hardware &amp; Android Media Picker&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• Camera capture intent&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• Scoped Storage photo picker&lt;/font&gt;" style="html=1;rounded=1;arcSize=6;whiteSpace=wrap;fillColor=#E8EAED;strokeColor=#5F6368;fontColor=#202124;strokeWidth=1.5;fontSize=11;" vertex="1" parent="1">
+  <mxGeometry x="80" y="960" width="230" height="80" as="geometry" />
+</mxCell>
+<mxCell id="os_mediastore" value="&lt;b&gt;Android MediaStore&lt;/b&gt;&lt;br&gt;&lt;font style='font-size: 10px; color: #5f6368;'&gt;Public Gallery Provider&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• MediaStore.Images.Media&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• Copies generated bitmap to DCIM&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• Public gallery export (FR-DL)&lt;/font&gt;" style="html=1;rounded=1;arcSize=6;whiteSpace=wrap;fillColor=#E8EAED;strokeColor=#5F6368;fontColor=#202124;strokeWidth=1.5;fontSize=11;" vertex="1" parent="1">
+  <mxGeometry x="440" y="960" width="280" height="80" as="geometry" />
+</mxCell>
+<mxCell id="os_provider" value="&lt;b&gt;Android FileProvider&lt;/b&gt;&lt;br&gt;&lt;font style='font-size: 10px; color: #5f6368;'&gt;Secure Content Provider&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• androidx.core.content.FileProvider&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• filepaths.xml content sharing&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• Safe URI granting to external apps&lt;/font&gt;" style="html=1;rounded=1;arcSize=6;whiteSpace=wrap;fillColor=#E8EAED;strokeColor=#5F6368;fontColor=#202124;strokeWidth=1.5;fontSize=11;" vertex="1" parent="1">
+  <mxGeometry x="760" y="960" width="320" height="80" as="geometry" />
+</mxCell>
+<mxCell id="srv_auth" value="&lt;b&gt;Firebase Authentication&lt;/b&gt;&lt;br&gt;&lt;font style='font-size: 10px; color: #5f6368;'&gt;Google Cloud Identity Platform&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• Email &amp; Password authentication&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• Secure session tokens &amp; JWT&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• User UID provider (FR-AUTH)&lt;/font&gt;" style="html=1;rounded=1;arcSize=6;whiteSpace=wrap;fillColor=#FEF7E0;strokeColor=#F9AB00;fontColor=#B06000;strokeWidth=1.5;fontSize=11;" vertex="1" parent="1">
+  <mxGeometry x="1190" y="140" width="390" height="100" as="geometry" />
+</mxCell>
+<mxCell id="srv_firestore" value="&lt;b&gt;Cloud Firestore Database&lt;/b&gt;&lt;br&gt;&lt;font style='font-size: 10px; color: #5f6368;'&gt;NoSQL Multi-Region Cloud DB&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• Path: users/{uid}/designs/{designId}&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• Granular CRUD security rules&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• Offline persistence enabled&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• Stores metadata only (Option A)&lt;/font&gt;" style="html=1;shape=cylinder3;boundedLbl=1;backgroundOutline=1;size=12;whiteSpace=wrap;fillColor=#FEF7E0;strokeColor=#F9AB00;fontColor=#B06000;strokeWidth=1.5;fontSize=11;" vertex="1" parent="1">
+  <mxGeometry x="1190" y="270" width="390" height="130" as="geometry" />
+</mxCell>
+<mxCell id="srv_storage" value="&lt;b&gt;Firebase Storage (PROPOSED ALTERNATIVE)&lt;/b&gt;&lt;br&gt;&lt;font style='font-size: 10px; color: #5f6368;'&gt;Cloud Object Storage Bucket (OI-03)&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• gs://&lt;bucket&gt;/users/{uid}/designs/&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• Status: Proposed Alternative (OI-03)&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• Enables cross-device image sync&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• Requires billing &amp; student quota&lt;/font&gt;" style="html=1;shape=cylinder3;boundedLbl=1;backgroundOutline=1;size=12;whiteSpace=wrap;fillColor=#FFF9C4;strokeColor=#F57F17;fontColor=#E65100;strokeWidth=1.5;fontSize=11;dashed=1;strokeDasharray=4 4;" vertex="1" parent="1">
+  <mxGeometry x="1190" y="430" width="390" height="120" as="geometry" />
+</mxCell>
+<mxCell id="srv_proxy" value="&lt;b&gt;Backend API Proxy Gateway (PROPOSED)&lt;/b&gt;&lt;br&gt;&lt;font style='font-size: 10px; color: #5f6368;'&gt;API Key Security Architecture (OI-33)&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• Protects API key from APK extraction (OI-33)&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• Architectural recommendation for production&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• Translates client calls to AI service&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• Status: Proposed Alternative / Optional&lt;/font&gt;" style="html=1;rounded=1;arcSize=6;whiteSpace=wrap;fillColor=#FFF9C4;strokeColor=#F57F17;fontColor=#E65100;strokeWidth=1.5;fontSize=11;dashed=1;strokeDasharray=4 4;" vertex="1" parent="1">
+  <mxGeometry x="1190" y="580" width="390" height="120" as="geometry" />
+</mxCell>
+<mxCell id="srv_ai" value="&lt;b&gt;External AI Generative Engine&lt;/b&gt;&lt;br&gt;&lt;font style='font-size: 10px; color: #5f6368;'&gt;Third-Party Image-to-Image API&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• Provider TBD (OI-01: Stability, Fal, Replicate)&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• HTTP POST multipart/form-data (OI-05 TBD)&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• Input: Downscaled original photo + prompt&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• Output: Redesigned room bitmap&lt;/font&gt;&lt;br&gt;&lt;font style='font-size: 9px;'&gt;• Pricing &amp; quotas TBD (OI-02)&lt;/font&gt;" style="html=1;rounded=1;arcSize=6;whiteSpace=wrap;fillColor=#FCE8E6;strokeColor=#D93025;fontColor=#A50E0E;strokeWidth=1.5;fontSize=11;" vertex="1" parent="1">
+  <mxGeometry x="1190" y="730" width="390" height="160" as="geometry" />
+</mxCell>
+<mxCell id="e_ui_auth" value="login/register" style="html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;strokeColor=#5f6368;strokeWidth=1.5;endArrow=classic;" edge="1" parent="1" source="ui_auth" target="logic_auth">
+  <mxGeometry relative="1" as="geometry">
+      </mxGeometry>
+</mxCell>
+<mxCell id="e_ui_img" value="pick/downscale" style="html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;strokeColor=#5f6368;strokeWidth=1.5;endArrow=classic;" edge="1" parent="1" source="ui_new" target="logic_img">
+  <mxGeometry relative="1" as="geometry">
+      </mxGeometry>
+</mxCell>
+<mxCell id="e_ui_prompt" value="buildPrompt" style="html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;strokeColor=#5f6368;strokeWidth=1.5;endArrow=classic;" edge="1" parent="1" source="ui_new" target="logic_prompt">
+  <mxGeometry relative="1" as="geometry">
+      </mxGeometry>
+</mxCell>
+<mxCell id="e_ui_res_ver" value="undo/redo" style="html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;strokeColor=#5f6368;strokeWidth=1.5;endArrow=classic;" edge="1" parent="1" source="ui_res" target="logic_ver">
+  <mxGeometry relative="1" as="geometry">
+      </mxGeometry>
+</mxCell>
+<mxCell id="e_ui_custom" value="customOptions" style="html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;strokeColor=#5f6368;strokeWidth=1.5;endArrow=classic;" edge="1" parent="1" source="ui_custom" target="logic_opt">
+  <mxGeometry relative="1" as="geometry">
+      </mxGeometry>
+</mxCell>
+<mxCell id="e_logic_client" value="dispatch(orig, prompt)" style="html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;strokeColor=#5f6368;strokeWidth=1.5;endArrow=classic;" edge="1" parent="1" source="logic_prompt" target="data_client">
+  <mxGeometry relative="1" as="geometry">
+      </mxGeometry>
+</mxCell>
+<mxCell id="e_logic_repo" value="save/query" style="html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;strokeColor=#5f6368;strokeWidth=1.5;endArrow=classic;" edge="1" parent="1" source="ui_hist" target="data_repo">
+  <mxGeometry relative="1" as="geometry">
+      </mxGeometry>
+</mxCell>
+<mxCell id="e_res_save" value="saveDesign()" style="html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;strokeColor=#5f6368;strokeWidth=1.5;endArrow=classic;" edge="1" parent="1" source="ui_res" target="data_repo">
+  <mxGeometry relative="1" as="geometry">
+      </mxGeometry>
+</mxCell>
+<mxCell id="e_logic_store" value="cache/load" style="html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;strokeColor=#5f6368;strokeWidth=1.5;endArrow=classic;" edge="1" parent="1" source="ui_res" target="data_store">
+  <mxGeometry relative="1" as="geometry">
+      </mxGeometry>
+</mxCell>
+<mxCell id="e_res_share" value="shareImage()" style="html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;strokeColor=#5f6368;strokeWidth=1.5;endArrow=classic;" edge="1" parent="1" source="ui_res" target="data_share">
+  <mxGeometry relative="1" as="geometry">
+      </mxGeometry>
+</mxCell>
+<mxCell id="e_data_os_img" value="dispatch" style="html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;strokeColor=#5f6368;strokeWidth=1.5;endArrow=classic;" edge="1" parent="1" source="logic_img" target="os_camera">
+  <mxGeometry relative="1" as="geometry">
+      </mxGeometry>
+</mxCell>
+<mxCell id="e_data_os_store" value="copyToGallery" style="html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;strokeColor=#5f6368;strokeWidth=1.5;endArrow=classic;" edge="1" parent="1" source="data_store" target="os_mediastore">
+  <mxGeometry relative="1" as="geometry">
+      </mxGeometry>
+</mxCell>
+<mxCell id="e_data_os_share" value="grantUriPermission" style="html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;strokeColor=#5f6368;strokeWidth=1.5;endArrow=classic;" edge="1" parent="1" source="data_share" target="os_provider">
+  <mxGeometry relative="1" as="geometry">
+      </mxGeometry>
+</mxCell>
+<mxCell id="e_cloud_auth" value="HTTPS / Auth Tokens" style="html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;strokeColor=#F9AB00;strokeWidth=1.5;endArrow=classic;" edge="1" parent="1" source="logic_auth" target="srv_auth">
+  <mxGeometry relative="1" as="geometry">
+      </mxGeometry>
+</mxCell>
+<mxCell id="e_cloud_db" value="Firestore SDK / TLS" style="html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;strokeColor=#F9AB00;strokeWidth=1.5;endArrow=classic;" edge="1" parent="1" source="data_repo" target="srv_firestore">
+  <mxGeometry relative="1" as="geometry">
+      </mxGeometry>
+</mxCell>
+<mxCell id="e_cloud_ai" value="Multipart POST / TLS 1.3" style="html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;strokeColor=#D93025;strokeWidth=1.5;endArrow=classic;" edge="1" parent="1" source="data_client" target="srv_ai">
+  <mxGeometry relative="1" as="geometry">
+      </mxGeometry>
+</mxCell>
+<mxCell id="e_cloud_proxy" value="Optional Proxy Route (OI-33)" style="html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;strokeColor=#F57F17;strokeWidth=1.5;endArrow=classic;dashed=1;strokeDasharray=4 4;" edge="1" parent="1" source="data_client" target="srv_proxy">
+  <mxGeometry relative="1" as="geometry">
+      </mxGeometry>
+</mxCell>
+<mxCell id="e_cloud_storage" value="Binary Upload (OI-03)" style="html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;strokeColor=#F57F17;strokeWidth=1.5;endArrow=classic;dashed=1;strokeDasharray=4 4;" edge="1" parent="1" source="data_store" target="srv_storage">
+  <mxGeometry relative="1" as="geometry">
+      </mxGeometry>
+</mxCell>
+<mxCell id="note_0" value="&lt;font style='font-size: 10px; color: #b06000;'&gt;&lt;b&gt;ORIGINAL PHOTO INVARIANT:&lt;/b&gt; CRITICAL INVARIANT (FR-CUS-006, FR-CUS-007): Customization and Regeneration requests ALWAYS transmit the downscaled original room photo (EXTRA_ORIGINAL_PATH), never a previously generated image.&lt;/font&gt;" style="html=1;shape=note;whiteSpace=wrap;size=14;verticalAlign=top;align=left;spacingLeft=8;spacingTop=6;fillColor=#fff9c4;strokeColor=#fbc02d;strokeWidth=1;" vertex="1" parent="1">
+  <mxGeometry x="1180" y="920" width="410" height="80" as="geometry" />
+</mxCell>
+<mxCell id="note_1" value="&lt;font style='font-size: 10px; color: #b06000;'&gt;&lt;b&gt;API KEY SECURITY (OI-33):&lt;/b&gt; SECURITY CONSIDERATION (OI-33): local.properties provides build-time Git hygiene. A client-side API key embedded in a distributed APK can be extracted. A backend proxy gateway is proposed for production.&lt;/font&gt;" style="html=1;shape=note;whiteSpace=wrap;size=14;verticalAlign=top;align=left;spacingLeft=8;spacingTop=6;fillColor=#fff9c4;strokeColor=#fbc02d;strokeWidth=1;" vertex="1" parent="1">
+  <mxGeometry x="1180" y="1015" width="410" height="75" as="geometry" />
+</mxCell>
+<mxCell id="legend_box" value="&lt;b&gt;DIAGRAM LEGEND (v1.1)&lt;/b&gt;" style="html=1;swimlane;startSize=20;rounded=1;arcSize=4;fillColor=#ffffff;strokeColor=#9aa0a6;fontColor=#3c4043;fontSize=10;fontStyle=1;" vertex="1" parent="1">
+  <mxGeometry x="1330" y="1005" width="280" height="140" as="geometry" />
+</mxCell>
+<mxCell id="leg_item_0" value="&lt;font style='font-size: 9px;'&gt;Confirmed Presentation Layer&lt;/font&gt;" style="html=1;rounded=1;arcSize=2;fillColor=#E8F0FE;strokeColor=#1A73E8;strokeWidth=1.2;fontColor=#174EA6;" vertex="1" parent="1">
+  <mxGeometry x="1340" y="1030" width="260" height="16" as="geometry" />
+</mxCell>
+<mxCell id="leg_item_1" value="&lt;font style='font-size: 9px;'&gt;Confirmed Business Logic Layer&lt;/font&gt;" style="html=1;rounded=1;arcSize=2;fillColor=#E6F4EA;strokeColor=#1E8E3E;strokeWidth=1.2;fontColor=#0D652D;" vertex="1" parent="1">
+  <mxGeometry x="1340" y="1050" width="260" height="16" as="geometry" />
+</mxCell>
+<mxCell id="leg_item_2" value="&lt;font style='font-size: 9px;'&gt;Confirmed Data &amp; Storage Layer&lt;/font&gt;" style="html=1;rounded=1;arcSize=2;fillColor=#F3E8FD;strokeColor=#9334E6;strokeWidth=1.2;fontColor=#681DA8;" vertex="1" parent="1">
+  <mxGeometry x="1340" y="1070" width="260" height="16" as="geometry" />
+</mxCell>
+<mxCell id="leg_item_3" value="&lt;font style='font-size: 9px;'&gt;Confirmed Cloud Infrastructure&lt;/font&gt;" style="html=1;rounded=1;arcSize=2;fillColor=#FEF7E0;strokeColor=#F9AB00;strokeWidth=1.2;fontColor=#B06000;" vertex="1" parent="1">
+  <mxGeometry x="1340" y="1090" width="260" height="16" as="geometry" />
+</mxCell>
+<mxCell id="leg_item_4" value="&lt;font style='font-size: 9px;'&gt;External AI Service (TBD - OI-01)&lt;/font&gt;" style="html=1;rounded=1;arcSize=2;fillColor=#FCE8E6;strokeColor=#D93025;strokeWidth=1.2;fontColor=#A50E0E;" vertex="1" parent="1">
+  <mxGeometry x="1340" y="1110" width="260" height="16" as="geometry" />
+</mxCell>
+<mxCell id="leg_item_5" value="&lt;font style='font-size: 9px;'&gt;Proposed Alternative (OI-03 / OI-33)&lt;/font&gt;" style="html=1;rounded=1;arcSize=2;fillColor=#FFF9C4;strokeColor=#F57F17;strokeWidth=1.2;fontColor=#E65100;dashed=1;" vertex="1" parent="1">
+  <mxGeometry x="1340" y="1130" width="260" height="16" as="geometry" />
+</mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

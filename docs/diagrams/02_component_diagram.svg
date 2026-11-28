@@ -1,0 +1,342 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1650" height="1150" viewBox="0 0 1650 1150">
+<defs>
+
+  <filter id="shadow" x="-3%" y="-3%" width="106%" height="106%" filterUnits="userSpaceOnUse">
+    <feGaussianBlur in="SourceAlpha" stdDeviation="2"/>
+    <feOffset dx="1" dy="2" result="offsetblur"/>
+    <feComponentTransfer><feFuncA type="linear" slope="0.12"/></feComponentTransfer>
+    <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <marker id="arrow-classic" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#5f6368"/>
+  </marker>
+  <marker id="arrow-dashed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#F57F17"/>
+  </marker>
+  <marker id="arrow-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#1A73E8"/>
+  </marker>
+  <marker id="arrow-green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#1E8E3E"/>
+  </marker>
+
+</defs>
+<style>
+
+  text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+  .title { font-size: 16px; font-weight: bold; fill: #202124; }
+  .subtitle { font-size: 11px; fill: #5F6368; }
+  .container-title { font-size: 12px; font-weight: bold; }
+  .node-title { font-size: 11px; font-weight: bold; }
+  .node-sub { font-size: 9.5px; fill: #5F6368; }
+  .node-detail { font-size: 8.5px; fill: #3C4043; }
+  .edge-label { font-size: 9.5px; fill: #3C4043; background: #FFF; font-weight: 500; }
+  .note-text { font-size: 9px; fill: #8A4B00; }
+  .legend-title { font-size: 10px; font-weight: bold; fill: #3C4043; }
+  .legend-text { font-size: 9px; }
+
+</style>
+<rect width="1650" height="1150" fill="#FAFBFC"/>
+<rect x="40" y="20" width="1570" height="52" rx="6" fill="#FFFFFF" stroke="#DADCE0" stroke-width="1.5" filter="url(#shadow)"/>
+<text x="58" y="43" class="title">AI INTERIOR DESIGN – UML COMPONENT DIAGRAM (v1.1)</text>
+<text x="58" y="60" class="subtitle">Subsystem Decomposition &amp; Inter-Component Contracts across 4 Team Work Divisions | Reference: Approved SRS v1.2 &amp; SDS v1.0 | Shifa Tameer-e-Millat University (Sir Shaban)</text>
+<g id="c_part1">
+  <rect x="40" y="90" width="760" height="360" rx="6" fill="#E8F0FE" stroke="#1A73E8" stroke-width="1.5" />
+  <path d="M 40 116 L 800 116" stroke="#1A73E8" stroke-width="1.2"/>
+  <text x="52" y="108" class="container-title" fill="#174EA6">PART 1: AUTHENTICATION, NAVIGATION &amp; COMPARISON VIEW (Laraib Safdar)</text>
+</g>
+<g id="c_part2">
+  <rect x="830" y="90" width="780" height="360" rx="6" fill="#E6F4EA" stroke="#1E8E3E" stroke-width="1.5" />
+  <path d="M 830 116 L 1610 116" stroke="#1E8E3E" stroke-width="1.2"/>
+  <text x="842" y="108" class="container-title" fill="#0D652D">PART 2: INGESTION, PROMPT &amp; AI NETWORK GENERATION (Muhammad Usman Siddique)</text>
+</g>
+<g id="c_part3">
+  <rect x="40" y="480" width="760" height="380" rx="6" fill="#E6F4EA" stroke="#1E8E3E" stroke-width="1.5" />
+  <path d="M 40 506 L 800 506" stroke="#1E8E3E" stroke-width="1.2"/>
+  <text x="52" y="498" class="container-title" fill="#0D652D">PART 3: RESULT PRESENTATION, CUSTOMIZATION &amp; VERSION MANAGER (Haris Faisal)</text>
+</g>
+<g id="c_part4">
+  <rect x="830" y="480" width="780" height="380" rx="6" fill="#F3E8FD" stroke="#9334E6" stroke-width="1.5" />
+  <path d="M 830 506 L 1610 506" stroke="#9334E6" stroke-width="1.2"/>
+  <text x="842" y="498" class="container-title" fill="#681DA8">PART 4: FIRESTORE DATA, LOCAL STORAGE, EXPORT &amp; HISTORY (Dildar Ali)</text>
+</g>
+<g id="c_ext">
+  <rect x="40" y="890" width="1570" height="180" rx="6" fill="#FEF7E0" stroke="#F9AB00" stroke-width="1.5" />
+  <path d="M 40 916 L 1610 916" stroke="#F9AB00" stroke-width="1.2"/>
+  <text x="52" y="908" class="container-title" fill="#B06000">EXTERNAL INTEGRATION SUBSYSTEMS</text>
+</g>
+<path d="M 425 220 L 965 140 " fill="none" stroke="#5F6368" stroke-width="1.5"  marker-end="url(#arrow-classic)"/>
+<rect x="634.2" y="164.0" width="129.60000000000002" height="15" fill="#FFFFFF" rx="3" stroke="#DADCE0" stroke-width="0.8"/>
+<text x="695.0" y="175.0" class="edge-label" text-anchor="middle">&lt;&lt;use&gt;&gt;</text>
+<path d="M 1225 220 L 965 250 " fill="none" stroke="#5F6368" stroke-width="1.5"  marker-end="url(#arrow-classic)"/>
+<rect x="1034.2" y="219.0" width="129.60000000000002" height="15" fill="#FFFFFF" rx="3" stroke="#DADCE0" stroke-width="0.8"/>
+<text x="1095.0" y="230.0" class="edge-label" text-anchor="middle">&lt;&lt;use&gt;&gt;</text>
+<path d="M 1080 290 L 1110 290 " fill="none" stroke="#5F6368" stroke-width="1.5"  marker-end="url(#arrow-classic)"/>
+<rect x="1015.0" y="274.0" width="168.0" height="15" fill="#FFFFFF" rx="3" stroke="#DADCE0" stroke-width="0.8"/>
+<text x="1095.0" y="285.0" class="edge-label" text-anchor="middle">&lt;&lt;interface&gt;&gt;</text>
+<path d="M 1080 290 L 1370 290 " fill="none" stroke="#5F6368" stroke-width="1.5"  marker-end="url(#arrow-classic)"/>
+<rect x="1161.0" y="274.0" width="136.0" height="15" fill="#FFFFFF" rx="3" stroke="#DADCE0" stroke-width="0.8"/>
+<text x="1225.0" y="285.0" class="edge-label" text-anchor="middle">&lt;&lt;read&gt;&gt;</text>
+<path d="M 965 330 L 175 530 " fill="none" stroke="#5F6368" stroke-width="1.5"  marker-end="url(#arrow-classic)"/>
+<rect x="499.6" y="414.0" width="148.8" height="15" fill="#FFFFFF" rx="3" stroke="#DADCE0" stroke-width="0.8"/>
+<text x="570.0" y="425.0" class="edge-label" text-anchor="middle">Intent Extras (6 keys)</text>
+<path d="M 175 530 L 675 220 " fill="none" stroke="#5F6368" stroke-width="1.5"  marker-end="url(#arrow-classic)"/>
+<rect x="354.6" y="359.0" width="148.8" height="15" fill="#FFFFFF" rx="3" stroke="#DADCE0" stroke-width="0.8"/>
+<text x="425.0" y="370.0" class="edge-label" text-anchor="middle">&lt;&lt;embeds&gt;&gt;</text>
+<path d="M 290 575 L 320 575 " fill="none" stroke="#5F6368" stroke-width="1.5"  marker-end="url(#arrow-classic)"/>
+<rect x="228.2" y="559.0" width="161.60000000000002" height="15" fill="#FFFFFF" rx="3" stroke="#DADCE0" stroke-width="0.8"/>
+<text x="305.0" y="570.0" class="edge-label" text-anchor="middle">&lt;&lt;displays&gt;&gt;</text>
+<path d="M 550 575 L 570 575 " fill="none" stroke="#5F6368" stroke-width="1.5"  marker-end="url(#arrow-classic)"/>
+<rect x="486.4" y="559.0" width="155.20000000000002" height="15" fill="#FFFFFF" rx="3" stroke="#DADCE0" stroke-width="0.8"/>
+<text x="560.0" y="570.0" class="edge-label" text-anchor="middle">&lt;&lt;creates&gt;&gt;</text>
+<path d="M 175 620 L 320 695 " fill="none" stroke="#5F6368" stroke-width="1.5"  marker-end="url(#arrow-classic)"/>
+<rect x="173.89999999999998" y="641.5" width="155.20000000000002" height="15" fill="#FFFFFF" rx="3" stroke="#DADCE0" stroke-width="0.8"/>
+<text x="247.5" y="652.5" class="edge-label" text-anchor="middle">&lt;&lt;manages&gt;&gt;</text>
+<path d="M 175 530 L 965 330 " fill="none" stroke="#D93025" stroke-width="1.5"  marker-end="url(#arrow-classic)"/>
+<rect x="483.6" y="414.0" width="180.8" height="15" fill="#FFFFFF" rx="3" stroke="#DADCE0" stroke-width="0.8"/>
+<text x="570.0" y="425.0" class="edge-label" text-anchor="middle">re-generate(ORIGINAL photo)</text>
+<path d="M 290 575 L 1110 575 " fill="none" stroke="#5F6368" stroke-width="1.5"  marker-end="url(#arrow-classic)"/>
+<rect x="661.6" y="559.0" width="84.80000000000001" height="15" fill="#FFFFFF" rx="3" stroke="#DADCE0" stroke-width="0.8"/>
+<text x="700.0" y="570.0" class="edge-label" text-anchor="middle">saveDesign()</text>
+<path d="M 290 620 L 850 695 " fill="none" stroke="#5F6368" stroke-width="1.5"  marker-end="url(#arrow-classic)"/>
+<rect x="531.6" y="641.5" width="84.80000000000001" height="15" fill="#FFFFFF" rx="3" stroke="#DADCE0" stroke-width="0.8"/>
+<text x="570.0" y="652.5" class="edge-label" text-anchor="middle">cache/export</text>
+<path d="M 290 620 L 1110 695 " fill="none" stroke="#5F6368" stroke-width="1.5"  marker-end="url(#arrow-classic)"/>
+<rect x="661.6" y="641.5" width="84.80000000000001" height="15" fill="#FFFFFF" rx="3" stroke="#DADCE0" stroke-width="0.8"/>
+<text x="700.0" y="652.5" class="edge-label" text-anchor="middle">shareImage()</text>
+<path d="M 1110 575 L 1080 575 " fill="none" stroke="#5F6368" stroke-width="1.5"  marker-end="url(#arrow-classic)"/>
+<rect x="1018.2" y="559.0" width="161.60000000000002" height="15" fill="#FFFFFF" rx="3" stroke="#DADCE0" stroke-width="0.8"/>
+<text x="1095.0" y="570.0" class="edge-label" text-anchor="middle">&lt;&lt;persists&gt;&gt;</text>
+<path d="M 1370 695 L 1340 575 " fill="none" stroke="#5F6368" stroke-width="1.5"  marker-end="url(#arrow-classic)"/>
+<rect x="1281.4" y="619.0" width="155.20000000000002" height="15" fill="#FFFFFF" rx="3" stroke="#DADCE0" stroke-width="0.8"/>
+<text x="1355.0" y="630.0" class="edge-label" text-anchor="middle">&lt;&lt;queries&gt;&gt;</text>
+<path d="M 170 220 L 230 940 " fill="none" stroke="#F9AB00" stroke-width="1.5"  marker-end="url(#arrow-classic)"/>
+<rect x="184.0" y="564.0" width="40.0" height="15" fill="#FFFFFF" rx="3" stroke="#DADCE0" stroke-width="0.8"/>
+<text x="200.0" y="575.0" class="edge-label" text-anchor="middle">HTTPS</text>
+<path d="M 1225 620 L 230 940 " fill="none" stroke="#F9AB00" stroke-width="1.5"  marker-end="url(#arrow-classic)"/>
+<rect x="685.9" y="764.0" width="91.2" height="15" fill="#FFFFFF" rx="3" stroke="#DADCE0" stroke-width="0.8"/>
+<text x="727.5" y="775.0" class="edge-label" text-anchor="middle">Firestore SDK</text>
+<path d="M 965 330 L 680 940 " fill="none" stroke="#D93025" stroke-width="1.5"  marker-end="url(#arrow-classic)"/>
+<rect x="745.7" y="619.0" width="161.60000000000002" height="15" fill="#FFFFFF" rx="3" stroke="#DADCE0" stroke-width="0.8"/>
+<text x="822.5" y="630.0" class="edge-label" text-anchor="middle">Multipart POST (TLS 1.3)</text>
+<path d="M 965 740 L 1150 940 " fill="none" stroke="#5F6368" stroke-width="1.5"  marker-end="url(#arrow-classic)"/>
+<rect x="1012.7" y="824.0" width="97.60000000000001" height="15" fill="#FFFFFF" rx="3" stroke="#DADCE0" stroke-width="0.8"/>
+<text x="1057.5" y="835.0" class="edge-label" text-anchor="middle">MediaStore API</text>
+<path d="M 1225 740 L 1150 940 " fill="none" stroke="#5F6368" stroke-width="1.5"  marker-end="url(#arrow-classic)"/>
+<rect x="1136.3" y="824.0" width="110.4" height="15" fill="#FFFFFF" rx="3" stroke="#DADCE0" stroke-width="0.8"/>
+<text x="1187.5" y="835.0" class="edge-label" text-anchor="middle">FileProvider URI</text>
+<g id="cmp_auth_mgr" filter="url(#shadow)">
+<rect x="60" y="140" width="220" height="80" rx="5" fill="#E8F0FE" stroke="#1A73E8" stroke-width="1.5" />
+<text x="170.0" y="158" class="node-title" text-anchor="middle" fill="#174EA6">AuthManager</text>
+<text x="170.0" y="171" class="node-sub" text-anchor="middle">&lt;&lt;component&gt;&gt;
+Authentication Controller</text>
+<text x="70" y="183" class="node-detail">Provides: IAuthService</text>
+<text x="70" y="194" class="node-detail">FirebaseAuth instance wrapper</text>
+<text x="70" y="205" class="node-detail">loginUser(), registerUser()</text>
+</g>
+<g id="cmp_auth_ui" filter="url(#shadow)">
+<rect x="60" y="250" width="220" height="80" rx="5" fill="#E8F0FE" stroke="#1A73E8" stroke-width="1.5" />
+<text x="170.0" y="268" class="node-title" text-anchor="middle" fill="#174EA6">Auth UI Package</text>
+<text x="170.0" y="281" class="node-sub" text-anchor="middle">&lt;&lt;component&gt;&gt;
+Splash/Login/Signup</text>
+<text x="70" y="293" class="node-detail">SplashActivity, LoginActivity</text>
+<text x="70" y="304" class="node-detail">SignupActivity, form validation</text>
+</g>
+<g id="cmp_nav" filter="url(#shadow)">
+<rect x="310" y="140" width="230" height="80" rx="5" fill="#E8F0FE" stroke="#1A73E8" stroke-width="1.5" />
+<text x="425.0" y="158" class="node-title" text-anchor="middle" fill="#174EA6">HomeNavigationComponent</text>
+<text x="425.0" y="171" class="node-sub" text-anchor="middle">&lt;&lt;component&gt;&gt;
+Bottom Navigation Shell</text>
+<text x="320" y="183" class="node-detail">HomeActivity, ProfileFragment</text>
+<text x="320" y="194" class="node-detail">BottomNavigationView listener</text>
+<text x="320" y="205" class="node-detail">Fragment back-stack switcher</text>
+</g>
+<g id="cmp_compare" filter="url(#shadow)">
+<rect x="570" y="140" width="210" height="80" rx="5" fill="#E8F0FE" stroke="#1A73E8" stroke-width="1.5" />
+<text x="675.0" y="158" class="node-title" text-anchor="middle" fill="#174EA6">BeforeAfterView</text>
+<text x="675.0" y="171" class="node-sub" text-anchor="middle">&lt;&lt;component&gt;&gt;
+Custom View Widget</text>
+<text x="580" y="183" class="node-detail">setImages(orig, gen) (OI-25 TBD)</text>
+<text x="580" y="194" class="node-detail">Dual bitmap rendering canvas</text>
+<text x="580" y="205" class="node-detail">Touch drag listener &amp; clipRect</text>
+</g>
+<g id="cmp_picker" filter="url(#shadow)">
+<rect x="850" y="140" width="230" height="80" rx="5" fill="#E6F4EA" stroke="#1E8E3E" stroke-width="1.5" />
+<text x="965.0" y="158" class="node-title" text-anchor="middle" fill="#0D652D">ImagePickerHelper</text>
+<text x="965.0" y="171" class="node-sub" text-anchor="middle">&lt;&lt;component&gt;&gt;
+Image Ingestion Engine</text>
+<text x="860" y="183" class="node-detail">Gallery &amp; Camera dispatchers</text>
+<text x="860" y="194" class="node-detail">Downscale to ~1024px longest side</text>
+<text x="860" y="205" class="node-detail">Temporary file cache writer</text>
+</g>
+<g id="cmp_prompt" filter="url(#shadow)">
+<rect x="1110" y="140" width="230" height="80" rx="5" fill="#E6F4EA" stroke="#1E8E3E" stroke-width="1.5" />
+<text x="1225.0" y="158" class="node-title" text-anchor="middle" fill="#0D652D">PromptBuilder</text>
+<text x="1225.0" y="171" class="node-sub" text-anchor="middle">&lt;&lt;component&gt;&gt;
+Prompt Synthesis Engine</text>
+<text x="1120" y="183" class="node-detail">build(room, style, colors, opts)</text>
+<text x="1120" y="194" class="node-detail">FR-CUS-005 prompt synthesis</text>
+<text x="1120" y="205" class="node-detail">Original photo prompt contract</text>
+</g>
+<g id="cmp_aiclient" filter="url(#shadow)">
+<rect x="850" y="250" width="230" height="80" rx="5" fill="#E6F4EA" stroke="#1E8E3E" stroke-width="1.5" />
+<text x="965.0" y="268" class="node-title" text-anchor="middle" fill="#0D652D">AiClient</text>
+<text x="965.0" y="281" class="node-sub" text-anchor="middle">&lt;&lt;component&gt;&gt;
+Network Worker Engine</text>
+<text x="860" y="293" class="node-detail">Retrofit/OkHttp async dispatch</text>
+<text x="860" y="304" class="node-detail">60s timeouts &amp; single retry</text>
+<text x="860" y="315" class="node-detail">Multipart/form-data upload</text>
+</g>
+<g id="cmp_apiservice" filter="url(#shadow)">
+<rect x="1110" y="250" width="230" height="80" rx="5" fill="#E6F4EA" stroke="#1E8E3E" stroke-width="1.5" />
+<text x="1225.0" y="268" class="node-title" text-anchor="middle" fill="#0D652D">AiApiService</text>
+<text x="1225.0" y="281" class="node-sub" text-anchor="middle">&lt;&lt;component&gt;&gt;
+REST Interface Contract</text>
+<text x="1120" y="293" class="node-detail">@POST multipart endpoint</text>
+<text x="1120" y="304" class="node-detail">RequestBody / Part wrappers</text>
+<text x="1120" y="315" class="node-detail">Response parsing model</text>
+</g>
+<g id="cmp_config" filter="url(#shadow)">
+<rect x="1370" y="250" width="220" height="80" rx="5" fill="#E6F4EA" stroke="#1E8E3E" stroke-width="1.5" />
+<text x="1480.0" y="268" class="node-title" text-anchor="middle" fill="#0D652D">ApiConfig</text>
+<text x="1480.0" y="281" class="node-sub" text-anchor="middle">&lt;&lt;component&gt;&gt;
+Secret Hygiene Configuration</text>
+<text x="1380" y="293" class="node-detail">local.properties reader</text>
+<text x="1380" y="304" class="node-detail">BuildConfig API key injector</text>
+<text x="1380" y="315" class="node-detail">Key protection TBD (OI-33)</text>
+</g>
+<g id="cmp_result" filter="url(#shadow)">
+<rect x="60" y="530" width="230" height="90" rx="5" fill="#E6F4EA" stroke="#1E8E3E" stroke-width="1.5" />
+<text x="175.0" y="548" class="node-title" text-anchor="middle" fill="#0D652D">ResultActivity</text>
+<text x="175.0" y="561" class="node-sub" text-anchor="middle">&lt;&lt;component&gt;&gt;
+Result Screen Controller</text>
+<text x="70" y="573" class="node-detail">Hosts BeforeAfterView</text>
+<text x="70" y="584" class="node-detail">Receives 6 Intent extras</text>
+<text x="70" y="595" class="node-detail">Coordinates Save/Share/Download</text>
+<text x="70" y="606" class="node-detail">Coordinates Undo/Redo/Customize</text>
+</g>
+<g id="cmp_custom_sheet" filter="url(#shadow)">
+<rect x="320" y="530" width="230" height="90" rx="5" fill="#E6F4EA" stroke="#1E8E3E" stroke-width="1.5" />
+<text x="435.0" y="548" class="node-title" text-anchor="middle" fill="#0D652D">CustomizeBottomSheet</text>
+<text x="435.0" y="561" class="node-sub" text-anchor="middle">&lt;&lt;component&gt;&gt;
+Styling Modal Dialog</text>
+<text x="330" y="573" class="node-detail">6 Customization Categories</text>
+<text x="330" y="584" class="node-detail">ChipGroup selection listeners</text>
+<text x="330" y="595" class="node-detail">Passes CustomOptions to Result</text>
+</g>
+<g id="cmp_custom_opts" filter="url(#shadow)">
+<rect x="570" y="530" width="210" height="90" rx="5" fill="#E6F4EA" stroke="#1E8E3E" stroke-width="1.5" />
+<text x="675.0" y="548" class="node-title" text-anchor="middle" fill="#0D652D">CustomOptions</text>
+<text x="675.0" y="561" class="node-sub" text-anchor="middle">&lt;&lt;component&gt;&gt;
+Value Object Entity</text>
+<text x="580" y="573" class="node-detail">Wall, furniture, curtains</text>
+<text x="580" y="584" class="node-detail">Lighting, carpet, decorations</text>
+<text x="580" y="595" class="node-detail">Plants &amp; paintings sub-options</text>
+</g>
+<g id="cmp_version_mgr" filter="url(#shadow)">
+<rect x="320" y="650" width="230" height="90" rx="5" fill="#E6F4EA" stroke="#1E8E3E" stroke-width="1.5" />
+<text x="435.0" y="668" class="node-title" text-anchor="middle" fill="#0D652D">DesignVersionManager</text>
+<text x="435.0" y="681" class="node-sub" text-anchor="middle">&lt;&lt;component&gt;&gt;
+Session Version Stack</text>
+<text x="330" y="693" class="node-detail">In-memory version pointer</text>
+<text x="330" y="704" class="node-detail">undo(), redo(), addVersion()</text>
+<text x="330" y="715" class="node-detail">Session scope only (OI-32)</text>
+</g>
+<g id="cmp_model" filter="url(#shadow)">
+<rect x="850" y="530" width="230" height="90" rx="5" fill="#F3E8FD" stroke="#9334E6" stroke-width="1.5" />
+<text x="965.0" y="548" class="node-title" text-anchor="middle" fill="#681DA8">Design Entity</text>
+<text x="965.0" y="561" class="node-sub" text-anchor="middle">&lt;&lt;component&gt;&gt;
+Firestore Data Model</text>
+<text x="860" y="573" class="node-detail">POJO entity class</text>
+<text x="860" y="584" class="node-detail">10 confirmed fields</text>
+<text x="860" y="595" class="node-detail">users/{uid}/designs document</text>
+</g>
+<g id="cmp_repo" filter="url(#shadow)">
+<rect x="1110" y="530" width="230" height="90" rx="5" fill="#F3E8FD" stroke="#9334E6" stroke-width="1.5" />
+<text x="1225.0" y="548" class="node-title" text-anchor="middle" fill="#681DA8">DesignRepository</text>
+<text x="1225.0" y="561" class="node-sub" text-anchor="middle">&lt;&lt;component&gt;&gt;
+Cloud Firestore DAO</text>
+<text x="1120" y="573" class="node-detail">saveDesign(), getDesigns()</text>
+<text x="1120" y="584" class="node-detail">toggleFavorite(), deleteDesign()</text>
+<text x="1120" y="595" class="node-detail">users/{uid}/designs collection</text>
+</g>
+<g id="cmp_store" filter="url(#shadow)">
+<rect x="850" y="650" width="230" height="90" rx="5" fill="#F3E8FD" stroke="#9334E6" stroke-width="1.5" />
+<text x="965.0" y="668" class="node-title" text-anchor="middle" fill="#681DA8">LocalImageStore</text>
+<text x="965.0" y="681" class="node-sub" text-anchor="middle">PLANNED BASELINE (OI-03)</text>
+<text x="860" y="693" class="node-detail">Internal app disk I/O (Option A)</text>
+<text x="860" y="704" class="node-detail">exportToGallery() via MediaStore</text>
+<text x="860" y="715" class="node-detail">No cross-device sync (OI-26)</text>
+</g>
+<g id="cmp_share" filter="url(#shadow)">
+<rect x="1110" y="650" width="230" height="90" rx="5" fill="#F3E8FD" stroke="#9334E6" stroke-width="1.5" />
+<text x="1225.0" y="668" class="node-title" text-anchor="middle" fill="#681DA8">ShareHelper</text>
+<text x="1225.0" y="681" class="node-sub" text-anchor="middle">&lt;&lt;component&gt;&gt;
+FileProvider Sharing</text>
+<text x="1120" y="693" class="node-detail">FileProvider content URI</text>
+<text x="1120" y="704" class="node-detail">ACTION_SEND Intent builder</text>
+<text x="1120" y="715" class="node-detail">Temporary grantUriPermission</text>
+</g>
+<g id="cmp_adapter" filter="url(#shadow)">
+<rect x="1370" y="650" width="220" height="90" rx="5" fill="#F3E8FD" stroke="#9334E6" stroke-width="1.5" />
+<text x="1480.0" y="668" class="node-title" text-anchor="middle" fill="#681DA8">DesignAdapter &amp; UI</text>
+<text x="1480.0" y="681" class="node-sub" text-anchor="middle">&lt;&lt;component&gt;&gt;
+History &amp; Favorites Views</text>
+<text x="1380" y="693" class="node-detail">RecyclerView.Adapter</text>
+<text x="1380" y="704" class="node-detail">HistoryFragment, FavoritesFragment</text>
+<text x="1380" y="715" class="node-detail">DesignDetailActivity</text>
+</g>
+<g id="cmp_ext_firebase" filter="url(#shadow)">
+<rect x="60" y="940" width="340" height="90" rx="5" fill="#FEF7E0" stroke="#F9AB00" stroke-width="1.5" />
+<text x="230.0" y="958" class="node-title" text-anchor="middle" fill="#B06000">Firebase Cloud Infrastructure</text>
+<text x="230.0" y="971" class="node-sub" text-anchor="middle">&lt;&lt;external system&gt;&gt;
+Google Cloud Platform</text>
+<text x="70" y="983" class="node-detail">Firebase Authentication Service</text>
+<text x="70" y="994" class="node-detail">Cloud Firestore NoSQL Database</text>
+<text x="70" y="1005" class="node-detail">Proposed Firebase Storage (OI-03)</text>
+</g>
+<g id="cmp_ext_ai" filter="url(#shadow)">
+<rect x="500" y="940" width="360" height="90" rx="5" fill="#FCE8E6" stroke="#D93025" stroke-width="1.5" />
+<text x="680.0" y="958" class="node-title" text-anchor="middle" fill="#A50E0E">AI Generative Service Cloud</text>
+<text x="680.0" y="971" class="node-sub" text-anchor="middle">&lt;&lt;external system&gt;&gt;
+Image-to-Image Provider (TBD - OI-01)</text>
+<text x="510" y="983" class="node-detail">Provider TBD (Fal, Replicate, Stability)</text>
+<text x="510" y="994" class="node-detail">REST Multipart/form-data endpoint</text>
+<text x="510" y="1005" class="node-detail">Takes downscaled original + prompt</text>
+</g>
+<g id="cmp_ext_android" filter="url(#shadow)">
+<rect x="960" y="940" width="380" height="90" rx="5" fill="#E8EAED" stroke="#5F6368" stroke-width="1.5" />
+<text x="1150.0" y="958" class="node-title" text-anchor="middle" fill="#202124">Android Operating System Services</text>
+<text x="1150.0" y="971" class="node-sub" text-anchor="middle">&lt;&lt;external system&gt;&gt;
+Android Framework Platform</text>
+<text x="970" y="983" class="node-detail">MediaStore Image Provider (DCIM)</text>
+<text x="970" y="994" class="node-detail">FileProvider Content Infrastructure</text>
+<text x="970" y="1005" class="node-detail">Camera &amp; MediaPicker Intents</text>
+</g>
+<g filter="url(#shadow)">
+  <path d="M 1350 480 L 1598 480 L 1610 492 L 1610 565 L 1350 565 Z" fill="#FFF9C4" stroke="#FBC02D" stroke-width="1"/>
+  <path d="M 1598 480 L 1598 492 L 1610 492 Z" fill="#FFF176" stroke="#FBC02D" stroke-width="1"/>
+  <text x="1358" y="496" class="note-text" font-weight="bold">NOTE:</text>
+  <text x="1358" y="508" class="note-text">INTENT EXTRAS CONTRACT: Part 2 passes 6 </text>
+  <text x="1358" y="519" class="note-text">shared keys to Part 3: </text>
+  <text x="1358" y="530" class="note-text">EXTRA_ORIGINAL_PATH, EXTRA_GENERATED_PATH, </text>
+  <text x="1358" y="541" class="note-text">EXTRA_ROOM_TYPE, EXTRA_STYLE, </text>
+  <text x="1358" y="552" class="note-text">EXTRA_COLORS, EXTRA_PROMPT. </text>
+</g>
+<g filter="url(#shadow)">
+  <rect x="1330" y="1005" width="280" height="140" rx="4" fill="#FFFFFF" stroke="#DADCE0" stroke-width="1.2"/>
+  <text x="1340" y="1020" class="legend-title">DIAGRAM LEGEND (v1.1)</text>
+  <rect x="1340" y="1030" width="260" height="16" rx="3" fill="#E8F0FE" stroke="#1A73E8" stroke-width="1.2" />
+  <text x="1470.0" y="1041" class="legend-text" text-anchor="middle" fill="#174EA6">Part 1: Auth &amp; Navigation Components</text>
+  <rect x="1340" y="1050" width="260" height="16" rx="3" fill="#E6F4EA" stroke="#1E8E3E" stroke-width="1.2" />
+  <text x="1470.0" y="1061" class="legend-text" text-anchor="middle" fill="#0D652D">Part 2: Ingestion &amp; AI Generation</text>
+  <rect x="1340" y="1070" width="260" height="16" rx="3" fill="#E6F4EA" stroke="#1E8E3E" stroke-width="1.2" />
+  <text x="1470.0" y="1081" class="legend-text" text-anchor="middle" fill="#0D652D">Part 3: Result &amp; Customization</text>
+  <rect x="1340" y="1090" width="260" height="16" rx="3" fill="#F3E8FD" stroke="#9334E6" stroke-width="1.2" />
+  <text x="1470.0" y="1101" class="legend-text" text-anchor="middle" fill="#681DA8">Part 4: Data, Storage &amp; Export</text>
+  <rect x="1340" y="1110" width="260" height="16" rx="3" fill="#FEF7E0" stroke="#F9AB00" stroke-width="1.2" />
+  <text x="1470.0" y="1121" class="legend-text" text-anchor="middle" fill="#B06000">External Cloud Infrastructure</text>
+  <rect x="1340" y="1130" width="260" height="16" rx="3" fill="#FCE8E6" stroke="#D93025" stroke-width="1.2" />
+  <text x="1470.0" y="1141" class="legend-text" text-anchor="middle" fill="#A50E0E">External AI Service (TBD)</text>
+</g>
+</svg>

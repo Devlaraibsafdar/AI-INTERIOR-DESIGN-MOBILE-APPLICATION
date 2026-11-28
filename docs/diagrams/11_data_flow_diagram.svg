@@ -1,0 +1,241 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1650" height="1150" viewBox="0 0 1650 1150">
+<defs>
+
+  <filter id="shadow" x="-3%" y="-3%" width="106%" height="106%" filterUnits="userSpaceOnUse">
+    <feGaussianBlur in="SourceAlpha" stdDeviation="2"/>
+    <feOffset dx="1" dy="2" result="offsetblur"/>
+    <feComponentTransfer><feFuncA type="linear" slope="0.12"/></feComponentTransfer>
+    <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <marker id="arrow-classic" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#5f6368"/>
+  </marker>
+  <marker id="arrow-dashed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#F57F17"/>
+  </marker>
+  <marker id="arrow-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#1A73E8"/>
+  </marker>
+  <marker id="arrow-green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#1E8E3E"/>
+  </marker>
+
+</defs>
+<style>
+
+  text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+  .title { font-size: 16px; font-weight: bold; fill: #202124; }
+  .subtitle { font-size: 11px; fill: #5F6368; }
+  .container-title { font-size: 12px; font-weight: bold; }
+  .node-title { font-size: 11px; font-weight: bold; }
+  .node-sub { font-size: 9.5px; fill: #5F6368; }
+  .node-detail { font-size: 8.5px; fill: #3C4043; }
+  .edge-label { font-size: 9.5px; fill: #3C4043; background: #FFF; font-weight: 500; }
+  .note-text { font-size: 9px; fill: #8A4B00; }
+  .legend-title { font-size: 10px; font-weight: bold; fill: #3C4043; }
+  .legend-text { font-size: 9px; }
+
+</style>
+<rect width="1650" height="1150" fill="#FAFBFC"/>
+<rect x="40" y="20" width="1570" height="52" rx="6" fill="#FFFFFF" stroke="#DADCE0" stroke-width="1.5" filter="url(#shadow)"/>
+<text x="58" y="43" class="title">AI INTERIOR DESIGN – DATA FLOW DIAGRAM (DFD LEVEL 0 &amp; LEVEL 1) (v1.1)</text>
+<text x="58" y="60" class="subtitle">Context Diagram (System Boundary) &amp; Detailed Level 1 Functional Data Transformations | Reference: Approved SRS v1.2 &amp; SDS v1.0 | Shifa Tameer-e-Millat University (Sir Shaban)</text>
+<g id="c_dfd0">
+  <rect x="40" y="90" width="1570" height="310" rx="6" fill="#FAFAFA" stroke="#BDC1C6" stroke-width="1.5" />
+  <path d="M 40 116 L 1610 116" stroke="#BDC1C6" stroke-width="1.2"/>
+  <text x="52" y="108" class="container-title" fill="#3C4043">DFD LEVEL 0: SYSTEM CONTEXT DIAGRAM</text>
+</g>
+<g id="c_dfd1">
+  <rect x="40" y="430" width="1570" height="670" rx="6" fill="#FAFAFA" stroke="#BDC1C6" stroke-width="1.5" />
+  <path d="M 40 456 L 1610 456" stroke="#BDC1C6" stroke-width="1.2"/>
+  <text x="52" y="448" class="container-title" fill="#3C4043">DFD LEVEL 1: DETAILED FUNCTIONAL PROCESSES &amp; DATA STORES</text>
+</g>
+<path d="M 240 210 L 640 210 " fill="none" stroke="#5F6368" stroke-width="1.5"  marker-end="url(#arrow-classic)"/>
+<rect x="331.2" y="194.0" width="225.60000000000002" height="15" fill="#FFFFFF" rx="3" stroke="#DADCE0" stroke-width="0.8"/>
+<text x="440.0" y="205.0" class="edge-label" text-anchor="middle">Photo, Preferences, Customizations</text>
+<path d="M 640 250 L 240 250 " fill="none" stroke="#5F6368" stroke-width="1.5"  marker-end="url(#arrow-classic)"/>
+<rect x="318.4" y="234.0" width="251.20000000000002" height="15" fill="#FFFFFF" rx="3" stroke="#DADCE0" stroke-width="0.8"/>
+<text x="440.0" y="245.0" class="edge-label" text-anchor="middle">Redesigned Images, Comparison, History</text>
+<path d="M 1010 180 L 1250 150 " fill="none" stroke="#F9AB00" stroke-width="1.5"  marker-end="url(#arrow-classic)"/>
+<rect x="1050.0" y="149.0" width="168.0" height="15" fill="#FFFFFF" rx="3" stroke="#DADCE0" stroke-width="0.8"/>
+<text x="1130.0" y="160.0" class="edge-label" text-anchor="middle">Credentials / Auth Tokens</text>
+<path d="M 1010 230 L 1250 230 " fill="none" stroke="#D93025" stroke-width="1.5"  marker-end="url(#arrow-classic)"/>
+<rect x="1024.4" y="214.0" width="219.20000000000002" height="15" fill="#FFFFFF" rx="3" stroke="#DADCE0" stroke-width="0.8"/>
+<text x="1130.0" y="225.0" class="edge-label" text-anchor="middle">Original Photo (~1024px) + Prompt</text>
+<path d="M 1010 280 L 1250 310 " fill="none" stroke="#F9AB00" stroke-width="1.5"  marker-end="url(#arrow-classic)"/>
+<rect x="1011.6" y="279.0" width="244.8" height="15" fill="#FFFFFF" rx="3" stroke="#DADCE0" stroke-width="0.8"/>
+<text x="1130.0" y="290.0" class="edge-label" text-anchor="middle">Design Metadata (users/{uid}/designs)</text>
+<path d="M 160 800 L 215 555 " fill="none" stroke="#5F6368" stroke-width="1.5"  marker-end="url(#arrow-classic)"/>
+<rect x="152.3" y="661.5" width="78.4" height="15" fill="#FFFFFF" rx="3" stroke="#DADCE0" stroke-width="0.8"/>
+<text x="187.5" y="672.5" class="edge-label" text-anchor="middle">Credentials</text>
+<path d="M 215 555 L 215 950 " fill="none" stroke="#F9AB00" stroke-width="1.5"  marker-end="url(#arrow-classic)"/>
+<rect x="151.0" y="736.5" width="136.0" height="15" fill="#FFFFFF" rx="3" stroke="#DADCE0" stroke-width="0.8"/>
+<text x="215.0" y="747.5" class="edge-label" text-anchor="middle">Auth Request / Token</text>
+<path d="M 160 800 L 215 705 " fill="none" stroke="#5F6368" stroke-width="1.5"  marker-end="url(#arrow-classic)"/>
+<rect x="158.7" y="736.5" width="65.6" height="15" fill="#FFFFFF" rx="3" stroke="#DADCE0" stroke-width="0.8"/>
+<text x="187.5" y="747.5" class="edge-label" text-anchor="middle">Raw Image</text>
+<path d="M 350 660 L 480 660 " fill="none" stroke="#5F6368" stroke-width="1.5"  marker-end="url(#arrow-classic)"/>
+<rect x="335.0" y="644.0" width="168.0" height="15" fill="#FFFFFF" rx="3" stroke="#DADCE0" stroke-width="0.8"/>
+<text x="415.0" y="655.0" class="edge-label" text-anchor="middle">Scaled Original (~1024px)</text>
+<path d="M 215 705 L 480 835 " fill="none" stroke="#9334E6" stroke-width="1.5"  marker-end="url(#arrow-classic)"/>
+<rect x="289.9" y="754.0" width="123.2" height="15" fill="#FFFFFF" rx="3" stroke="#DADCE0" stroke-width="0.8"/>
+<text x="347.5" y="765.0" class="edge-label" text-anchor="middle">Save Original File</text>
+<path d="M 635 705 L 635 950 " fill="none" stroke="#D93025" stroke-width="1.5"  marker-end="url(#arrow-classic)"/>
+<rect x="519.8" y="811.5" width="238.4" height="15" fill="#FFFFFF" rx="3" stroke="#DADCE0" stroke-width="0.8"/>
+<text x="635.0" y="822.5" class="edge-label" text-anchor="middle">Multipart Upload (Original + Prompt)</text>
+<path d="M 665 950 L 665 705 " fill="none" stroke="#1E8E3E" stroke-width="1.5"  marker-end="url(#arrow-green)"/>
+<rect x="585.0" y="811.5" width="168.0" height="15" fill="#FFFFFF" rx="3" stroke="#DADCE0" stroke-width="0.8"/>
+<text x="665.0" y="822.5" class="edge-label" text-anchor="middle">Generated Redesign Stream</text>
+<path d="M 635 705 L 635 800 " fill="none" stroke="#9334E6" stroke-width="1.5"  marker-end="url(#arrow-classic)"/>
+<rect x="580.6" y="736.5" width="116.80000000000001" height="15" fill="#FFFFFF" rx="3" stroke="#DADCE0" stroke-width="0.8"/>
+<text x="635.0" y="747.5" class="edge-label" text-anchor="middle">Cache Temp Bitmap</text>
+<path d="M 790 660 L 920 660 " fill="none" stroke="#5F6368" stroke-width="1.5"  marker-end="url(#arrow-classic)"/>
+<rect x="791.0" y="644.0" width="136.0" height="15" fill="#FFFFFF" rx="3" stroke="#DADCE0" stroke-width="0.8"/>
+<text x="855.0" y="655.0" class="edge-label" text-anchor="middle">Initial Version Data</text>
+<path d="M 920 640 L 790 640 " fill="none" stroke="#D93025" stroke-width="1.5"  marker-end="url(#arrow-classic)"/>
+<rect x="711.0" y="624.0" width="296.0" height="15" fill="#FFFFFF" rx="3" stroke="#DADCE0" stroke-width="0.8"/>
+<text x="855.0" y="635.0" class="edge-label" text-anchor="middle">Customization (ORIGINAL photo + Delta prompt)</text>
+<path d="M 1240 660 L 1310 660 " fill="none" stroke="#5F6368" stroke-width="1.5"  marker-end="url(#arrow-classic)"/>
+<rect x="1204.6" y="644.0" width="148.8" height="15" fill="#FFFFFF" rx="3" stroke="#DADCE0" stroke-width="0.8"/>
+<text x="1275.0" y="655.0" class="edge-label" text-anchor="middle">Final Selected Version</text>
+<path d="M 1310 670 L 790 835 " fill="none" stroke="#9334E6" stroke-width="1.5"  marker-end="url(#arrow-classic)"/>
+<rect x="989.2" y="736.5" width="129.60000000000002" height="15" fill="#FFFFFF" rx="3" stroke="#DADCE0" stroke-width="0.8"/>
+<text x="1050.0" y="747.5" class="edge-label" text-anchor="middle">Persist Final Image</text>
+<path d="M 1450 705 L 1080 800 " fill="none" stroke="#F9AB00" stroke-width="1.5"  marker-end="url(#arrow-classic)"/>
+<rect x="1191.4" y="736.5" width="155.20000000000002" height="15" fill="#FFFFFF" rx="3" stroke="#DADCE0" stroke-width="0.8"/>
+<text x="1265.0" y="747.5" class="edge-label" text-anchor="middle">Write Metadata Document</text>
+<path d="M 1450 705 L 1450 800 " fill="none" stroke="#5F6368" stroke-width="1.5"  marker-end="url(#arrow-classic)"/>
+<rect x="1379.6" y="736.5" width="148.8" height="15" fill="#FFFFFF" rx="3" stroke="#DADCE0" stroke-width="0.8"/>
+<text x="1450.0" y="747.5" class="edge-label" text-anchor="middle">Export to DCIM Gallery</text>
+<path d="M 920 835 L 240 835 " fill="none" stroke="#F9AB00" stroke-width="1.5"  marker-end="url(#arrow-classic)"/>
+<rect x="493.6" y="819.0" width="180.8" height="15" fill="#FFFFFF" rx="3" stroke="#DADCE0" stroke-width="0.8"/>
+<text x="580.0" y="830.0" class="edge-label" text-anchor="middle">Display History / Favorites</text>
+<g id="dfd0_user" filter="url(#shadow)">
+<rect x="80" y="190" width="160" height="80" rx="5" fill="#E8EAED" stroke="#5F6368" stroke-width="1.5" />
+<text x="160.0" y="208" class="node-title" text-anchor="middle" fill="#202124">User</text>
+<text x="160.0" y="221" class="node-sub" text-anchor="middle">External Entity</text>
+</g>
+<g id="dfd0_sys" filter="url(#shadow)">
+<ellipse cx="825.0" cy="230.0" rx="185.0" ry="80.0" fill="#E6F4EA" stroke="#1E8E3E" stroke-width="1.5" />
+<text x="825.0" y="168" class="node-title" text-anchor="middle" fill="#0D652D">0.0
+AI Interior Design Mobile System</text>
+<text x="825.0" y="181" class="node-sub" text-anchor="middle">Central Application Process Boundary</text>
+<text x="650" y="193" class="node-detail">Transforms user room photos into AI redesigns</text>
+<text x="650" y="204" class="node-detail">Manages session versions, persistence &amp; export</text>
+</g>
+<g id="dfd0_fb_auth" filter="url(#shadow)">
+<rect x="1250" y="120" width="240" height="60" rx="5" fill="#FEF7E0" stroke="#F9AB00" stroke-width="1.5" />
+<text x="1370.0" y="138" class="node-title" text-anchor="middle" fill="#B06000">Firebase Authentication</text>
+<text x="1370.0" y="151" class="node-sub" text-anchor="middle">External Entity</text>
+</g>
+<g id="dfd0_ai" filter="url(#shadow)">
+<rect x="1250" y="200" width="240" height="60" rx="5" fill="#FCE8E6" stroke="#D93025" stroke-width="1.5" />
+<text x="1370.0" y="218" class="node-title" text-anchor="middle" fill="#A50E0E">AI Generative Engine (TBD)</text>
+<text x="1370.0" y="231" class="node-sub" text-anchor="middle">External Entity</text>
+</g>
+<g id="dfd0_firestore" filter="url(#shadow)">
+<path d="M 1250 292 L 1250 328 A 120.0 12 0 0 0 1490 328 L 1490 292 Z" fill="#FEF7E0" stroke="#F9AB00" stroke-width="1.5" />
+<ellipse cx="1370.0" cy="292" rx="120.0" ry="12" fill="#FEF7E0" stroke="#F9AB00" stroke-width="1.5"/>
+<ellipse cx="1370.0" cy="328" rx="120.0" ry="12" fill="none" stroke="#F9AB00" stroke-width="1.2"/>
+<text x="1370.0" y="298" class="node-title" text-anchor="middle" fill="#B06000">Cloud Firestore Database</text>
+<text x="1370.0" y="311" class="node-sub" text-anchor="middle">External Data Store Entity</text>
+</g>
+<g id="p1" filter="url(#shadow)">
+<ellipse cx="215.0" cy="517.5" rx="135.0" ry="37.5" fill="#E8F0FE" stroke="#1A73E8" stroke-width="1.5" />
+<text x="215.0" y="498" class="node-title" text-anchor="middle" fill="#174EA6">1.0: Authenticate User &amp; Manage Session</text>
+<text x="215.0" y="511" class="node-sub" text-anchor="middle">Process (AuthManager)</text>
+<text x="90" y="523" class="node-detail">Validates login/signup; returns UID</text>
+</g>
+<g id="p2" filter="url(#shadow)">
+<ellipse cx="215.0" cy="662.5" rx="135.0" ry="42.5" fill="#E6F4EA" stroke="#1E8E3E" stroke-width="1.5" />
+<text x="215.0" y="638" class="node-title" text-anchor="middle" fill="#0D652D">2.0: Ingest &amp; Pre-process Room Photo</text>
+<text x="215.0" y="651" class="node-sub" text-anchor="middle">Process (ImagePickerHelper)</text>
+<text x="90" y="663" class="node-detail">Downscale to ~1024px longest side</text>
+<text x="90" y="674" class="node-detail">Corrects EXIF orientation</text>
+</g>
+<g id="p3" filter="url(#shadow)">
+<ellipse cx="635.0" cy="662.5" rx="155.0" ry="42.5" fill="#E6F4EA" stroke="#1E8E3E" stroke-width="1.5" />
+<text x="635.0" y="638" class="node-title" text-anchor="middle" fill="#0D652D">3.0: Synthesize Prompt &amp; Generate Redesign</text>
+<text x="635.0" y="651" class="node-sub" text-anchor="middle">Process (PromptBuilder &amp; AiClient)</text>
+<text x="490" y="663" class="node-detail">PromptBuilder.build() synthesizes prompt</text>
+<text x="490" y="674" class="node-detail">HTTP multipart POST to AI service</text>
+</g>
+<g id="p4" filter="url(#shadow)">
+<ellipse cx="1080.0" cy="662.5" rx="160.0" ry="42.5" fill="#E6F4EA" stroke="#1E8E3E" stroke-width="1.5" />
+<text x="1080.0" y="638" class="node-title" text-anchor="middle" fill="#0D652D">4.0: Manage Session Versions &amp; Customization</text>
+<text x="1080.0" y="651" class="node-sub" text-anchor="middle">Process (DesignVersionManager)</text>
+<text x="930" y="663" class="node-detail">Maintains in-memory stack (undo/redo)</text>
+<text x="930" y="674" class="node-detail">INVARIANT: Re-submits ORIGINAL photo (FR-CUS-006, 007)</text>
+</g>
+<g id="p5" filter="url(#shadow)">
+<ellipse cx="1450.0" cy="662.5" rx="140.0" ry="42.5" fill="#F3E8FD" stroke="#9334E6" stroke-width="1.5" />
+<text x="1450.0" y="638" class="node-title" text-anchor="middle" fill="#681DA8">5.0: Persist &amp; Export Designs</text>
+<text x="1450.0" y="651" class="node-sub" text-anchor="middle">Process (DesignRepository &amp; Store)</text>
+<text x="1320" y="663" class="node-detail">Writes Firestore document</text>
+<text x="1320" y="674" class="node-detail">Saves local bitmap &amp; exports MediaStore</text>
+</g>
+<g id="ds1" filter="url(#shadow)">
+<path d="M 480 812 L 480 858 A 155.0 12 0 0 0 790 858 L 790 812 Z" fill="#F3E8FD" stroke="#9334E6" stroke-width="1.5" />
+<ellipse cx="635.0" cy="812" rx="155.0" ry="12" fill="#F3E8FD" stroke="#9334E6" stroke-width="1.5"/>
+<ellipse cx="635.0" cy="858" rx="155.0" ry="12" fill="none" stroke="#9334E6" stroke-width="1.2"/>
+<text x="635.0" y="818" class="node-title" text-anchor="middle" fill="#681DA8">D1: Local Sandboxed Storage</text>
+<text x="635.0" y="831" class="node-sub" text-anchor="middle">Option A (Planned Baseline - OI-03)</text>
+<text x="490" y="843" class="node-detail">original_&lt;id&gt;.jpg, generated_&lt;id&gt;.jpg</text>
+<text x="490" y="854" class="node-detail">No cross-device sync (OI-26)</text>
+</g>
+<g id="ds2" filter="url(#shadow)">
+<path d="M 920 812 L 920 858 A 160.0 12 0 0 0 1240 858 L 1240 812 Z" fill="#FEF7E0" stroke="#F9AB00" stroke-width="1.5" />
+<ellipse cx="1080.0" cy="812" rx="160.0" ry="12" fill="#FEF7E0" stroke="#F9AB00" stroke-width="1.5"/>
+<ellipse cx="1080.0" cy="858" rx="160.0" ry="12" fill="none" stroke="#F9AB00" stroke-width="1.2"/>
+<text x="1080.0" y="818" class="node-title" text-anchor="middle" fill="#B06000">D2: Cloud Firestore</text>
+<text x="1080.0" y="831" class="node-sub" text-anchor="middle">users/{uid}/designs/{id} (NoSQL)</text>
+<text x="930" y="843" class="node-detail">Design POJO metadata, isFavorite, timestamps</text>
+</g>
+<g id="ds3" filter="url(#shadow)">
+<path d="M 1310 812 L 1310 858 A 140.0 12 0 0 0 1590 858 L 1590 812 Z" fill="#E8EAED" stroke="#5F6368" stroke-width="1.5" />
+<ellipse cx="1450.0" cy="812" rx="140.0" ry="12" fill="#E8EAED" stroke="#5F6368" stroke-width="1.5"/>
+<ellipse cx="1450.0" cy="858" rx="140.0" ry="12" fill="none" stroke="#5F6368" stroke-width="1.2"/>
+<text x="1450.0" y="818" class="node-title" text-anchor="middle" fill="#202124">D3: Android MediaStore</text>
+<text x="1450.0" y="831" class="node-sub" text-anchor="middle">DCIM / AI_Interior_Design</text>
+<text x="1320" y="843" class="node-detail">Public device gallery images</text>
+</g>
+<g id="ent_user_l1" filter="url(#shadow)">
+<rect x="80" y="800" width="160" height="70" rx="5" fill="#E8EAED" stroke="#5F6368" stroke-width="1.5" />
+<text x="160.0" y="818" class="node-title" text-anchor="middle" fill="#202124">User</text>
+<text x="160.0" y="831" class="node-sub" text-anchor="middle">Human Entity</text>
+</g>
+<g id="ent_ai_l1" filter="url(#shadow)">
+<rect x="480" y="950" width="310" height="65" rx="5" fill="#FCE8E6" stroke="#D93025" stroke-width="1.5" />
+<text x="635.0" y="968" class="node-title" text-anchor="middle" fill="#A50E0E">AI Service (TBD)</text>
+<text x="635.0" y="981" class="node-sub" text-anchor="middle">External AI API</text>
+</g>
+<g id="ent_auth_l1" filter="url(#shadow)">
+<rect x="80" y="950" width="270" height="65" rx="5" fill="#FEF7E0" stroke="#F9AB00" stroke-width="1.5" />
+<text x="215.0" y="968" class="node-title" text-anchor="middle" fill="#B06000">Firebase Auth</text>
+<text x="215.0" y="981" class="node-sub" text-anchor="middle">External Cloud Service</text>
+</g>
+<g filter="url(#shadow)">
+  <path d="M 40 1110 L 1598 1110 L 1610 1122 L 1610 1140 L 40 1140 Z" fill="#FFF9C4" stroke="#FBC02D" stroke-width="1"/>
+  <path d="M 1598 1110 L 1598 1122 L 1610 1122 Z" fill="#FFF176" stroke="#FBC02D" stroke-width="1"/>
+  <text x="48" y="1126" class="note-text" font-weight="bold">DFD INVARIANT:</text>
+  <text x="48" y="1138" class="note-text">DFD TRANSFORMATION INVARIANT: Process 2.0 </text>
+  <text x="48" y="1149" class="note-text">normalizes raw images to ~1024px longest </text>
+  <text x="48" y="1160" class="note-text">side. Process 4.0 ensures customization </text>
+  <text x="48" y="1171" class="note-text">loops ALWAYS feed the stored original </text>
+  <text x="48" y="1182" class="note-text">photo from D1 back into Process 3.0 per </text>
+  <text x="48" y="1193" class="note-text">FR-CUS-006 and FR-CUS-007, preserving </text>
+  <text x="48" y="1204" class="note-text">visual fidelity. </text>
+</g>
+<g filter="url(#shadow)">
+  <rect x="1330" y="1005" width="280" height="100" rx="4" fill="#FFFFFF" stroke="#DADCE0" stroke-width="1.2"/>
+  <text x="1340" y="1020" class="legend-title">DIAGRAM LEGEND (v1.1)</text>
+  <rect x="1340" y="1030" width="260" height="16" rx="3" fill="#E6F4EA" stroke="#1E8E3E" stroke-width="1.2" />
+  <text x="1470.0" y="1041" class="legend-text" text-anchor="middle" fill="#0D652D">DFD Functional Process</text>
+  <rect x="1340" y="1050" width="260" height="16" rx="3" fill="#F3E8FD" stroke="#9334E6" stroke-width="1.2" />
+  <text x="1470.0" y="1061" class="legend-text" text-anchor="middle" fill="#681DA8">Data Store (D1 Local, D2 Cloud, D3 MediaStore)</text>
+  <rect x="1340" y="1070" width="260" height="16" rx="3" fill="#FEF7E0" stroke="#F9AB00" stroke-width="1.2" />
+  <text x="1470.0" y="1081" class="legend-text" text-anchor="middle" fill="#B06000">External System / Cloud Entity</text>
+  <rect x="1340" y="1090" width="260" height="16" rx="3" fill="#FCE8E6" stroke="#D93025" stroke-width="1.2" />
+  <text x="1470.0" y="1101" class="legend-text" text-anchor="middle" fill="#A50E0E">AI Generative Service</text>
+</g>
+</svg>

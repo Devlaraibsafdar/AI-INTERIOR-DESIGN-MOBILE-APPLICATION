@@ -1,0 +1,369 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1650" height="1150" viewBox="0 0 1650 1150">
+<defs>
+
+  <filter id="shadow" x="-3%" y="-3%" width="106%" height="106%" filterUnits="userSpaceOnUse">
+    <feGaussianBlur in="SourceAlpha" stdDeviation="2"/>
+    <feOffset dx="1" dy="2" result="offsetblur"/>
+    <feComponentTransfer><feFuncA type="linear" slope="0.12"/></feComponentTransfer>
+    <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <marker id="arrow-classic" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#5f6368"/>
+  </marker>
+  <marker id="arrow-dashed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#F57F17"/>
+  </marker>
+  <marker id="arrow-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#1A73E8"/>
+  </marker>
+  <marker id="arrow-green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#1E8E3E"/>
+  </marker>
+
+</defs>
+<style>
+
+  text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+  .title { font-size: 16px; font-weight: bold; fill: #202124; }
+  .subtitle { font-size: 11px; fill: #5F6368; }
+  .container-title { font-size: 12px; font-weight: bold; }
+  .node-title { font-size: 11px; font-weight: bold; }
+  .node-sub { font-size: 9.5px; fill: #5F6368; }
+  .node-detail { font-size: 8.5px; fill: #3C4043; }
+  .edge-label { font-size: 9.5px; fill: #3C4043; background: #FFF; font-weight: 500; }
+  .note-text { font-size: 9px; fill: #8A4B00; }
+  .legend-title { font-size: 10px; font-weight: bold; fill: #3C4043; }
+  .legend-text { font-size: 9px; }
+
+</style>
+<rect width="1650" height="1150" fill="#FAFBFC"/>
+<rect x="40" y="20" width="1570" height="52" rx="6" fill="#FFFFFF" stroke="#DADCE0" stroke-width="1.5" filter="url(#shadow)"/>
+<text x="58" y="43" class="title">AI INTERIOR DESIGN – SYSTEM ARCHITECTURE DIAGRAM (v1.1)</text>
+<text x="58" y="60" class="subtitle">Multi-Layered Android Architecture, Security Boundaries &amp; Remote Infrastructure | Reference: Approved SRS v1.2 &amp; SDS v1.0 | Shifa Tameer-e-Millat University (Sir Shaban)</text>
+<g id="c_device">
+  <rect x="40" y="90" width="1080" height="1000" rx="6" fill="#FAFAFA" stroke="#BDC1C6" stroke-width="1.5" />
+  <path d="M 40 116 L 1120 116" stroke="#BDC1C6" stroke-width="1.2"/>
+  <text x="52" y="108" class="container-title" fill="#3C4043">CLIENT RUNTIME ENVIRONMENT: ANDROID DEVICE (API 24+ / 26+ TBD - OI-04)</text>
+</g>
+<g id="c_ui">
+  <rect x="60" y="130" width="1040" height="240" rx="6" fill="#E8F0FE" stroke="#1A73E8" stroke-width="1.5" />
+  <path d="M 60 156 L 1100 156" stroke="#1A73E8" stroke-width="1.2"/>
+  <text x="72" y="148" class="container-title" fill="#174EA6">Presentation Layer (Java / Android XML Layouts)</text>
+</g>
+<g id="c_logic">
+  <rect x="60" y="390" width="1040" height="250" rx="6" fill="#E6F4EA" stroke="#1E8E3E" stroke-width="1.5" />
+  <path d="M 60 416 L 1100 416" stroke="#1E8E3E" stroke-width="1.2"/>
+  <text x="72" y="408" class="container-title" fill="#0D652D">Business Logic &amp; Service Layer</text>
+</g>
+<g id="c_data">
+  <rect x="60" y="660" width="1040" height="240" rx="6" fill="#F3E8FD" stroke="#9334E6" stroke-width="1.5" />
+  <path d="M 60 686 L 1100 686" stroke="#9334E6" stroke-width="1.2"/>
+  <text x="72" y="678" class="container-title" fill="#681DA8">Data Access &amp; Integration Layer</text>
+</g>
+<g id="c_os">
+  <rect x="60" y="920" width="1040" height="150" rx="6" fill="#FAFAFA" stroke="#BDC1C6" stroke-width="1.5" />
+  <path d="M 60 946 L 1100 946" stroke="#BDC1C6" stroke-width="1.2"/>
+  <text x="72" y="938" class="container-title" fill="#3C4043">Android OS Platform Services</text>
+</g>
+<g id="c_cloud">
+  <rect x="1160" y="90" width="450" height="1000" rx="6" fill="#FEF7E0" stroke="#F9AB00" stroke-width="1.5" />
+  <path d="M 1160 116 L 1610 116" stroke="#F9AB00" stroke-width="1.2"/>
+  <text x="1172" y="108" class="container-title" fill="#B06000">EXTERNAL INFRASTRUCTURE &amp; CLOUD SERVICES (TLS 1.3 / HTTPS)</text>
+</g>
+<path d="M 170 250 L 170 430 " fill="none" stroke="#5F6368" stroke-width="1.5"  marker-end="url(#arrow-classic)"/>
+<rect x="125.19999999999999" y="324.0" width="97.60000000000001" height="15" fill="#FFFFFF" rx="3" stroke="#DADCE0" stroke-width="0.8"/>
+<text x="170.0" y="335.0" class="edge-label" text-anchor="middle">login/register</text>
+<path d="M 570 250 L 370 430 " fill="none" stroke="#5F6368" stroke-width="1.5"  marker-end="url(#arrow-classic)"/>
+<rect x="425.2" y="324.0" width="97.60000000000001" height="15" fill="#FFFFFF" rx="3" stroke="#DADCE0" stroke-width="0.8"/>
+<text x="470.0" y="335.0" class="edge-label" text-anchor="middle">pick/downscale</text>
+<path d="M 570 250 L 570 430 " fill="none" stroke="#5F6368" stroke-width="1.5"  marker-end="url(#arrow-classic)"/>
+<rect x="534.8" y="324.0" width="78.4" height="15" fill="#FFFFFF" rx="3" stroke="#DADCE0" stroke-width="0.8"/>
+<text x="570.0" y="335.0" class="edge-label" text-anchor="middle">buildPrompt</text>
+<path d="M 770 250 L 770 430 " fill="none" stroke="#5F6368" stroke-width="1.5"  marker-end="url(#arrow-classic)"/>
+<rect x="741.2" y="324.0" width="65.6" height="15" fill="#FFFFFF" rx="3" stroke="#DADCE0" stroke-width="0.8"/>
+<text x="770.0" y="335.0" class="edge-label" text-anchor="middle">undo/redo</text>
+<path d="M 770 350 L 970 430 " fill="none" stroke="#5F6368" stroke-width="1.5"  marker-end="url(#arrow-classic)"/>
+<rect x="828.4" y="374.0" width="91.2" height="15" fill="#FFFFFF" rx="3" stroke="#DADCE0" stroke-width="0.8"/>
+<text x="870.0" y="385.0" class="edge-label" text-anchor="middle">customOptions</text>
+<path d="M 570 510 L 190 700 " fill="none" stroke="#5F6368" stroke-width="1.5"  marker-end="url(#arrow-classic)"/>
+<rect x="309.6" y="589.0" width="148.8" height="15" fill="#FFFFFF" rx="3" stroke="#DADCE0" stroke-width="0.8"/>
+<text x="380.0" y="600.0" class="edge-label" text-anchor="middle">dispatch(orig, prompt)</text>
+<path d="M 980 250 L 440 700 " fill="none" stroke="#5F6368" stroke-width="1.5"  marker-end="url(#arrow-classic)"/>
+<rect x="678.0" y="459.0" width="72.0" height="15" fill="#FFFFFF" rx="3" stroke="#DADCE0" stroke-width="0.8"/>
+<text x="710.0" y="470.0" class="edge-label" text-anchor="middle">save/query</text>
+<path d="M 770 250 L 440 700 " fill="none" stroke="#5F6368" stroke-width="1.5"  marker-end="url(#arrow-classic)"/>
+<rect x="566.6" y="459.0" width="84.80000000000001" height="15" fill="#FFFFFF" rx="3" stroke="#DADCE0" stroke-width="0.8"/>
+<text x="605.0" y="470.0" class="edge-label" text-anchor="middle">saveDesign()</text>
+<path d="M 770 250 L 690 700 " fill="none" stroke="#5F6368" stroke-width="1.5"  marker-end="url(#arrow-classic)"/>
+<rect x="698.0" y="459.0" width="72.0" height="15" fill="#FFFFFF" rx="3" stroke="#DADCE0" stroke-width="0.8"/>
+<text x="730.0" y="470.0" class="edge-label" text-anchor="middle">cache/load</text>
+<path d="M 770 250 L 960 700 " fill="none" stroke="#5F6368" stroke-width="1.5"  marker-end="url(#arrow-classic)"/>
+<rect x="826.6" y="459.0" width="84.80000000000001" height="15" fill="#FFFFFF" rx="3" stroke="#DADCE0" stroke-width="0.8"/>
+<text x="865.0" y="470.0" class="edge-label" text-anchor="middle">shareImage()</text>
+<path d="M 370 510 L 190 960 " fill="none" stroke="#5F6368" stroke-width="1.5"  marker-end="url(#arrow-classic)"/>
+<rect x="254.4" y="719.0" width="59.2" height="15" fill="#FFFFFF" rx="3" stroke="#DADCE0" stroke-width="0.8"/>
+<text x="280.0" y="730.0" class="edge-label" text-anchor="middle">dispatch</text>
+<path d="M 690 785 L 580 960 " fill="none" stroke="#5F6368" stroke-width="1.5"  marker-end="url(#arrow-classic)"/>
+<rect x="593.4" y="856.5" width="91.2" height="15" fill="#FFFFFF" rx="3" stroke="#DADCE0" stroke-width="0.8"/>
+<text x="635.0" y="867.5" class="edge-label" text-anchor="middle">copyToGallery</text>
+<path d="M 960 785 L 920 960 " fill="none" stroke="#5F6368" stroke-width="1.5"  marker-end="url(#arrow-classic)"/>
+<rect x="882.4" y="856.5" width="123.2" height="15" fill="#FFFFFF" rx="3" stroke="#DADCE0" stroke-width="0.8"/>
+<text x="940.0" y="867.5" class="edge-label" text-anchor="middle">grantUriPermission</text>
+<path d="M 260 470 L 1190 190 " fill="none" stroke="#F9AB00" stroke-width="1.5"  marker-end="url(#arrow-classic)"/>
+<rect x="664.2" y="314.0" width="129.60000000000002" height="15" fill="#FFFFFF" rx="3" stroke="#DADCE0" stroke-width="0.8"/>
+<text x="725.0" y="325.0" class="edge-label" text-anchor="middle">HTTPS / Auth Tokens</text>
+<path d="M 550 740 L 1190 335 " fill="none" stroke="#F9AB00" stroke-width="1.5"  marker-end="url(#arrow-classic)"/>
+<rect x="809.2" y="521.5" width="129.60000000000002" height="15" fill="#FFFFFF" rx="3" stroke="#DADCE0" stroke-width="0.8"/>
+<text x="870.0" y="532.5" class="edge-label" text-anchor="middle">Firestore SDK / TLS</text>
+<path d="M 300 740 L 1190 810 " fill="none" stroke="#D93025" stroke-width="1.5"  marker-end="url(#arrow-classic)"/>
+<rect x="668.2" y="759.0" width="161.60000000000002" height="15" fill="#FFFFFF" rx="3" stroke="#DADCE0" stroke-width="0.8"/>
+<text x="745.0" y="770.0" class="edge-label" text-anchor="middle">Multipart POST / TLS 1.3</text>
+<path d="M 300 740 L 1190 640 " fill="none" stroke="#F57F17" stroke-width="1.5" stroke-dasharray="4,4" marker-end="url(#arrow-dashed)"/>
+<rect x="655.4" y="674.0" width="187.20000000000002" height="15" fill="#FFFFFF" rx="3" stroke="#DADCE0" stroke-width="0.8"/>
+<text x="745.0" y="685.0" class="edge-label" text-anchor="middle">Optional Proxy Route (OI-33)</text>
+<path d="M 810 740 L 1190 490 " fill="none" stroke="#F57F17" stroke-width="1.5" stroke-dasharray="4,4" marker-end="url(#arrow-dashed)"/>
+<rect x="932.8" y="599.0" width="142.4" height="15" fill="#FFFFFF" rx="3" stroke="#DADCE0" stroke-width="0.8"/>
+<text x="1000.0" y="610.0" class="edge-label" text-anchor="middle">Binary Upload (OI-03)</text>
+<g id="ui_auth" filter="url(#shadow)">
+<rect x="80" y="170" width="180" height="80" rx="5" fill="#E8F0FE" stroke="#1A73E8" stroke-width="1.5" />
+<text x="170.0" y="188" class="node-title" text-anchor="middle" fill="#174EA6">Authentication UI</text>
+<text x="170.0" y="201" class="node-sub" text-anchor="middle">SplashActivity, LoginActivity,
+SignupActivity</text>
+<text x="90" y="213" class="node-detail">Firebase Auth state listener</text>
+<text x="90" y="224" class="node-detail">Session persistence check</text>
+</g>
+<g id="ui_home" filter="url(#shadow)">
+<rect x="280" y="170" width="180" height="80" rx="5" fill="#E8F0FE" stroke="#1A73E8" stroke-width="1.5" />
+<text x="370.0" y="188" class="node-title" text-anchor="middle" fill="#174EA6">Navigation &amp; Home UI</text>
+<text x="370.0" y="201" class="node-sub" text-anchor="middle">HomeActivity, ProfileFragment,
+BottomNavigationView</text>
+<text x="290" y="213" class="node-detail">4 Bottom Nav tabs</text>
+<text x="290" y="224" class="node-detail">Active tab fragment switcher</text>
+</g>
+<g id="ui_new" filter="url(#shadow)">
+<rect x="480" y="170" width="180" height="80" rx="5" fill="#E8F0FE" stroke="#1A73E8" stroke-width="1.5" />
+<text x="570.0" y="188" class="node-title" text-anchor="middle" fill="#174EA6">Design Ingestion UI</text>
+<text x="570.0" y="201" class="node-sub" text-anchor="middle">NewDesignActivity</text>
+<text x="490" y="213" class="node-detail">Photo capture &amp; picker</text>
+<text x="490" y="224" class="node-detail">Room/Style/Color selectors</text>
+</g>
+<g id="ui_res" filter="url(#shadow)">
+<rect x="680" y="170" width="180" height="80" rx="5" fill="#E8F0FE" stroke="#1A73E8" stroke-width="1.5" />
+<text x="770.0" y="188" class="node-title" text-anchor="middle" fill="#174EA6">Result &amp; Visualizer UI</text>
+<text x="770.0" y="201" class="node-sub" text-anchor="middle">ResultActivity,
+BeforeAfterView</text>
+<text x="690" y="213" class="node-detail">Interactive split comparison</text>
+<text x="690" y="224" class="node-detail">Session Undo/Redo controls</text>
+</g>
+<g id="ui_hist" filter="url(#shadow)">
+<rect x="880" y="170" width="200" height="80" rx="5" fill="#E8F0FE" stroke="#1A73E8" stroke-width="1.5" />
+<text x="980.0" y="188" class="node-title" text-anchor="middle" fill="#174EA6">History &amp; Favorites UI</text>
+<text x="980.0" y="201" class="node-sub" text-anchor="middle">HistoryFragment, FavoritesFragment,
+DesignDetailActivity, DesignAdapter</text>
+<text x="890" y="213" class="node-detail">RecyclerView card grids</text>
+<text x="890" y="224" class="node-detail">Detail view &amp; deletion dialog</text>
+</g>
+<g id="ui_custom" filter="url(#shadow)">
+<rect x="680" y="270" width="180" height="80" rx="5" fill="#E8F0FE" stroke="#1A73E8" stroke-width="1.5" />
+<text x="770.0" y="288" class="node-title" text-anchor="middle" fill="#174EA6">Customization Modal</text>
+<text x="770.0" y="301" class="node-sub" text-anchor="middle">CustomizeBottomSheet</text>
+<text x="690" y="313" class="node-detail">6 Customization categories</text>
+<text x="690" y="324" class="node-detail">Plants &amp; paintings sub-options</text>
+</g>
+<g id="logic_auth" filter="url(#shadow)">
+<rect x="80" y="430" width="180" height="80" rx="5" fill="#E6F4EA" stroke="#1E8E3E" stroke-width="1.5" />
+<text x="170.0" y="448" class="node-title" text-anchor="middle" fill="#0D652D">AuthManager</text>
+<text x="170.0" y="461" class="node-sub" text-anchor="middle">Session Controller</text>
+<text x="90" y="473" class="node-detail">loginUser(), registerUser()</text>
+<text x="90" y="484" class="node-detail">getCurrentUser(), logout()</text>
+</g>
+<g id="logic_img" filter="url(#shadow)">
+<rect x="280" y="430" width="180" height="80" rx="5" fill="#E6F4EA" stroke="#1E8E3E" stroke-width="1.5" />
+<text x="370.0" y="448" class="node-title" text-anchor="middle" fill="#0D652D">ImagePickerHelper</text>
+<text x="370.0" y="461" class="node-sub" text-anchor="middle">Image Ingestion Engine</text>
+<text x="290" y="473" class="node-detail">Gallery &amp; Camera dispatchers</text>
+<text x="290" y="484" class="node-detail">Downscale to ~1024px longest side</text>
+<text x="290" y="495" class="node-detail">EXIF rotation normalizer</text>
+</g>
+<g id="logic_prompt" filter="url(#shadow)">
+<rect x="480" y="430" width="180" height="80" rx="5" fill="#E6F4EA" stroke="#1E8E3E" stroke-width="1.5" />
+<text x="570.0" y="448" class="node-title" text-anchor="middle" fill="#0D652D">PromptBuilder</text>
+<text x="570.0" y="461" class="node-sub" text-anchor="middle">Generative Prompt Synthesizer</text>
+<text x="490" y="473" class="node-detail">build(room, style, colors, opts)</text>
+<text x="490" y="484" class="node-detail">FR-CUS-005 prompt synthesis</text>
+<text x="490" y="495" class="node-detail">Original-photo prompt baseline</text>
+</g>
+<g id="logic_ver" filter="url(#shadow)">
+<rect x="680" y="430" width="180" height="80" rx="5" fill="#E6F4EA" stroke="#1E8E3E" stroke-width="1.5" />
+<text x="770.0" y="448" class="node-title" text-anchor="middle" fill="#0D652D">DesignVersionManager</text>
+<text x="770.0" y="461" class="node-sub" text-anchor="middle">In-Memory Session Version Stack</text>
+<text x="690" y="473" class="node-detail">ArrayList&lt;DesignVersion&gt; stack</text>
+<text x="690" y="484" class="node-detail">undo(), redo(), addVersion()</text>
+<text x="690" y="495" class="node-detail">Session scope only (OI-32)</text>
+</g>
+<g id="logic_opt" filter="url(#shadow)">
+<rect x="880" y="430" width="200" height="80" rx="5" fill="#E6F4EA" stroke="#1E8E3E" stroke-width="1.5" />
+<text x="980.0" y="448" class="node-title" text-anchor="middle" fill="#0D652D">CustomOptions</text>
+<text x="980.0" y="461" class="node-sub" text-anchor="middle">Value Object Domain Model</text>
+<text x="890" y="473" class="node-detail">Wall, furniture, curtains</text>
+<text x="890" y="484" class="node-detail">Lighting, carpet, decorations</text>
+</g>
+<g id="data_client" filter="url(#shadow)">
+<rect x="80" y="700" width="220" height="85" rx="5" fill="#F3E8FD" stroke="#9334E6" stroke-width="1.5" />
+<text x="190.0" y="718" class="node-title" text-anchor="middle" fill="#681DA8">AiClient &amp; AiApiService</text>
+<text x="190.0" y="731" class="node-sub" text-anchor="middle">Network Generative Client</text>
+<text x="90" y="743" class="node-detail">Retrofit / OkHttp stack</text>
+<text x="90" y="754" class="node-detail">60s timeout &amp; retry handler</text>
+<text x="90" y="765" class="node-detail">Multipart/form-data upload</text>
+</g>
+<g id="data_config" filter="url(#shadow)">
+<rect x="80" y="805" width="220" height="75" rx="5" fill="#F3E8FD" stroke="#9334E6" stroke-width="1.5" />
+<text x="190.0" y="823" class="node-title" text-anchor="middle" fill="#681DA8">ApiConfig</text>
+<text x="190.0" y="836" class="node-sub" text-anchor="middle">Credential Manager</text>
+<text x="90" y="848" class="node-detail">Reads from local.properties</text>
+<text x="90" y="859" class="node-detail">Build-time Git secret hygiene</text>
+<text x="90" y="870" class="node-detail">Client key security (OI-33)</text>
+</g>
+<g id="data_repo" filter="url(#shadow)">
+<rect x="330" y="700" width="220" height="85" rx="5" fill="#F3E8FD" stroke="#9334E6" stroke-width="1.5" />
+<text x="440.0" y="718" class="node-title" text-anchor="middle" fill="#681DA8">DesignRepository</text>
+<text x="440.0" y="731" class="node-sub" text-anchor="middle">Firestore Metadata Repository</text>
+<text x="340" y="743" class="node-detail">saveDesign(), getDesigns()</text>
+<text x="340" y="754" class="node-detail">toggleFavorite(), deleteDesign()</text>
+<text x="340" y="765" class="node-detail">users/{uid}/designs collection</text>
+</g>
+<g id="data_model" filter="url(#shadow)">
+<rect x="330" y="805" width="220" height="75" rx="5" fill="#F3E8FD" stroke="#9334E6" stroke-width="1.5" />
+<text x="440.0" y="823" class="node-title" text-anchor="middle" fill="#681DA8">Design (Model Entity)</text>
+<text x="440.0" y="836" class="node-sub" text-anchor="middle">Firestore POJO Entity</text>
+<text x="340" y="848" class="node-detail">10 confirmed fields</text>
+<text x="340" y="859" class="node-detail">Single generatedImagePath</text>
+<text x="340" y="870" class="node-detail">Zero-argument constructor</text>
+</g>
+<g id="data_store" filter="url(#shadow)">
+<rect x="580" y="700" width="230" height="85" rx="5" fill="#F3E8FD" stroke="#9334E6" stroke-width="1.5" />
+<text x="695.0" y="718" class="node-title" text-anchor="middle" fill="#681DA8">LocalImageStore</text>
+<text x="695.0" y="731" class="node-sub" text-anchor="middle">PLANNED BASELINE (OI-03)</text>
+<text x="590" y="743" class="node-detail">context.getFilesDir()/'designs'</text>
+<text x="590" y="754" class="node-detail">Pending team approval (OI-03)</text>
+<text x="590" y="765" class="node-detail">No cross-device sync (OI-26)</text>
+</g>
+<g id="data_share" filter="url(#shadow)">
+<rect x="840" y="700" width="240" height="85" rx="5" fill="#F3E8FD" stroke="#9334E6" stroke-width="1.5" />
+<text x="960.0" y="718" class="node-title" text-anchor="middle" fill="#681DA8">ShareHelper</text>
+<text x="960.0" y="731" class="node-sub" text-anchor="middle">External Sharing Manager</text>
+<text x="850" y="743" class="node-detail">Android FileProvider</text>
+<text x="850" y="754" class="node-detail">ACTION_SEND Intent dispatcher</text>
+<text x="850" y="765" class="node-detail">Temporary URI read permissions</text>
+</g>
+<g id="os_camera" filter="url(#shadow)">
+<rect x="80" y="960" width="230" height="80" rx="5" fill="#E8EAED" stroke="#5F6368" stroke-width="1.5" />
+<text x="195.0" y="978" class="node-title" text-anchor="middle" fill="#202124">Camera &amp; Gallery Subsystems</text>
+<text x="195.0" y="991" class="node-sub" text-anchor="middle">Hardware &amp; Android Media Picker</text>
+<text x="90" y="1003" class="node-detail">Camera capture intent</text>
+<text x="90" y="1014" class="node-detail">Scoped Storage photo picker</text>
+</g>
+<g id="os_mediastore" filter="url(#shadow)">
+<rect x="440" y="960" width="280" height="80" rx="5" fill="#E8EAED" stroke="#5F6368" stroke-width="1.5" />
+<text x="580.0" y="978" class="node-title" text-anchor="middle" fill="#202124">Android MediaStore</text>
+<text x="580.0" y="991" class="node-sub" text-anchor="middle">Public Gallery Provider</text>
+<text x="450" y="1003" class="node-detail">MediaStore.Images.Media</text>
+<text x="450" y="1014" class="node-detail">Copies generated bitmap to DCIM</text>
+<text x="450" y="1025" class="node-detail">Public gallery export (FR-DL)</text>
+</g>
+<g id="os_provider" filter="url(#shadow)">
+<rect x="760" y="960" width="320" height="80" rx="5" fill="#E8EAED" stroke="#5F6368" stroke-width="1.5" />
+<text x="920.0" y="978" class="node-title" text-anchor="middle" fill="#202124">Android FileProvider</text>
+<text x="920.0" y="991" class="node-sub" text-anchor="middle">Secure Content Provider</text>
+<text x="770" y="1003" class="node-detail">androidx.core.content.FileProvider</text>
+<text x="770" y="1014" class="node-detail">filepaths.xml content sharing</text>
+<text x="770" y="1025" class="node-detail">Safe URI granting to external apps</text>
+</g>
+<g id="srv_auth" filter="url(#shadow)">
+<rect x="1190" y="140" width="390" height="100" rx="5" fill="#FEF7E0" stroke="#F9AB00" stroke-width="1.5" />
+<text x="1385.0" y="158" class="node-title" text-anchor="middle" fill="#B06000">Firebase Authentication</text>
+<text x="1385.0" y="171" class="node-sub" text-anchor="middle">Google Cloud Identity Platform</text>
+<text x="1200" y="183" class="node-detail">Email &amp; Password authentication</text>
+<text x="1200" y="194" class="node-detail">Secure session tokens &amp; JWT</text>
+<text x="1200" y="205" class="node-detail">User UID provider (FR-AUTH)</text>
+</g>
+<g id="srv_firestore" filter="url(#shadow)">
+<path d="M 1190 282 L 1190 388 A 195.0 12 0 0 0 1580 388 L 1580 282 Z" fill="#FEF7E0" stroke="#F9AB00" stroke-width="1.5" />
+<ellipse cx="1385.0" cy="282" rx="195.0" ry="12" fill="#FEF7E0" stroke="#F9AB00" stroke-width="1.5"/>
+<ellipse cx="1385.0" cy="388" rx="195.0" ry="12" fill="none" stroke="#F9AB00" stroke-width="1.2"/>
+<text x="1385.0" y="288" class="node-title" text-anchor="middle" fill="#B06000">Cloud Firestore Database</text>
+<text x="1385.0" y="301" class="node-sub" text-anchor="middle">NoSQL Multi-Region Cloud DB</text>
+<text x="1200" y="313" class="node-detail">Path: users/{uid}/designs/{designId}</text>
+<text x="1200" y="324" class="node-detail">Granular CRUD security rules</text>
+<text x="1200" y="335" class="node-detail">Offline persistence enabled</text>
+<text x="1200" y="346" class="node-detail">Stores metadata only (Option A)</text>
+</g>
+<g id="srv_storage" filter="url(#shadow)">
+<path d="M 1190 442 L 1190 538 A 195.0 12 0 0 0 1580 538 L 1580 442 Z" fill="#FFF9C4" stroke="#F57F17" stroke-width="1.5" stroke-dasharray="4,4"/>
+<ellipse cx="1385.0" cy="442" rx="195.0" ry="12" fill="#FFF9C4" stroke="#F57F17" stroke-width="1.5"/>
+<ellipse cx="1385.0" cy="538" rx="195.0" ry="12" fill="none" stroke="#F57F17" stroke-width="1.2"/>
+<text x="1385.0" y="448" class="node-title" text-anchor="middle" fill="#E65100">Firebase Storage (PROPOSED ALTERNATIVE)</text>
+<text x="1385.0" y="461" class="node-sub" text-anchor="middle">Cloud Object Storage Bucket (OI-03)</text>
+<text x="1200" y="473" class="node-detail">gs://&lt;bucket&gt;/users/{uid}/designs/</text>
+<text x="1200" y="484" class="node-detail">Status: Proposed Alternative (OI-03)</text>
+<text x="1200" y="495" class="node-detail">Enables cross-device image sync</text>
+<text x="1200" y="506" class="node-detail">Requires billing &amp; student quota</text>
+</g>
+<g id="srv_proxy" filter="url(#shadow)">
+<rect x="1190" y="580" width="390" height="120" rx="5" fill="#FFF9C4" stroke="#F57F17" stroke-width="1.5" stroke-dasharray="4,4"/>
+<text x="1385.0" y="598" class="node-title" text-anchor="middle" fill="#E65100">Backend API Proxy Gateway (PROPOSED)</text>
+<text x="1385.0" y="611" class="node-sub" text-anchor="middle">API Key Security Architecture (OI-33)</text>
+<text x="1200" y="623" class="node-detail">Protects API key from APK extraction (OI-33)</text>
+<text x="1200" y="634" class="node-detail">Architectural recommendation for production</text>
+<text x="1200" y="645" class="node-detail">Translates client calls to AI service</text>
+<text x="1200" y="656" class="node-detail">Status: Proposed Alternative / Optional</text>
+</g>
+<g id="srv_ai" filter="url(#shadow)">
+<rect x="1190" y="730" width="390" height="160" rx="5" fill="#FCE8E6" stroke="#D93025" stroke-width="1.5" />
+<text x="1385.0" y="748" class="node-title" text-anchor="middle" fill="#A50E0E">External AI Generative Engine</text>
+<text x="1385.0" y="761" class="node-sub" text-anchor="middle">Third-Party Image-to-Image API</text>
+<text x="1200" y="773" class="node-detail">Provider TBD (OI-01: Stability, Fal, Replicate)</text>
+<text x="1200" y="784" class="node-detail">HTTP POST multipart/form-data (OI-05 TBD)</text>
+<text x="1200" y="795" class="node-detail">Input: Downscaled original photo + prompt</text>
+<text x="1200" y="806" class="node-detail">Output: Redesigned room bitmap</text>
+<text x="1200" y="817" class="node-detail">Pricing &amp; quotas TBD (OI-02)</text>
+</g>
+<g filter="url(#shadow)">
+  <path d="M 1180 920 L 1578 920 L 1590 932 L 1590 1000 L 1180 1000 Z" fill="#FFF9C4" stroke="#FBC02D" stroke-width="1"/>
+  <path d="M 1578 920 L 1578 932 L 1590 932 Z" fill="#FFF176" stroke="#FBC02D" stroke-width="1"/>
+  <text x="1188" y="936" class="note-text" font-weight="bold">ORIGINAL PHOTO INVARIANT:</text>
+  <text x="1188" y="948" class="note-text">CRITICAL INVARIANT (FR-CUS-006, </text>
+  <text x="1188" y="959" class="note-text">FR-CUS-007): Customization and </text>
+  <text x="1188" y="970" class="note-text">Regeneration requests ALWAYS transmit the </text>
+  <text x="1188" y="981" class="note-text">downscaled original room photo </text>
+  <text x="1188" y="992" class="note-text">(EXTRA_ORIGINAL_PATH), never a previously </text>
+  <text x="1188" y="1003" class="note-text">generated image. </text>
+</g>
+<g filter="url(#shadow)">
+  <path d="M 1180 1015 L 1578 1015 L 1590 1027 L 1590 1090 L 1180 1090 Z" fill="#FFF9C4" stroke="#FBC02D" stroke-width="1"/>
+  <path d="M 1578 1015 L 1578 1027 L 1590 1027 Z" fill="#FFF176" stroke="#FBC02D" stroke-width="1"/>
+  <text x="1188" y="1031" class="note-text" font-weight="bold">API KEY SECURITY (OI-33):</text>
+  <text x="1188" y="1043" class="note-text">SECURITY CONSIDERATION (OI-33): </text>
+  <text x="1188" y="1054" class="note-text">local.properties provides build-time Git </text>
+  <text x="1188" y="1065" class="note-text">hygiene. A client-side API key embedded in </text>
+  <text x="1188" y="1076" class="note-text">a distributed APK can be extracted. A </text>
+  <text x="1188" y="1087" class="note-text">backend proxy gateway is proposed for </text>
+  <text x="1188" y="1098" class="note-text">production. </text>
+</g>
+<g filter="url(#shadow)">
+  <rect x="1330" y="1005" width="280" height="140" rx="4" fill="#FFFFFF" stroke="#DADCE0" stroke-width="1.2"/>
+  <text x="1340" y="1020" class="legend-title">DIAGRAM LEGEND (v1.1)</text>
+  <rect x="1340" y="1030" width="260" height="16" rx="3" fill="#E8F0FE" stroke="#1A73E8" stroke-width="1.2" />
+  <text x="1470.0" y="1041" class="legend-text" text-anchor="middle" fill="#174EA6">Confirmed Presentation Layer</text>
+  <rect x="1340" y="1050" width="260" height="16" rx="3" fill="#E6F4EA" stroke="#1E8E3E" stroke-width="1.2" />
+  <text x="1470.0" y="1061" class="legend-text" text-anchor="middle" fill="#0D652D">Confirmed Business Logic Layer</text>
+  <rect x="1340" y="1070" width="260" height="16" rx="3" fill="#F3E8FD" stroke="#9334E6" stroke-width="1.2" />
+  <text x="1470.0" y="1081" class="legend-text" text-anchor="middle" fill="#681DA8">Confirmed Data &amp; Storage Layer</text>
+  <rect x="1340" y="1090" width="260" height="16" rx="3" fill="#FEF7E0" stroke="#F9AB00" stroke-width="1.2" />
+  <text x="1470.0" y="1101" class="legend-text" text-anchor="middle" fill="#B06000">Confirmed Cloud Infrastructure</text>
+  <rect x="1340" y="1110" width="260" height="16" rx="3" fill="#FCE8E6" stroke="#D93025" stroke-width="1.2" />
+  <text x="1470.0" y="1121" class="legend-text" text-anchor="middle" fill="#A50E0E">External AI Service (TBD - OI-01)</text>
+  <rect x="1340" y="1130" width="260" height="16" rx="3" fill="#FFF9C4" stroke="#F57F17" stroke-width="1.2" stroke-dasharray="3,3"/>
+  <text x="1470.0" y="1141" class="legend-text" text-anchor="middle" fill="#E65100">Proposed Alternative (OI-03 / OI-33)</text>
+</g>
+</svg>

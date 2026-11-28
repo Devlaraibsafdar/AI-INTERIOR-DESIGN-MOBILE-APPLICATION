@@ -1,0 +1,207 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1650" height="1150" viewBox="0 0 1650 1150">
+<defs>
+
+  <filter id="shadow" x="-3%" y="-3%" width="106%" height="106%" filterUnits="userSpaceOnUse">
+    <feGaussianBlur in="SourceAlpha" stdDeviation="2"/>
+    <feOffset dx="1" dy="2" result="offsetblur"/>
+    <feComponentTransfer><feFuncA type="linear" slope="0.12"/></feComponentTransfer>
+    <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <marker id="arrow-classic" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#5f6368"/>
+  </marker>
+  <marker id="arrow-dashed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#F57F17"/>
+  </marker>
+  <marker id="arrow-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#1A73E8"/>
+  </marker>
+  <marker id="arrow-green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#1E8E3E"/>
+  </marker>
+
+</defs>
+<style>
+
+  text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+  .title { font-size: 16px; font-weight: bold; fill: #202124; }
+  .subtitle { font-size: 11px; fill: #5F6368; }
+  .container-title { font-size: 12px; font-weight: bold; }
+  .node-title { font-size: 11px; font-weight: bold; }
+  .node-sub { font-size: 9.5px; fill: #5F6368; }
+  .node-detail { font-size: 8.5px; fill: #3C4043; }
+  .edge-label { font-size: 9.5px; fill: #3C4043; background: #FFF; font-weight: 500; }
+  .note-text { font-size: 9px; fill: #8A4B00; }
+  .legend-title { font-size: 10px; font-weight: bold; fill: #3C4043; }
+  .legend-text { font-size: 9px; }
+
+</style>
+<rect width="1650" height="1150" fill="#FAFBFC"/>
+<rect x="40" y="20" width="1570" height="52" rx="6" fill="#FFFFFF" stroke="#DADCE0" stroke-width="1.5" filter="url(#shadow)"/>
+<text x="58" y="43" class="title">AI INTERIOR DESIGN – UML USE CASE DIAGRAM (v1.1)</text>
+<text x="58" y="60" class="subtitle">User Actions, System Boundary &amp; External Actor Integrations | Reference: Approved SRS v1.2 &amp; SDS v1.0 | Shifa Tameer-e-Millat University (Sir Shaban)</text>
+<g id="c_system">
+  <rect x="240" y="90" width="1050" height="1020" rx="6" fill="#FAFAFA" stroke="#BDC1C6" stroke-width="1.5" />
+  <path d="M 240 116 L 1290 116" stroke="#BDC1C6" stroke-width="1.2"/>
+  <text x="252" y="108" class="container-title" fill="#3C4043">SYSTEM BOUNDARY: AI INTERIOR DESIGN MOBILE APPLICATION</text>
+</g>
+<g id="act_user" filter="url(#shadow)">
+<circle cx="110.0" cy="494" r="10" fill="#E8EAED" stroke="#5F6368" stroke-width="1.5"/>
+<line x1="110.0" y1="504" x2="110.0" y2="526" stroke="#5F6368" stroke-width="1.5"/>
+<line x1="96.0" y1="512" x2="124.0" y2="512" stroke="#5F6368" stroke-width="1.5"/>
+<line x1="110.0" y1="526" x2="98.0" y2="546" stroke="#5F6368" stroke-width="1.5"/>
+<line x1="110.0" y1="526" x2="122.0" y2="546" stroke="#5F6368" stroke-width="1.5"/>
+<text x="110.0" y="548" class="node-title" text-anchor="middle" fill="#202124">Registered User</text>
+<text x="110.0" y="561" class="node-sub" text-anchor="middle">&lt;&lt;primary actor&gt;&gt;
+Mobile Device Owner</text>
+</g>
+<g id="uc_auth" filter="url(#shadow)">
+<ellipse cx="410.0" cy="170.0" rx="130.0" ry="30.0" fill="#E8F0FE" stroke="#1A73E8" stroke-width="1.5" />
+<text x="410.0" y="158" class="node-title" text-anchor="middle" fill="#174EA6">UC-01: Register &amp; Log In</text>
+<text x="410.0" y="171" class="node-sub" text-anchor="middle">Firebase Auth / Validation</text>
+</g>
+<g id="uc_prof" filter="url(#shadow)">
+<ellipse cx="410.0" cy="250.0" rx="130.0" ry="30.0" fill="#E8F0FE" stroke="#1A73E8" stroke-width="1.5" />
+<text x="410.0" y="238" class="node-title" text-anchor="middle" fill="#174EA6">UC-02: View Profile &amp; Logout</text>
+<text x="410.0" y="251" class="node-sub" text-anchor="middle">Clear session token</text>
+</g>
+<g id="uc_photo" filter="url(#shadow)">
+<ellipse cx="410.0" cy="342.5" rx="130.0" ry="32.5" fill="#E6F4EA" stroke="#1E8E3E" stroke-width="1.5" />
+<text x="410.0" y="328" class="node-title" text-anchor="middle" fill="#0D652D">UC-03: Capture / Pick Room Photo</text>
+<text x="410.0" y="341" class="node-sub" text-anchor="middle">Gallery / Camera picker</text>
+<text x="290" y="353" class="node-detail">Downscale to ~1024px longest side</text>
+</g>
+<g id="uc_pref" filter="url(#shadow)">
+<ellipse cx="410.0" cy="430.0" rx="130.0" ry="30.0" fill="#E6F4EA" stroke="#1E8E3E" stroke-width="1.5" />
+<text x="410.0" y="418" class="node-title" text-anchor="middle" fill="#0D652D">UC-04: Select Room, Style &amp; Colors</text>
+<text x="410.0" y="431" class="node-sub" text-anchor="middle">Configuration screen</text>
+</g>
+<g id="uc_gen" filter="url(#shadow)">
+<ellipse cx="760.0" cy="347.5" rx="140.0" ry="37.5" fill="#FCE8E6" stroke="#D93025" stroke-width="1.5" />
+<text x="760.0" y="328" class="node-title" text-anchor="middle" fill="#A50E0E">UC-05: Generate AI Redesign</text>
+<text x="760.0" y="341" class="node-sub" text-anchor="middle">&lt;&lt;core feature&gt;&gt;
+Prompt + Original Photo</text>
+<text x="630" y="353" class="node-detail">PromptBuilder.build()</text>
+<text x="630" y="364" class="node-detail">Dispatch multipart HTTP request</text>
+</g>
+<g id="uc_comp" filter="url(#shadow)">
+<ellipse cx="760.0" cy="442.5" rx="140.0" ry="32.5" fill="#E8F0FE" stroke="#1A73E8" stroke-width="1.5" />
+<text x="760.0" y="428" class="node-title" text-anchor="middle" fill="#174EA6">UC-06: Compare Before &amp; After</text>
+<text x="760.0" y="441" class="node-sub" text-anchor="middle">Interactive touch slider</text>
+</g>
+<g id="uc_custom" filter="url(#shadow)">
+<ellipse cx="760.0" cy="537.5" rx="140.0" ry="37.5" fill="#E6F4EA" stroke="#1E8E3E" stroke-width="1.5" />
+<text x="760.0" y="518" class="node-title" text-anchor="middle" fill="#0D652D">UC-07: Customize Design</text>
+<text x="760.0" y="531" class="node-sub" text-anchor="middle">6 Categories (Wall, Furniture...)
+FR-CUS-006, FR-CUS-007</text>
+<text x="630" y="543" class="node-detail">MANDATORY: Uses ORIGINAL photo</text>
+</g>
+<g id="uc_regen" filter="url(#shadow)">
+<ellipse cx="760.0" cy="632.5" rx="140.0" ry="32.5" fill="#E6F4EA" stroke="#1E8E3E" stroke-width="1.5" />
+<text x="760.0" y="618" class="node-title" text-anchor="middle" fill="#0D652D">UC-08: Regenerate Design</text>
+<text x="760.0" y="631" class="node-sub" text-anchor="middle">Alternative generation
+FR-CUS-006, FR-CUS-007</text>
+</g>
+<g id="uc_undoredo" filter="url(#shadow)">
+<ellipse cx="410.0" cy="552.5" rx="130.0" ry="32.5" fill="#E6F4EA" stroke="#1E8E3E" stroke-width="1.5" />
+<text x="410.0" y="538" class="node-title" text-anchor="middle" fill="#0D652D">UC-09: Undo / Redo Versions</text>
+<text x="410.0" y="551" class="node-sub" text-anchor="middle">Current-session stack navigation</text>
+</g>
+<g id="uc_save" filter="url(#shadow)">
+<ellipse cx="760.0" cy="722.5" rx="140.0" ry="32.5" fill="#F3E8FD" stroke="#9334E6" stroke-width="1.5" />
+<text x="760.0" y="708" class="node-title" text-anchor="middle" fill="#681DA8">UC-10: Save Design</text>
+<text x="760.0" y="721" class="node-sub" text-anchor="middle">Persist metadata &amp; internal image
+(Planned Baseline Option A)</text>
+</g>
+<g id="uc_hist" filter="url(#shadow)">
+<ellipse cx="410.0" cy="712.5" rx="130.0" ry="32.5" fill="#F3E8FD" stroke="#9334E6" stroke-width="1.5" />
+<text x="410.0" y="698" class="node-title" text-anchor="middle" fill="#681DA8">UC-11: View Design History</text>
+<text x="410.0" y="711" class="node-sub" text-anchor="middle">Display saved designs newest first</text>
+</g>
+<g id="uc_fav" filter="url(#shadow)">
+<ellipse cx="410.0" cy="802.5" rx="130.0" ry="32.5" fill="#F3E8FD" stroke="#9334E6" stroke-width="1.5" />
+<text x="410.0" y="788" class="node-title" text-anchor="middle" fill="#681DA8">UC-12: Manage Favorites</text>
+<text x="410.0" y="801" class="node-sub" text-anchor="middle">Toggle isFavorite status</text>
+</g>
+<g id="uc_detail" filter="url(#shadow)">
+<ellipse cx="410.0" cy="892.5" rx="130.0" ry="32.5" fill="#F3E8FD" stroke="#9334E6" stroke-width="1.5" />
+<text x="410.0" y="878" class="node-title" text-anchor="middle" fill="#681DA8">UC-13: View Details &amp; Delete</text>
+<text x="410.0" y="891" class="node-sub" text-anchor="middle">Inspect prompt &amp; delete design</text>
+</g>
+<g id="uc_download" filter="url(#shadow)">
+<ellipse cx="760.0" cy="832.5" rx="140.0" ry="32.5" fill="#F3E8FD" stroke="#9334E6" stroke-width="1.5" />
+<text x="760.0" y="818" class="node-title" text-anchor="middle" fill="#681DA8">UC-14: Download to Gallery</text>
+<text x="760.0" y="831" class="node-sub" text-anchor="middle">MediaStore export to DCIM</text>
+</g>
+<g id="uc_share" filter="url(#shadow)">
+<ellipse cx="760.0" cy="922.5" rx="140.0" ry="32.5" fill="#F3E8FD" stroke="#9334E6" stroke-width="1.5" />
+<text x="760.0" y="908" class="node-title" text-anchor="middle" fill="#681DA8">UC-15: Share with External Apps</text>
+<text x="760.0" y="921" class="node-sub" text-anchor="middle">FileProvider &amp; ACTION_SEND</text>
+</g>
+<g id="act_firebase" filter="url(#shadow)">
+<circle cx="1485.0" cy="164" r="10" fill="#FEF7E0" stroke="#F9AB00" stroke-width="1.5"/>
+<line x1="1485.0" y1="174" x2="1485.0" y2="196" stroke="#F9AB00" stroke-width="1.5"/>
+<line x1="1471.0" y1="182" x2="1499.0" y2="182" stroke="#F9AB00" stroke-width="1.5"/>
+<line x1="1485.0" y1="196" x2="1473.0" y2="216" stroke="#F9AB00" stroke-width="1.5"/>
+<line x1="1485.0" y1="196" x2="1497.0" y2="216" stroke="#F9AB00" stroke-width="1.5"/>
+<text x="1485.0" y="218" class="node-title" text-anchor="middle" fill="#B06000">Firebase Authentication</text>
+<text x="1485.0" y="231" class="node-sub" text-anchor="middle">&lt;&lt;external service&gt;&gt;
+Identity Platform</text>
+</g>
+<g id="act_ai" filter="url(#shadow)">
+<circle cx="1485.0" cy="374" r="10" fill="#FCE8E6" stroke="#D93025" stroke-width="1.5"/>
+<line x1="1485.0" y1="384" x2="1485.0" y2="406" stroke="#D93025" stroke-width="1.5"/>
+<line x1="1471.0" y1="392" x2="1499.0" y2="392" stroke="#D93025" stroke-width="1.5"/>
+<line x1="1485.0" y1="406" x2="1473.0" y2="426" stroke="#D93025" stroke-width="1.5"/>
+<line x1="1485.0" y1="406" x2="1497.0" y2="426" stroke="#D93025" stroke-width="1.5"/>
+<text x="1485.0" y="428" class="node-title" text-anchor="middle" fill="#A50E0E">External AI Service</text>
+<text x="1485.0" y="441" class="node-sub" text-anchor="middle">&lt;&lt;external service&gt;&gt;
+Image-to-Image API (TBD)</text>
+</g>
+<g id="act_firestore" filter="url(#shadow)">
+<circle cx="1485.0" cy="694" r="10" fill="#FEF7E0" stroke="#F9AB00" stroke-width="1.5"/>
+<line x1="1485.0" y1="704" x2="1485.0" y2="726" stroke="#F9AB00" stroke-width="1.5"/>
+<line x1="1471.0" y1="712" x2="1499.0" y2="712" stroke="#F9AB00" stroke-width="1.5"/>
+<line x1="1485.0" y1="726" x2="1473.0" y2="746" stroke="#F9AB00" stroke-width="1.5"/>
+<line x1="1485.0" y1="726" x2="1497.0" y2="746" stroke="#F9AB00" stroke-width="1.5"/>
+<text x="1485.0" y="748" class="node-title" text-anchor="middle" fill="#B06000">Cloud Firestore</text>
+<text x="1485.0" y="761" class="node-sub" text-anchor="middle">&lt;&lt;external service&gt;&gt;
+NoSQL Database</text>
+</g>
+<g id="act_os" filter="url(#shadow)">
+<circle cx="1485.0" cy="874" r="10" fill="#E8EAED" stroke="#5F6368" stroke-width="1.5"/>
+<line x1="1485.0" y1="884" x2="1485.0" y2="906" stroke="#5F6368" stroke-width="1.5"/>
+<line x1="1471.0" y1="892" x2="1499.0" y2="892" stroke="#5F6368" stroke-width="1.5"/>
+<line x1="1485.0" y1="906" x2="1473.0" y2="926" stroke="#5F6368" stroke-width="1.5"/>
+<line x1="1485.0" y1="906" x2="1497.0" y2="926" stroke="#5F6368" stroke-width="1.5"/>
+<text x="1485.0" y="928" class="node-title" text-anchor="middle" fill="#202124">Android OS Services</text>
+<text x="1485.0" y="941" class="node-sub" text-anchor="middle">&lt;&lt;external service&gt;&gt;
+MediaStore &amp; FileProvider</text>
+</g>
+<g filter="url(#shadow)">
+  <path d="M 280 970 L 888 970 L 900 982 L 900 1035 L 280 1035 Z" fill="#FFF9C4" stroke="#FBC02D" stroke-width="1"/>
+  <path d="M 888 970 L 888 982 L 900 982 Z" fill="#FFF176" stroke="#FBC02D" stroke-width="1"/>
+  <text x="288" y="986" class="note-text" font-weight="bold">CRITICAL INVARIANT:</text>
+  <text x="288" y="998" class="note-text">ORIGINAL PHOTO INVARIANT (FR-CUS-006, </text>
+  <text x="288" y="1009" class="note-text">FR-CUS-007): UC-07 (Customize Design) and </text>
+  <text x="288" y="1020" class="note-text">UC-08 (Regenerate Design) explicitly </text>
+  <text x="288" y="1031" class="note-text">re-submit the downscaled original room </text>
+  <text x="288" y="1042" class="note-text">photograph from UC-03. Under FR-CUS-007, a </text>
+  <text x="288" y="1053" class="note-text">previously generated image shall never be </text>
+  <text x="288" y="1064" class="note-text">used as input. </text>
+</g>
+<g filter="url(#shadow)">
+  <rect x="1330" y="1005" width="280" height="120" rx="4" fill="#FFFFFF" stroke="#DADCE0" stroke-width="1.2"/>
+  <text x="1340" y="1020" class="legend-title">DIAGRAM LEGEND (v1.1)</text>
+  <rect x="1340" y="1030" width="260" height="16" rx="3" fill="#E8F0FE" stroke="#1A73E8" stroke-width="1.2" />
+  <text x="1470.0" y="1041" class="legend-text" text-anchor="middle" fill="#174EA6">User Interface / Navigation Use Case</text>
+  <rect x="1340" y="1050" width="260" height="16" rx="3" fill="#E6F4EA" stroke="#1E8E3E" stroke-width="1.2" />
+  <text x="1470.0" y="1061" class="legend-text" text-anchor="middle" fill="#0D652D">Core Application &amp; Ingestion Use Case</text>
+  <rect x="1340" y="1070" width="260" height="16" rx="3" fill="#FCE8E6" stroke="#D93025" stroke-width="1.2" />
+  <text x="1470.0" y="1081" class="legend-text" text-anchor="middle" fill="#A50E0E">AI Generative Service Use Case</text>
+  <rect x="1340" y="1090" width="260" height="16" rx="3" fill="#F3E8FD" stroke="#9334E6" stroke-width="1.2" />
+  <text x="1470.0" y="1101" class="legend-text" text-anchor="middle" fill="#681DA8">Persistence &amp; Storage Use Case</text>
+  <rect x="1340" y="1110" width="260" height="16" rx="3" fill="#FEF7E0" stroke="#F9AB00" stroke-width="1.2" />
+  <text x="1470.0" y="1121" class="legend-text" text-anchor="middle" fill="#B06000">External System Actor</text>
+</g>
+</svg>

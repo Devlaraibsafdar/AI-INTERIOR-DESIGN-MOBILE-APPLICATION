@@ -1,0 +1,335 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1650" height="1150" viewBox="0 0 1650 1150">
+<defs>
+
+  <filter id="shadow" x="-3%" y="-3%" width="106%" height="106%" filterUnits="userSpaceOnUse">
+    <feGaussianBlur in="SourceAlpha" stdDeviation="2"/>
+    <feOffset dx="1" dy="2" result="offsetblur"/>
+    <feComponentTransfer><feFuncA type="linear" slope="0.12"/></feComponentTransfer>
+    <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <marker id="arrow-classic" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#5f6368"/>
+  </marker>
+  <marker id="arrow-dashed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#F57F17"/>
+  </marker>
+  <marker id="arrow-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#1A73E8"/>
+  </marker>
+  <marker id="arrow-green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#1E8E3E"/>
+  </marker>
+
+</defs>
+<style>
+
+  text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+  .title { font-size: 16px; font-weight: bold; fill: #202124; }
+  .subtitle { font-size: 11px; fill: #5F6368; }
+  .container-title { font-size: 12px; font-weight: bold; }
+  .node-title { font-size: 11px; font-weight: bold; }
+  .node-sub { font-size: 9.5px; fill: #5F6368; }
+  .node-detail { font-size: 8.5px; fill: #3C4043; }
+  .edge-label { font-size: 9.5px; fill: #3C4043; background: #FFF; font-weight: 500; }
+  .note-text { font-size: 9px; fill: #8A4B00; }
+  .legend-title { font-size: 10px; font-weight: bold; fill: #3C4043; }
+  .legend-text { font-size: 9px; }
+
+</style>
+<rect width="1650" height="1150" fill="#FAFBFC"/>
+<rect x="40" y="20" width="1570" height="52" rx="6" fill="#FFFFFF" stroke="#DADCE0" stroke-width="1.5" filter="url(#shadow)"/>
+<text x="58" y="43" class="title">AI INTERIOR DESIGN – COMPREHENSIVE UML CLASS DIAGRAM (v1.1)</text>
+<text x="58" y="60" class="subtitle">17 System Classes with Packages, Attributes, Method Signatures &amp; Object-Oriented Relationships | Reference: Approved SRS v1.2 &amp; SDS v1.0 | Shifa Tameer-e-Millat University (Sir Shaban)</text>
+<g id="c_pkg_ui">
+  <rect x="40" y="90" width="1570" height="370" rx="6" fill="#E8F0FE" stroke="#1A73E8" stroke-width="1.5" />
+  <path d="M 40 116 L 1610 116" stroke="#1A73E8" stroke-width="1.2"/>
+  <text x="52" y="108" class="container-title" fill="#174EA6">PACKAGE: com.example.aiinteriordesign.ui &amp; view</text>
+</g>
+<g id="c_pkg_logic">
+  <rect x="40" y="480" width="1570" height="310" rx="6" fill="#E6F4EA" stroke="#1E8E3E" stroke-width="1.5" />
+  <path d="M 40 506 L 1610 506" stroke="#1E8E3E" stroke-width="1.2"/>
+  <text x="52" y="498" class="container-title" fill="#0D652D">PACKAGE: com.example.aiinteriordesign.logic &amp; service</text>
+</g>
+<g id="c_pkg_data">
+  <rect x="40" y="810" width="1570" height="300" rx="6" fill="#F3E8FD" stroke="#9334E6" stroke-width="1.5" />
+  <path d="M 40 836 L 1610 836" stroke="#9334E6" stroke-width="1.2"/>
+  <text x="52" y="828" class="container-title" fill="#681DA8">PACKAGE: com.example.aiinteriordesign.data &amp; storage</text>
+</g>
+<path d="M 1420 660 L 1420 680 " fill="none" stroke="#1E8E3E" stroke-width="1.5"  marker-end="url(#arrow-green)"/>
+<rect x="1378.4" y="654.0" width="91.2" height="15" fill="#FFFFFF" rx="3" stroke="#DADCE0" stroke-width="0.8"/>
+<text x="1420.0" y="665.0" class="edge-label" text-anchor="middle">contains 1..*</text>
+<path d="M 1350 290 L 1350 530 " fill="none" stroke="#1E8E3E" stroke-width="1.5"  marker-end="url(#arrow-green)"/>
+<rect x="1321.2" y="394.0" width="65.6" height="15" fill="#FFFFFF" rx="3" stroke="#DADCE0" stroke-width="0.8"/>
+<text x="1350.0" y="405.0" class="edge-label" text-anchor="middle">manages 1</text>
+<path d="M 1200 290 L 500 280 " fill="none" stroke="#1A73E8" stroke-width="1.5"  marker-end="url(#arrow-blue)"/>
+<rect x="824.4" y="269.0" width="59.2" height="15" fill="#FFFFFF" rx="3" stroke="#DADCE0" stroke-width="0.8"/>
+<text x="850.0" y="280.0" class="edge-label" text-anchor="middle">embeds 1</text>
+<path d="M 1200 290 L 800 280 " fill="none" stroke="#5F6368" stroke-width="1.5"  marker-end="url(#arrow-classic)"/>
+<rect x="984.0" y="269.0" width="40.0" height="15" fill="#FFFFFF" rx="3" stroke="#DADCE0" stroke-width="0.8"/>
+<text x="1000.0" y="280.0" class="edge-label" text-anchor="middle">opens</text>
+<path d="M 780 430 L 780 680 " fill="none" stroke="#1E8E3E" stroke-width="1.5"  marker-end="url(#arrow-green)"/>
+<rect x="757.6" y="539.0" width="52.800000000000004" height="15" fill="#FFFFFF" rx="3" stroke="#DADCE0" stroke-width="0.8"/>
+<text x="780.0" y="550.0" class="edge-label" text-anchor="middle">creates</text>
+<path d="M 1200 290 L 590 860 " fill="none" stroke="#9334E6" stroke-width="1.5"  marker-end="url(#arrow-classic)"/>
+<rect x="879.0" y="559.0" width="40.0" height="15" fill="#FFFFFF" rx="3" stroke="#DADCE0" stroke-width="0.8"/>
+<text x="895.0" y="570.0" class="edge-label" text-anchor="middle">calls</text>
+<path d="M 420 950 L 390 950 " fill="none" stroke="#9334E6" stroke-width="1.5"  marker-end="url(#arrow-classic)"/>
+<rect x="379.4" y="934.0" width="59.2" height="15" fill="#FFFFFF" rx="3" stroke="#DADCE0" stroke-width="0.8"/>
+<text x="405.0" y="945.0" class="edge-label" text-anchor="middle">persists</text>
+<path d="M 1250 290 L 970 860 " fill="none" stroke="#9334E6" stroke-width="1.5"  marker-end="url(#arrow-classic)"/>
+<rect x="1094.0" y="559.0" width="40.0" height="15" fill="#FFFFFF" rx="3" stroke="#DADCE0" stroke-width="0.8"/>
+<text x="1110.0" y="570.0" class="edge-label" text-anchor="middle">calls</text>
+<path d="M 1350 290 L 1350 860 " fill="none" stroke="#9334E6" stroke-width="1.5"  marker-end="url(#arrow-classic)"/>
+<rect x="1334.0" y="559.0" width="40.0" height="15" fill="#FFFFFF" rx="3" stroke="#DADCE0" stroke-width="0.8"/>
+<text x="1350.0" y="570.0" class="edge-label" text-anchor="middle">calls</text>
+<path d="M 950 280 L 480 530 " fill="none" stroke="#1E8E3E" stroke-width="1.5"  marker-end="url(#arrow-green)"/>
+<rect x="702.2" y="389.0" width="33.6" height="15" fill="#FFFFFF" rx="3" stroke="#DADCE0" stroke-width="0.8"/>
+<text x="715.0" y="400.0" class="edge-label" text-anchor="middle">uses</text>
+<path d="M 990 280 L 775 530 " fill="none" stroke="#1E8E3E" stroke-width="1.5"  marker-end="url(#arrow-green)"/>
+<rect x="869.7" y="389.0" width="33.6" height="15" fill="#FFFFFF" rx="3" stroke="#DADCE0" stroke-width="0.8"/>
+<text x="882.5" y="400.0" class="edge-label" text-anchor="middle">uses</text>
+<path d="M 1050 280 L 1050 530 " fill="none" stroke="#1E8E3E" stroke-width="1.5"  marker-end="url(#arrow-green)"/>
+<rect x="1037.2" y="389.0" width="33.6" height="15" fill="#FFFFFF" rx="3" stroke="#DADCE0" stroke-width="0.8"/>
+<text x="1050.0" y="400.0" class="edge-label" text-anchor="middle">uses</text>
+<g id="cls_splash" filter="url(#shadow)">
+<rect x="60" y="140" width="220" height="110" rx="5" fill="#E8F0FE" stroke="#1A73E8" stroke-width="1.5" />
+<text x="170.0" y="158" class="node-title" text-anchor="middle" fill="#174EA6">SplashActivity</text>
+<text x="170.0" y="171" class="node-sub" text-anchor="middle">extends AppCompatActivity</text>
+<text x="70" y="183" class="node-detail">- authManager: AuthManager</text>
+<text x="70" y="194" class="node-detail">+ onCreate(savedInstanceState): void</text>
+<text x="70" y="205" class="node-detail">- checkAuthenticationState(): void</text>
+<text x="70" y="216" class="node-detail">- navigateToHome(): void</text>
+<text x="70" y="227" class="node-detail">- navigateToLogin(): void</text>
+</g>
+<g id="cls_auth_act" filter="url(#shadow)">
+<rect x="310" y="140" width="250" height="120" rx="5" fill="#E8F0FE" stroke="#1A73E8" stroke-width="1.5" />
+<text x="435.0" y="158" class="node-title" text-anchor="middle" fill="#174EA6">LoginActivity / SignupActivity</text>
+<text x="435.0" y="171" class="node-sub" text-anchor="middle">extends AppCompatActivity</text>
+<text x="320" y="183" class="node-detail">- authManager: AuthManager</text>
+<text x="320" y="194" class="node-detail">- emailEditText, passwordEditText</text>
+<text x="320" y="205" class="node-detail">+ onCreate(savedInstanceState): void</text>
+<text x="320" y="216" class="node-detail">- performLogin() / performSignup(): void</text>
+<text x="320" y="227" class="node-detail">- validateInputs(): boolean</text>
+<text x="320" y="238" class="node-detail">- handleAuthResult(success, error): void</text>
+</g>
+<g id="cls_home" filter="url(#shadow)">
+<rect x="590" y="140" width="240" height="110" rx="5" fill="#E8F0FE" stroke="#1A73E8" stroke-width="1.5" />
+<text x="710.0" y="158" class="node-title" text-anchor="middle" fill="#174EA6">HomeActivity</text>
+<text x="710.0" y="171" class="node-sub" text-anchor="middle">extends AppCompatActivity</text>
+<text x="600" y="183" class="node-detail">- bottomNav: BottomNavigationView</text>
+<text x="600" y="194" class="node-detail">+ onCreate(savedInstanceState): void</text>
+<text x="600" y="205" class="node-detail">- setupBottomNavigation(): void</text>
+<text x="600" y="216" class="node-detail">- loadFragment(Fragment): boolean</text>
+<text x="600" y="227" class="node-detail">+ onNavigationItemSelected(): boolean</text>
+</g>
+<g id="cls_new_design" filter="url(#shadow)">
+<rect x="860" y="140" width="260" height="140" rx="5" fill="#E8F0FE" stroke="#1A73E8" stroke-width="1.5" />
+<text x="990.0" y="158" class="node-title" text-anchor="middle" fill="#174EA6">NewDesignActivity</text>
+<text x="990.0" y="171" class="node-sub" text-anchor="middle">extends AppCompatActivity</text>
+<text x="870" y="183" class="node-detail">- imagePickerHelper: ImagePickerHelper</text>
+<text x="870" y="194" class="node-detail">- promptBuilder: PromptBuilder</text>
+<text x="870" y="205" class="node-detail">- aiClient: AiClient</text>
+<text x="870" y="216" class="node-detail">- selectedOriginalPath: String</text>
+<text x="870" y="227" class="node-detail">+ onCreate(savedInstanceState): void</text>
+<text x="870" y="238" class="node-detail">- onImageSelected(path: String): void</text>
+<text x="870" y="249" class="node-detail">- onGenerateClicked(): void</text>
+<text x="870" y="260" class="node-detail">- launchResultScreen(extras: Bundle): void</text>
+</g>
+<g id="cls_result" filter="url(#shadow)">
+<rect x="1150" y="140" width="280" height="150" rx="5" fill="#E8F0FE" stroke="#1A73E8" stroke-width="1.5" />
+<text x="1290.0" y="158" class="node-title" text-anchor="middle" fill="#174EA6">ResultActivity</text>
+<text x="1290.0" y="171" class="node-sub" text-anchor="middle">extends AppCompatActivity</text>
+<text x="1160" y="183" class="node-detail">- beforeAfterView: BeforeAfterView</text>
+<text x="1160" y="194" class="node-detail">- versionManager: DesignVersionManager</text>
+<text x="1160" y="205" class="node-detail">- designRepository: DesignRepository</text>
+<text x="1160" y="216" class="node-detail">- originalPath, currentGeneratedPath</text>
+<text x="1160" y="227" class="node-detail">+ onCreate(savedInstanceState): void</text>
+<text x="1160" y="238" class="node-detail">+ onCustomizationApplied(opts): void</text>
+<text x="1160" y="249" class="node-detail">+ onUndoClicked() / onRedoClicked(): void</text>
+<text x="1160" y="260" class="node-detail">+ onSaveClicked() / onShareClicked(): void</text>
+</g>
+<g id="cls_detail" filter="url(#shadow)">
+<rect x="1455" y="140" width="140" height="140" rx="5" fill="#E8F0FE" stroke="#1A73E8" stroke-width="1.5" />
+<text x="1525.0" y="158" class="node-title" text-anchor="middle" fill="#174EA6">DesignDetailActivity</text>
+<text x="1525.0" y="171" class="node-sub" text-anchor="middle">extends AppCompatActivity</text>
+<text x="1465" y="183" class="node-detail">- design: Design</text>
+<text x="1465" y="194" class="node-detail">+ onCreate(): void</text>
+<text x="1465" y="205" class="node-detail">- toggleFav(): void</text>
+<text x="1465" y="216" class="node-detail">- delete(): void</text>
+</g>
+<g id="cls_fragments" filter="url(#shadow)">
+<rect x="60" y="280" width="280" height="150" rx="5" fill="#E8F0FE" stroke="#1A73E8" stroke-width="1.5" />
+<text x="200.0" y="298" class="node-title" text-anchor="middle" fill="#174EA6">HistoryFragment / FavoritesFragment</text>
+<text x="200.0" y="311" class="node-sub" text-anchor="middle">extends Fragment</text>
+<text x="70" y="323" class="node-detail">- recyclerView: RecyclerView</text>
+<text x="70" y="334" class="node-detail">- adapter: DesignAdapter</text>
+<text x="70" y="345" class="node-detail">- repository: DesignRepository</text>
+<text x="70" y="356" class="node-detail">+ onCreateView(inflater, container): View</text>
+<text x="70" y="367" class="node-detail">+ onViewCreated(view, savedState): void</text>
+<text x="70" y="378" class="node-detail">- loadDesignsFromFirestore(): void</text>
+<text x="70" y="389" class="node-detail">- onDesignClicked(design: Design): void</text>
+</g>
+<g id="cls_view_slider" filter="url(#shadow)">
+<rect x="370" y="280" width="260" height="150" rx="5" fill="#E8F0FE" stroke="#1A73E8" stroke-width="1.5" />
+<text x="500.0" y="298" class="node-title" text-anchor="middle" fill="#174EA6">BeforeAfterView</text>
+<text x="500.0" y="311" class="node-sub" text-anchor="middle">extends FrameLayout (Custom View)</text>
+<text x="380" y="323" class="node-detail">- originalImageView: ImageView</text>
+<text x="380" y="334" class="node-detail">- generatedImageView: ImageView</text>
+<text x="380" y="345" class="node-detail">- splitSliderHandle: View</text>
+<text x="380" y="356" class="node-detail">- splitRatio: float (0.0f - 1.0f)</text>
+<text x="380" y="367" class="node-detail">+ setImages(original, generated): void [OI-25 TBD]</text>
+<text x="380" y="378" class="node-detail">+ onTouchEvent(event: MotionEvent): boolean</text>
+</g>
+<g id="cls_bottom_sheet" filter="url(#shadow)">
+<rect x="660" y="280" width="270" height="150" rx="5" fill="#E8F0FE" stroke="#1A73E8" stroke-width="1.5" />
+<text x="795.0" y="298" class="node-title" text-anchor="middle" fill="#174EA6">CustomizeBottomSheet</text>
+<text x="795.0" y="311" class="node-sub" text-anchor="middle">extends BottomSheetDialogFragment</text>
+<text x="670" y="323" class="node-detail">- listener: OnCustomizationListener</text>
+<text x="670" y="334" class="node-detail">- wallChips, furnitureChips, curtainsChips</text>
+<text x="670" y="345" class="node-detail">- lightingChips, carpetChips, decorChips</text>
+<text x="670" y="356" class="node-detail">+ onCreateDialog(savedInstanceState): Dialog</text>
+<text x="670" y="367" class="node-detail">- collectSelectedOptions(): CustomOptions</text>
+<text x="670" y="378" class="node-detail">- onApplyClicked(): void</text>
+</g>
+<g id="cls_adapter" filter="url(#shadow)">
+<rect x="960" y="280" width="250" height="150" rx="5" fill="#E8F0FE" stroke="#1A73E8" stroke-width="1.5" />
+<text x="1085.0" y="298" class="node-title" text-anchor="middle" fill="#174EA6">DesignAdapter</text>
+<text x="1085.0" y="311" class="node-sub" text-anchor="middle">extends RecyclerView.Adapter</text>
+<text x="970" y="323" class="node-detail">- designsList: List&lt;Design&gt;</text>
+<text x="970" y="334" class="node-detail">- itemClickListener: OnItemClickListener</text>
+<text x="970" y="345" class="node-detail">+ onCreateViewHolder(parent, viewType)</text>
+<text x="970" y="356" class="node-detail">+ onBindViewHolder(holder, position)</text>
+<text x="970" y="367" class="node-detail">+ getItemCount(): int</text>
+<text x="970" y="378" class="node-detail">+ updateData(newList: List&lt;Design&gt;): void</text>
+</g>
+<g id="cls_auth_mgr" filter="url(#shadow)">
+<rect x="60" y="530" width="260" height="130" rx="5" fill="#E6F4EA" stroke="#1E8E3E" stroke-width="1.5" />
+<text x="190.0" y="548" class="node-title" text-anchor="middle" fill="#0D652D">AuthManager</text>
+<text x="190.0" y="561" class="node-sub" text-anchor="middle">Singleton Auth Controller</text>
+<text x="70" y="573" class="node-detail">- firebaseAuth: FirebaseAuth</text>
+<text x="70" y="584" class="node-detail">+ getInstance(): AuthManager</text>
+<text x="70" y="595" class="node-detail">+ loginUser(email, pass, cb): void</text>
+<text x="70" y="606" class="node-detail">+ registerUser(email, pass, cb): void</text>
+<text x="70" y="617" class="node-detail">+ getCurrentUser(): FirebaseUser</text>
+<text x="70" y="628" class="node-detail">+ logout(): void</text>
+</g>
+<g id="cls_picker_helper" filter="url(#shadow)">
+<rect x="350" y="530" width="260" height="130" rx="5" fill="#E6F4EA" stroke="#1E8E3E" stroke-width="1.5" />
+<text x="480.0" y="548" class="node-title" text-anchor="middle" fill="#0D652D">ImagePickerHelper</text>
+<text x="480.0" y="561" class="node-sub" text-anchor="middle">Image Ingestion Engine</text>
+<text x="360" y="573" class="node-detail">- activity: ComponentActivity</text>
+<text x="360" y="584" class="node-detail">+ registerLaunchers(): void</text>
+<text x="360" y="595" class="node-detail">+ openGallery(): void</text>
+<text x="360" y="606" class="node-detail">+ openCamera(): void</text>
+<text x="360" y="617" class="node-detail">+ downscaleImage(uri, maxDim=1024): File</text>
+<text x="360" y="628" class="node-detail">+ correctExifOrientation(file): File</text>
+</g>
+<g id="cls_prompt_bld" filter="url(#shadow)">
+<rect x="640" y="530" width="270" height="130" rx="5" fill="#E6F4EA" stroke="#1E8E3E" stroke-width="1.5" />
+<text x="775.0" y="548" class="node-title" text-anchor="middle" fill="#0D652D">PromptBuilder</text>
+<text x="775.0" y="561" class="node-sub" text-anchor="middle">Generative Prompt Engine</text>
+<text x="650" y="573" class="node-detail">+ build(roomType, style, colors, customOptions): String</text>
+<text x="650" y="584" class="node-detail">- sanitizeInput(input: String): String</text>
+<text x="650" y="595" class="node-detail">- compileStyleModifiers(style: String): String</text>
+<text x="650" y="606" class="node-detail">- appendColorPalette(colors: String): String</text>
+<text x="650" y="617" class="node-detail">- appendCustomizations(opts: CustomOptions): String</text>
+</g>
+<g id="cls_ai_client" filter="url(#shadow)">
+<rect x="940" y="530" width="280" height="130" rx="5" fill="#E6F4EA" stroke="#1E8E3E" stroke-width="1.5" />
+<text x="1080.0" y="548" class="node-title" text-anchor="middle" fill="#0D652D">AiClient</text>
+<text x="1080.0" y="561" class="node-sub" text-anchor="middle">Network Generative Worker</text>
+<text x="950" y="573" class="node-detail">- apiService: AiApiService</text>
+<text x="950" y="584" class="node-detail">- okHttpClient: OkHttpClient (60s timeout)</text>
+<text x="950" y="595" class="node-detail">+ generateDesign(origPath, prompt, cb): void</text>
+<text x="950" y="606" class="node-detail">- createMultipartPayload(file, prompt): Parts</text>
+<text x="950" y="617" class="node-detail">- handleHttpError(code, errorBody): void</text>
+</g>
+<g id="cls_version_mgr" filter="url(#shadow)">
+<rect x="1250" y="530" width="340" height="130" rx="5" fill="#E6F4EA" stroke="#1E8E3E" stroke-width="1.5" />
+<text x="1420.0" y="548" class="node-title" text-anchor="middle" fill="#0D652D">DesignVersionManager</text>
+<text x="1420.0" y="561" class="node-sub" text-anchor="middle">In-Memory Session Version Stack</text>
+<text x="1260" y="573" class="node-detail">- versionStack: ArrayList&lt;DesignVersion&gt;</text>
+<text x="1260" y="584" class="node-detail">- currentIndex: int</text>
+<text x="1260" y="595" class="node-detail">+ addVersion(imagePath, prompt): void</text>
+<text x="1260" y="606" class="node-detail">+ undo(): DesignVersion</text>
+<text x="1260" y="617" class="node-detail">+ redo(): DesignVersion</text>
+<text x="1260" y="628" class="node-detail">+ canUndo(): boolean / canRedo(): boolean</text>
+<text x="1260" y="639" class="node-detail">+ getCurrentVersion(): DesignVersion</text>
+</g>
+<g id="cls_custom_opts" filter="url(#shadow)">
+<rect x="640" y="680" width="270" height="95" rx="5" fill="#E6F4EA" stroke="#1E8E3E" stroke-width="1.5" />
+<text x="775.0" y="698" class="node-title" text-anchor="middle" fill="#0D652D">CustomOptions</text>
+<text x="775.0" y="711" class="node-sub" text-anchor="middle">Value Object Entity</text>
+<text x="650" y="723" class="node-detail">+ wallColor, furnitureStyle, curtains: String</text>
+<text x="650" y="734" class="node-detail">+ lighting, carpetFlooring, decorations: String</text>
+<text x="650" y="745" class="node-detail">+ toPromptString(): String</text>
+</g>
+<g id="cls_design_version" filter="url(#shadow)">
+<rect x="1250" y="680" width="340" height="95" rx="5" fill="#E6F4EA" stroke="#1E8E3E" stroke-width="1.5" />
+<text x="1420.0" y="698" class="node-title" text-anchor="middle" fill="#0D652D">DesignVersion</text>
+<text x="1420.0" y="711" class="node-sub" text-anchor="middle">Inner Entity of VersionManager</text>
+<text x="1260" y="723" class="node-detail">+ imagePath: String</text>
+<text x="1260" y="734" class="node-detail">+ prompt: String</text>
+<text x="1260" y="745" class="node-detail">+ timestamp: long</text>
+</g>
+<g id="cls_design_model" filter="url(#shadow)">
+<rect x="60" y="860" width="330" height="220" rx="5" fill="#F3E8FD" stroke="#9334E6" stroke-width="1.5" />
+<text x="225.0" y="878" class="node-title" text-anchor="middle" fill="#681DA8">Design</text>
+<text x="225.0" y="891" class="node-sub" text-anchor="middle">Firestore POJO Domain Entity</text>
+<text x="70" y="903" class="node-detail">- id: String (UUID v4)</text>
+<text x="70" y="914" class="node-detail">- userId: String (Document Owner UID)</text>
+<text x="70" y="925" class="node-detail">- originalImagePath: String</text>
+<text x="70" y="936" class="node-detail">- generatedImagePath: String</text>
+<text x="70" y="947" class="node-detail">- roomType, style, colors, prompt: String</text>
+<text x="70" y="958" class="node-detail">- isFavorite: boolean</text>
+<text x="70" y="969" class="node-detail">- createdAt: long [Timestamp in Unix epoch ms]</text>
+<text x="70" y="980" class="node-detail">+ Design() [No-arg constructor]</text>
+<text x="70" y="991" class="node-detail">+ Design(builder: Builder)</text>
+<text x="70" y="1002" class="node-detail">+ getters &amp; setters for all 10 fields</text>
+</g>
+<g id="cls_design_repo" filter="url(#shadow)">
+<rect x="420" y="860" width="340" height="220" rx="5" fill="#F3E8FD" stroke="#9334E6" stroke-width="1.5" />
+<text x="590.0" y="878" class="node-title" text-anchor="middle" fill="#681DA8">DesignRepository</text>
+<text x="590.0" y="891" class="node-sub" text-anchor="middle">Cloud Firestore DAO</text>
+<text x="430" y="903" class="node-detail">- firestore: FirebaseFirestore</text>
+<text x="430" y="914" class="node-detail">- currentUserId: String</text>
+<text x="430" y="925" class="node-detail">+ saveDesign(design: Design, callback): void</text>
+<text x="430" y="936" class="node-detail">+ getDesigns(callback: OnDesignsLoaded): void</text>
+<text x="430" y="947" class="node-detail">+ getFavorites(callback: OnDesignsLoaded): void</text>
+<text x="430" y="958" class="node-detail">+ toggleFavorite(designId, status, cb): void</text>
+<text x="430" y="969" class="node-detail">+ deleteDesign(designId, callback): void</text>
+<text x="430" y="980" class="node-detail">- getDesignsCollection(): CollectionReference</text>
+</g>
+<g id="cls_store" filter="url(#shadow)">
+<rect x="790" y="860" width="360" height="220" rx="5" fill="#F3E8FD" stroke="#9334E6" stroke-width="1.5" />
+<text x="970.0" y="878" class="node-title" text-anchor="middle" fill="#681DA8">LocalImageStore</text>
+<text x="970.0" y="891" class="node-sub" text-anchor="middle">PLANNED BASELINE (OI-03)</text>
+<text x="800" y="903" class="node-detail">- context: Context</text>
+<text x="800" y="914" class="node-detail">- designsDir: File (/files/designs/)</text>
+<text x="800" y="925" class="node-detail">+ saveOriginalImage(srcUri: Uri): String</text>
+<text x="800" y="936" class="node-detail">+ saveTempGeneratedImage(bitmap): String</text>
+<text x="800" y="947" class="node-detail">+ persistGeneratedImage(tempPath): String</text>
+<text x="800" y="958" class="node-detail">+ deleteDesignImages(origPath, genPath): boolean</text>
+<text x="800" y="969" class="node-detail">+ exportToGallery(genPath, name): Uri (MediaStore)</text>
+</g>
+<g id="cls_share" filter="url(#shadow)">
+<rect x="1180" y="860" width="410" height="220" rx="5" fill="#F3E8FD" stroke="#9334E6" stroke-width="1.5" />
+<text x="1385.0" y="878" class="node-title" text-anchor="middle" fill="#681DA8">ShareHelper</text>
+<text x="1385.0" y="891" class="node-sub" text-anchor="middle">FileProvider Sharing Utility</text>
+<text x="1190" y="903" class="node-detail">+ shareDesignImage(context, imagePath): void</text>
+<text x="1190" y="914" class="node-detail">- getFileProviderUri(context, file): Uri</text>
+<text x="1190" y="925" class="node-detail">- createSendIntent(contentUri: Uri): Intent</text>
+<text x="1190" y="936" class="node-detail">- grantReadPermissions(intent, uri): void</text>
+<text x="1190" y="947" class="node-detail">+ launchChooser(context, intent): void</text>
+</g>
+<g filter="url(#shadow)">
+  <rect x="1330" y="1005" width="280" height="80" rx="4" fill="#FFFFFF" stroke="#DADCE0" stroke-width="1.2"/>
+  <text x="1340" y="1020" class="legend-title">DIAGRAM LEGEND (v1.1)</text>
+  <rect x="1340" y="1030" width="260" height="16" rx="3" fill="#E8F0FE" stroke="#1A73E8" stroke-width="1.2" />
+  <text x="1470.0" y="1041" class="legend-text" text-anchor="middle" fill="#174EA6">Presentation Layer Class (Activity, Fragment, View)</text>
+  <rect x="1340" y="1050" width="260" height="16" rx="3" fill="#E6F4EA" stroke="#1E8E3E" stroke-width="1.2" />
+  <text x="1470.0" y="1061" class="legend-text" text-anchor="middle" fill="#0D652D">Business Logic, Controller or Value Object</text>
+  <rect x="1340" y="1070" width="260" height="16" rx="3" fill="#F3E8FD" stroke="#9334E6" stroke-width="1.2" />
+  <text x="1470.0" y="1081" class="legend-text" text-anchor="middle" fill="#681DA8">Data Access, Model Entity or Storage Manager</text>
+</g>
+</svg>
